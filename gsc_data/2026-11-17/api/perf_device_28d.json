@@ -1,0 +1,41 @@
+{
+  "request": {
+    "startDate": "2026-10-21",
+    "endDate": "2026-11-17",
+    "dimensions": [
+      "device"
+    ],
+    "rowLimit": 1000,
+    "type": "web",
+    "dataState": "all"
+  },
+  "rows": [
+    {
+      "keys": [
+        "MOBILE"
+      ],
+      "clicks": 97,
+      "impressions": 4510,
+      "ctr": 0.021507760532150776,
+      "position": 14.10310421286031
+    },
+    {
+      "keys": [
+        "DESKTOP"
+      ],
+      "clicks": 27,
+      "impressions": 5156,
+      "ctr": 0.005236617532971295,
+      "position": 25.55023273855702
+    },
+    {
+      "keys": [
+        "TABLET"
+      ],
+      "clicks": 8,
+      "impressions": 90,
+      "ctr": 0.08888888888888889,
+      "position": 9.766666666666667
+    }
+  ]
+}

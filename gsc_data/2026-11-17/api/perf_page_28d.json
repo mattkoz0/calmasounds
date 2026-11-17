@@ -1,0 +1,1283 @@
+{
+  "request": {
+    "startDate": "2026-10-21",
+    "endDate": "2026-11-17",
+    "dimensions": [
+      "page"
+    ],
+    "rowLimit": 1000,
+    "type": "web",
+    "dataState": "all"
+  },
+  "rows": [
+    {
+      "keys": [
+        "https://www.calmasounds.com/sleep-sounds-app"
+      ],
+      "clicks": 16,
+      "impressions": 901,
+      "ctr": 0.017758046614872364,
+      "position": 16.239733629300776
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/nature-sounds-app"
+      ],
+      "clicks": 9,
+      "impressions": 489,
+      "ctr": 0.018404907975460124,
+      "position": 8.591002044989775
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/brown-noise-app"
+      ],
+      "clicks": 8,
+      "impressions": 261,
+      "ctr": 0.03065134099616858,
+      "position": 10.229885057471265
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/focus-sounds-app"
+      ],
+      "clicks": 7,
+      "impressions": 209,
+      "ctr": 0.03349282296650718,
+      "position": 11.82775119617225
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR/white-noise-app"
+      ],
+      "clicks": 7,
+      "impressions": 62,
+      "ctr": 0.11290322580645161,
+      "position": 6.080645161290323
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/blog/best-sounds-for-studying"
+      ],
+      "clicks": 6,
+      "impressions": 311,
+      "ctr": 0.01929260450160772,
+      "position": 17.569131832797428
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de"
+      ],
+      "clicks": 5,
+      "impressions": 115,
+      "ctr": 0.043478260869565216,
+      "position": 4.660869565217391
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/sleep-sounds-app"
+      ],
+      "clicks": 5,
+      "impressions": 31,
+      "ctr": 0.16129032258064516,
+      "position": 5.290322580645161
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR/sleep-sounds-app"
+      ],
+      "clicks": 5,
+      "impressions": 138,
+      "ctr": 0.036231884057971016,
+      "position": 9.021739130434783
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/tinnitus-sounds-app"
+      ],
+      "clicks": 4,
+      "impressions": 43,
+      "ctr": 0.09302325581395349,
+      "position": 7.6976744186046515
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/rain-sounds-app"
+      ],
+      "clicks": 4,
+      "impressions": 65,
+      "ctr": 0.06153846153846154,
+      "position": 7.138461538461539
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/offline-sleep-sounds-app"
+      ],
+      "clicks": 3,
+      "impressions": 23,
+      "ctr": 0.13043478260869565,
+      "position": 5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr"
+      ],
+      "clicks": 3,
+      "impressions": 54,
+      "ctr": 0.05555555555555555,
+      "position": 4.222222222222222
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/nature-sounds-app"
+      ],
+      "clicks": 3,
+      "impressions": 110,
+      "ctr": 0.02727272727272727,
+      "position": 6.827272727272727
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/sleep-sounds-app"
+      ],
+      "clicks": 3,
+      "impressions": 165,
+      "ctr": 0.01818181818181818,
+      "position": 20.503030303030304
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/"
+      ],
+      "clicks": 2,
+      "impressions": 136,
+      "ctr": 0.014705882352941176,
+      "position": 6.8088235294117645
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/blog/best-sounds-for-sleep"
+      ],
+      "clicks": 2,
+      "impressions": 615,
+      "ctr": 0.0032520325203252032,
+      "position": 41.18211382113821
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/blog/rain-sounds-for-better-sleep-and-focus"
+      ],
+      "clicks": 2,
+      "impressions": 29,
+      "ctr": 0.06896551724137931,
+      "position": 19.93103448275862
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/focus-sounds-app"
+      ],
+      "clicks": 2,
+      "impressions": 26,
+      "ctr": 0.07692307692307693,
+      "position": 6.269230769230769
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja"
+      ],
+      "clicks": 2,
+      "impressions": 37,
+      "ctr": 0.05405405405405406,
+      "position": 7.243243243243243
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/brown-noise-app"
+      ],
+      "clicks": 2,
+      "impressions": 21,
+      "ctr": 0.09523809523809523,
+      "position": 7.285714285714286
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/offline-sleep-sounds-app"
+      ],
+      "clicks": 2,
+      "impressions": 9,
+      "ctr": 0.2222222222222222,
+      "position": 4.333333333333334
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/focus-sounds-app"
+      ],
+      "clicks": 2,
+      "impressions": 7,
+      "ctr": 0.2857142857142857,
+      "position": 6
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pl/tinnitus-sounds-app"
+      ],
+      "clicks": 2,
+      "impressions": 52,
+      "ctr": 0.038461538461538464,
+      "position": 6.576923076923077
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR/nature-sounds-app"
+      ],
+      "clicks": 2,
+      "impressions": 98,
+      "ctr": 0.02040816326530612,
+      "position": 6.438775510204081
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/sound-mixer-app"
+      ],
+      "clicks": 2,
+      "impressions": 186,
+      "ctr": 0.010752688172043012,
+      "position": 7.817204301075269
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/white-noise-app"
+      ],
+      "clicks": 2,
+      "impressions": 635,
+      "ctr": 0.0031496062992125984,
+      "position": 30.759055118110236
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/best-sleep-sounds-app-without-subscription"
+      ],
+      "clicks": 1,
+      "impressions": 218,
+      "ctr": 0.0045871559633027525,
+      "position": 10.935779816513762
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/blog/rain-sounds-vs-white-noise"
+      ],
+      "clicks": 1,
+      "impressions": 675,
+      "ctr": 0.0014814814814814814,
+      "position": 7.662222222222222
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/baby-sleep-sounds-app"
+      ],
+      "clicks": 1,
+      "impressions": 11,
+      "ctr": 0.09090909090909091,
+      "position": 6.181818181818182
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/best-sleep-sounds-app-without-subscription"
+      ],
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 7.125
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/tinnitus-sounds-app"
+      ],
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 0.08333333333333333,
+      "position": 4.5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/best-sleep-sounds-app-without-subscription"
+      ],
+      "clicks": 1,
+      "impressions": 11,
+      "ctr": 0.09090909090909091,
+      "position": 6.545454545454546
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/blog/green-noise-for-sleep"
+      ],
+      "clicks": 1,
+      "impressions": 28,
+      "ctr": 0.03571428571428571,
+      "position": 11.464285714285714
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/sleep-sounds-app"
+      ],
+      "clicks": 1,
+      "impressions": 121,
+      "ctr": 0.008264462809917356,
+      "position": 9.016528925619834
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/white-noise-brown-noise-pink-noise"
+      ],
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/best-sleep-sounds-app-without-subscription"
+      ],
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": 0.1111111111111111,
+      "position": 6.555555555555555
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/blog/best-free-white-noise-app"
+      ],
+      "clicks": 1,
+      "impressions": 58,
+      "ctr": 0.017241379310344827,
+      "position": 9.620689655172415
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/offline-sleep-sounds-app"
+      ],
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 4.8
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/sound-mixer-app"
+      ],
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 7
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/white-noise-app"
+      ],
+      "clicks": 1,
+      "impressions": 61,
+      "ctr": 0.01639344262295082,
+      "position": 9.049180327868852
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/focus-sounds-app"
+      ],
+      "clicks": 1,
+      "impressions": 23,
+      "ctr": 0.043478260869565216,
+      "position": 7
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/blog/best-color-noise-for-adhd"
+      ],
+      "clicks": 1,
+      "impressions": 15,
+      "ctr": 0.06666666666666667,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR"
+      ],
+      "clicks": 1,
+      "impressions": 32,
+      "ctr": 0.03125,
+      "position": 8.9375
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR/blog/sons-de-chuva-vs-ruido-branco"
+      ],
+      "clicks": 1,
+      "impressions": 37,
+      "ctr": 0.02702702702702703,
+      "position": 4.135135135135135
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR/tinnitus-sounds-app"
+      ],
+      "clicks": 1,
+      "impressions": 15,
+      "ctr": 0.06666666666666667,
+      "position": 7.466666666666667
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/tinnitus-sounds-app"
+      ],
+      "clicks": 1,
+      "impressions": 270,
+      "ctr": 0.003703703703703704,
+      "position": 37.13333333333333
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/baby-sleep-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/blog"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 3.5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/blog/best-color-noise-for-adhd"
+      ],
+      "clicks": 0,
+      "impressions": 62,
+      "ctr": 0,
+      "position": 15.209677419354838
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/blog/binaural-beats-for-sleep-and-focus"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/blog/brown-noise-vs-white-noise-vs-pink-noise"
+      ],
+      "clicks": 0,
+      "impressions": 1362,
+      "ctr": 0,
+      "position": 24.584434654919235
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/blog/how-to-build-a-bedtime-routine"
+      ],
+      "clicks": 0,
+      "impressions": 81,
+      "ctr": 0,
+      "position": 47.51851851851852
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/blog/sounds-for-tinnitus-relief"
+      ],
+      "clicks": 0,
+      "impressions": 193,
+      "ctr": 0,
+      "position": 34.72538860103627
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/blog/white-noise-for-sleep"
+      ],
+      "clicks": 0,
+      "impressions": 694,
+      "ctr": 0,
+      "position": 43.40057636887608
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/calma-vs-bettersleep"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 29
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/calma-vs-calm"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 8.666666666666668
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/blog/best-sounds-for-studying"
+      ],
+      "clicks": 0,
+      "impressions": 61,
+      "ctr": 0,
+      "position": 7.524590163934426
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/blog/rain-sounds-vs-white-noise"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 3.2857142857142856
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/blog/sounds-for-tinnitus-relief"
+      ],
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/brown-noise-app"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/calma-vs-calm"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/focus-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 4.666666666666666
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/nature-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/offline-sleep-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 5.2
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/relaxing-sounds"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/sound-mixer-app"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/de/white-noise-app"
+      ],
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 8.903225806451612
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 6.166666666666667
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/baby-sleep-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 4.75
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/bio"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 9.333333333333334
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/blog/beneficios-de-los-sonidos-de-la-naturaleza-para-relajarse"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/blog/guided-breathing-techniques"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 51.5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/blog/how-to-build-a-bedtime-routine"
+      ],
+      "clicks": 0,
+      "impressions": 66,
+      "ctr": 0,
+      "position": 70.86363636363636
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/blog/mejores-sonidos-para-estudiar"
+      ],
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 15.67741935483871
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/blog/rain-sounds-for-better-sleep-and-focus"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/blog/ruido-blanco-para-dormir"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 61
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/blog/ruido-marron-vs-blanco-vs-rosa"
+      ],
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 42.64705882352941
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/blog/sounds-for-tinnitus-relief"
+      ],
+      "clicks": 0,
+      "impressions": 38,
+      "ctr": 0,
+      "position": 28.105263157894736
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/brown-noise-app"
+      ],
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 9.24
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/relaxing-sounds"
+      ],
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 7.214285714285714
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/sound-mixer-app"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 5.7
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/tinnitus-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 12.428571428571429
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/es/white-noise-app"
+      ],
+      "clicks": 0,
+      "impressions": 39,
+      "ctr": 0,
+      "position": 9.23076923076923
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/blog/bruit-de-pluie-vs-bruit-blanc"
+      ],
+      "clicks": 0,
+      "impressions": 52,
+      "ctr": 0,
+      "position": 4.4423076923076925
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/blog/bruit-marron-vs-blanc-vs-rose"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/blog/meilleurs-sons-pour-dormir"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 16.333333333333336
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/blog/meilleurs-sons-pour-etudier"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 9.375
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/focus-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 6.384615384615385
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/fr/white-noise-brown-noise-pink-noise"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/best-sleep-sounds-app-without-subscription"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/blog/benefits-of-nature-sounds-for-relaxation"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/blog/best-free-white-noise-app"
+      ],
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 9.75
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/blog/best-sounds-for-studying"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/blog/binaural-beats-for-sleep-and-focus"
+      ],
+      "clicks": 0,
+      "impressions": 141,
+      "ctr": 0,
+      "position": 8.581560283687942
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/blog/rain-sounds-vs-white-noise"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/calma-vs-bettersleep"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/calma-vs-calm"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/press"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/relaxing-sounds"
+      ],
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 8.333333333333332
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/sleep-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 9.16
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/sound-mixer-app"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/support"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/tinnitus-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ja/white-noise-app"
+      ],
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 8.3
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/best-sleep-sounds-app-without-subscription"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/blog"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 7.25
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/blog/best-free-white-noise-app"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/blog/best-sounds-for-sleep"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 9.666666666666666
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/blog/best-sounds-for-studying"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 13
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/blog/brown-noise-vs-white-noise-vs-pink-noise"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/blog/white-noise-for-sleep"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 8.8
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/brown-noise-app"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/calma-vs-bettersleep"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/relaxing-sounds"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 7.846153846153846
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/sleep-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 7.833333333333333
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/ko/sound-mixer-app"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 7.8
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/offline-sleep-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 6.333333333333333
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pl"
+      ],
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 6.266666666666667
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pl/baby-sleep-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pl/best-sleep-sounds-app-without-subscription"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pl/bio"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pl/blog/guided-breathing-techniques"
+      ],
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 19.44
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pl/blog/najlepsze-dzwieki-do-snu"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pl/blog/szum-brazowy-vs-bialy-vs-rozowy"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6.666666666666667
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pl/brown-noise-app"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pl/offline-sleep-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pl/sleep-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 7.625
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pl/white-noise-app"
+      ],
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 7.933333333333334
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/press"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR/best-sleep-sounds-app-without-subscription"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR/blog/best-color-noise-for-adhd"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 6.222222222222222
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR/blog/ruido-marrom-vs-branco-vs-rosa"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 26.5
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR/brown-noise-app"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 6.714285714285714
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR/focus-sounds-app"
+      ],
+      "clicks": 0,
+      "impressions": 50,
+      "ctr": 0,
+      "position": 7.86
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR/relaxing-sounds"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR/sound-mixer-app"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 4.8
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/pt-BR/white-noise-brown-noise-pink-noise"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 6.3
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/relaxing-sounds"
+      ],
+      "clicks": 0,
+      "impressions": 82,
+      "ctr": 0,
+      "position": 13.195121951219512
+    },
+    {
+      "keys": [
+        "https://www.calmasounds.com/white-noise-brown-noise-pink-noise"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 7
+    }
+  ]
+}
