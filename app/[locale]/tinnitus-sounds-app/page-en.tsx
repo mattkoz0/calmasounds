@@ -122,10 +122,15 @@ export default function WhiteNoiseAppPage() {
           Tinnitus Sounds App for Sleep and Calm
         </h1>
         <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-white/70 sm:text-lg">
-          Calma is a sound-masking app that lets you mix white, pink and brown noise
+          Calma is a sound-masking app that lets you mix{" "}
+          <Link href="/white-noise-app" className="underline underline-offset-4">white</Link>,{" "}
+          <Link href="/pink-noise-app" className="underline underline-offset-4">pink</Link> and{" "}
+          <Link href="/brown-noise-app" className="underline underline-offset-4">brown noise</Link>{" "}
           with rain and other nature sounds. The goal is not to treat tinnitus, but to
           create a comfortable background that may make it less noticeable in a quiet
-          room or at bedtime.
+          room or at bedtime. Our guide to{" "}
+          <Link href="/blog/sounds-for-tinnitus-relief" className="underline underline-offset-4">sounds for tinnitus relief</Link>{" "}
+          explains which options people try and what the research says.
         </p>
 
         <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">

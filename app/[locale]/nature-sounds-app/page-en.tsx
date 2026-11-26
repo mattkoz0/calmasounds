@@ -73,7 +73,7 @@ export default function NatureSoundsAppPage() {
           A nature sounds app for sleep and relaxation
         </h1>
         <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-white/70 sm:text-lg">
-          Mix steady rain, ocean waves, forest ambience and other nature sounds
+          Mix <a href="/rain-sounds-app" className="underline underline-offset-4">steady rain</a>, ocean waves, forest ambience and other nature sounds
           into a soundscape that fits your bedtime or relaxation routine. Calma
           works offline, lets you control each layer separately and offers a free
           version without a monthly subscription.

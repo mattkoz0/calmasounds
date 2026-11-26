@@ -129,7 +129,7 @@ export default function RainSoundsVsWhiteNoisePage() {
     >
       <ArticleSection id="is-rain-white-noise" title="Is rain considered white noise? The short answer">
         <p className="mt-4 leading-8 text-white/70">
-          The short answer is: <strong>usually no.</strong> White noise has a flat power spectrum. Many steady rain recordings put relatively more energy in lower frequencies and therefore sound closer to <strong>pink noise</strong>, but rain is not one fixed signal and its spectrum varies.
+          The short answer is: <strong>usually no.</strong> White noise has a flat power spectrum. Many steady rain recordings put relatively more energy in lower frequencies and therefore sound closer to <a href="/pink-noise-app" className="underline underline-offset-4"><strong>pink noise</strong></a>, but rain is not one fixed signal and its spectrum varies.
         </p>
         <div className="rounded-2xl border border-emerald-400/20 bg-emerald-400/10 p-5">
           <p className="font-semibold text-emerald-100">Take the 30-second listening test</p>
