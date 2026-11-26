@@ -1,0 +1,1605 @@
+{
+  "request": {
+    "startDate": "2026-10-02",
+    "endDate": "2026-11-26",
+    "dimensions": [
+      "device",
+      "date"
+    ],
+    "rowLimit": 25000,
+    "type": "web",
+    "dataState": "all"
+  },
+  "rows": [
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-21"
+      ],
+      "clicks": 14,
+      "impressions": 331,
+      "ctr": 0.04229607250755287,
+      "position": 11.546827794561933
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-18"
+      ],
+      "clicks": 12,
+      "impressions": 246,
+      "ctr": 0.04878048780487805,
+      "position": 11.235772357723578
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-24"
+      ],
+      "clicks": 11,
+      "impressions": 386,
+      "ctr": 0.02849740932642487,
+      "position": 11.124352331606218
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-02"
+      ],
+      "clicks": 8,
+      "impressions": 164,
+      "ctr": 0.04878048780487805,
+      "position": 10.298780487804878
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-16"
+      ],
+      "clicks": 8,
+      "impressions": 232,
+      "ctr": 0.034482758620689655,
+      "position": 10.642241379310345
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-01"
+      ],
+      "clicks": 7,
+      "impressions": 182,
+      "ctr": 0.038461538461538464,
+      "position": 11.868131868131869
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-09"
+      ],
+      "clicks": 7,
+      "impressions": 181,
+      "ctr": 0.03867403314917127,
+      "position": 16.12154696132597
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-12"
+      ],
+      "clicks": 7,
+      "impressions": 169,
+      "ctr": 0.04142011834319527,
+      "position": 10.325443786982248
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-19"
+      ],
+      "clicks": 6,
+      "impressions": 120,
+      "ctr": 0.05,
+      "position": 12.458333333333334
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-03"
+      ],
+      "clicks": 6,
+      "impressions": 245,
+      "ctr": 0.024489795918367346,
+      "position": 16.66122448979592
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-26"
+      ],
+      "clicks": 5,
+      "impressions": 151,
+      "ctr": 0.033112582781456956,
+      "position": 12.37748344370861
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-13"
+      ],
+      "clicks": 5,
+      "impressions": 173,
+      "ctr": 0.028901734104046242,
+      "position": 15.404624277456648
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-17"
+      ],
+      "clicks": 4,
+      "impressions": 140,
+      "ctr": 0.02857142857142857,
+      "position": 14.442857142857143
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-21"
+      ],
+      "clicks": 4,
+      "impressions": 138,
+      "ctr": 0.028985507246376812,
+      "position": 14.253623188405797
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-23"
+      ],
+      "clicks": 4,
+      "impressions": 127,
+      "ctr": 0.031496062992125984,
+      "position": 12.68503937007874
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-30"
+      ],
+      "clicks": 4,
+      "impressions": 149,
+      "ctr": 0.026845637583892617,
+      "position": 11.778523489932885
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-04"
+      ],
+      "clicks": 4,
+      "impressions": 190,
+      "ctr": 0.021052631578947368,
+      "position": 14.589473684210526
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-08"
+      ],
+      "clicks": 4,
+      "impressions": 149,
+      "ctr": 0.026845637583892617,
+      "position": 14.87248322147651
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-14"
+      ],
+      "clicks": 4,
+      "impressions": 216,
+      "ctr": 0.018518518518518517,
+      "position": 15.49074074074074
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-17"
+      ],
+      "clicks": 4,
+      "impressions": 299,
+      "ctr": 0.013377926421404682,
+      "position": 14.846153846153847
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-20"
+      ],
+      "clicks": 4,
+      "impressions": 234,
+      "ctr": 0.017094017094017096,
+      "position": 10.978632478632479
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-22"
+      ],
+      "clicks": 4,
+      "impressions": 300,
+      "ctr": 0.013333333333333334,
+      "position": 10.01
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-23"
+      ],
+      "clicks": 4,
+      "impressions": 334,
+      "ctr": 0.011976047904191617,
+      "position": 10.48502994011976
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-25"
+      ],
+      "clicks": 4,
+      "impressions": 266,
+      "ctr": 0.015037593984962405,
+      "position": 11.672932330827068
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-05"
+      ],
+      "clicks": 3,
+      "impressions": 94,
+      "ctr": 0.031914893617021274,
+      "position": 33.52127659574468
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-22"
+      ],
+      "clicks": 3,
+      "impressions": 198,
+      "ctr": 0.015151515151515152,
+      "position": 28.550505050505052
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-07"
+      ],
+      "clicks": 3,
+      "impressions": 159,
+      "ctr": 0.018867924528301886,
+      "position": 26.427672955974842
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-09"
+      ],
+      "clicks": 3,
+      "impressions": 190,
+      "ctr": 0.015789473684210527,
+      "position": 26.978947368421053
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-15"
+      ],
+      "clicks": 3,
+      "impressions": 284,
+      "ctr": 0.01056338028169014,
+      "position": 23.429577464788732
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-20"
+      ],
+      "clicks": 3,
+      "impressions": 171,
+      "ctr": 0.017543859649122806,
+      "position": 18.5906432748538
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-25"
+      ],
+      "clicks": 3,
+      "impressions": 137,
+      "ctr": 0.021897810218978103,
+      "position": 14.89051094890511
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-28"
+      ],
+      "clicks": 3,
+      "impressions": 225,
+      "ctr": 0.013333333333333334,
+      "position": 18.32
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-16"
+      ],
+      "clicks": 2,
+      "impressions": 251,
+      "ctr": 0.00796812749003984,
+      "position": 35.12749003984064
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-05"
+      ],
+      "clicks": 2,
+      "impressions": 175,
+      "ctr": 0.011428571428571429,
+      "position": 24.2
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-12"
+      ],
+      "clicks": 2,
+      "impressions": 209,
+      "ctr": 0.009569377990430622,
+      "position": 22.56937799043062
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-14"
+      ],
+      "clicks": 2,
+      "impressions": 201,
+      "ctr": 0.009950248756218905,
+      "position": 22.6318407960199
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-16"
+      ],
+      "clicks": 2,
+      "impressions": 263,
+      "ctr": 0.0076045627376425855,
+      "position": 19.0532319391635
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-21"
+      ],
+      "clicks": 2,
+      "impressions": 174,
+      "ctr": 0.011494252873563218,
+      "position": 19.43103448275862
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-24"
+      ],
+      "clicks": 2,
+      "impressions": 208,
+      "ctr": 0.009615384615384616,
+      "position": 19.298076923076923
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-25"
+      ],
+      "clicks": 2,
+      "impressions": 230,
+      "ctr": 0.008695652173913044,
+      "position": 20.195652173913043
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-05"
+      ],
+      "clicks": 2,
+      "impressions": 93,
+      "ctr": 0.021505376344086023,
+      "position": 10.204301075268818
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-07"
+      ],
+      "clicks": 2,
+      "impressions": 94,
+      "ctr": 0.02127659574468085,
+      "position": 13.595744680851064
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-10"
+      ],
+      "clicks": 2,
+      "impressions": 135,
+      "ctr": 0.014814814814814815,
+      "position": 14.414814814814815
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-14"
+      ],
+      "clicks": 2,
+      "impressions": 100,
+      "ctr": 0.02,
+      "position": 12.36
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-15"
+      ],
+      "clicks": 2,
+      "impressions": 95,
+      "ctr": 0.021052631578947368,
+      "position": 11.905263157894737
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-27"
+      ],
+      "clicks": 2,
+      "impressions": 155,
+      "ctr": 0.012903225806451613,
+      "position": 18.174193548387098
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-29"
+      ],
+      "clicks": 2,
+      "impressions": 134,
+      "ctr": 0.014925373134328358,
+      "position": 11.022388059701493
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-31"
+      ],
+      "clicks": 2,
+      "impressions": 136,
+      "ctr": 0.014705882352941176,
+      "position": 11.713235294117647
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-15"
+      ],
+      "clicks": 2,
+      "impressions": 209,
+      "ctr": 0.009569377990430622,
+      "position": 13.746411483253588
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-19"
+      ],
+      "clicks": 2,
+      "impressions": 245,
+      "ctr": 0.00816326530612245,
+      "position": 11.628571428571428
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-05"
+      ],
+      "clicks": 2,
+      "impressions": 8,
+      "ctr": 0.25,
+      "position": 5.625
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-03"
+      ],
+      "clicks": 1,
+      "impressions": 65,
+      "ctr": 0.015384615384615385,
+      "position": 29.6
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-04"
+      ],
+      "clicks": 1,
+      "impressions": 127,
+      "ctr": 0.007874015748031496,
+      "position": 31.88976377952756
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-08"
+      ],
+      "clicks": 1,
+      "impressions": 98,
+      "ctr": 0.01020408163265306,
+      "position": 24.775510204081634
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-14"
+      ],
+      "clicks": 1,
+      "impressions": 117,
+      "ctr": 0.008547008547008548,
+      "position": 29.128205128205128
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-15"
+      ],
+      "clicks": 1,
+      "impressions": 135,
+      "ctr": 0.007407407407407408,
+      "position": 29.192592592592593
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-24"
+      ],
+      "clicks": 1,
+      "impressions": 155,
+      "ctr": 0.0064516129032258064,
+      "position": 29.129032258064516
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-25"
+      ],
+      "clicks": 1,
+      "impressions": 177,
+      "ctr": 0.005649717514124294,
+      "position": 31.84180790960452
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-26"
+      ],
+      "clicks": 1,
+      "impressions": 179,
+      "ctr": 0.00558659217877095,
+      "position": 30.156424581005588
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-27"
+      ],
+      "clicks": 1,
+      "impressions": 147,
+      "ctr": 0.006802721088435374,
+      "position": 23.3265306122449
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-02"
+      ],
+      "clicks": 1,
+      "impressions": 205,
+      "ctr": 0.004878048780487805,
+      "position": 23.492682926829268
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-06"
+      ],
+      "clicks": 1,
+      "impressions": 154,
+      "ctr": 0.006493506493506494,
+      "position": 24.993506493506494
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-10"
+      ],
+      "clicks": 1,
+      "impressions": 233,
+      "ctr": 0.004291845493562232,
+      "position": 24.30472103004292
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-17"
+      ],
+      "clicks": 1,
+      "impressions": 253,
+      "ctr": 0.003952569169960474,
+      "position": 19.09090909090909
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-02"
+      ],
+      "clicks": 1,
+      "impressions": 78,
+      "ctr": 0.01282051282051282,
+      "position": 10.564102564102564
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-03"
+      ],
+      "clicks": 1,
+      "impressions": 83,
+      "ctr": 0.012048192771084338,
+      "position": 11.650602409638553
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-04"
+      ],
+      "clicks": 1,
+      "impressions": 91,
+      "ctr": 0.01098901098901099,
+      "position": 13.835164835164836
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-06"
+      ],
+      "clicks": 1,
+      "impressions": 117,
+      "ctr": 0.008547008547008548,
+      "position": 16.914529914529915
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-09"
+      ],
+      "clicks": 1,
+      "impressions": 84,
+      "ctr": 0.011904761904761904,
+      "position": 14.821428571428571
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-11"
+      ],
+      "clicks": 1,
+      "impressions": 105,
+      "ctr": 0.009523809523809525,
+      "position": 15.104761904761904
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-12"
+      ],
+      "clicks": 1,
+      "impressions": 115,
+      "ctr": 0.008695652173913044,
+      "position": 12.765217391304347
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-16"
+      ],
+      "clicks": 1,
+      "impressions": 115,
+      "ctr": 0.008695652173913044,
+      "position": 13.547826086956523
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-18"
+      ],
+      "clicks": 1,
+      "impressions": 105,
+      "ctr": 0.009523809523809525,
+      "position": 16.371428571428574
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-22"
+      ],
+      "clicks": 1,
+      "impressions": 128,
+      "ctr": 0.0078125,
+      "position": 14.109375
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-24"
+      ],
+      "clicks": 1,
+      "impressions": 139,
+      "ctr": 0.007194244604316547,
+      "position": 12.007194244604317
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-05"
+      ],
+      "clicks": 1,
+      "impressions": 147,
+      "ctr": 0.006802721088435374,
+      "position": 16.306122448979593
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-06"
+      ],
+      "clicks": 1,
+      "impressions": 155,
+      "ctr": 0.0064516129032258064,
+      "position": 12.374193548387098
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-07"
+      ],
+      "clicks": 1,
+      "impressions": 166,
+      "ctr": 0.006024096385542169,
+      "position": 15.325301204819278
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-10"
+      ],
+      "clicks": 1,
+      "impressions": 195,
+      "ctr": 0.005128205128205128,
+      "position": 16.302564102564105
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-11-11"
+      ],
+      "clicks": 1,
+      "impressions": 146,
+      "ctr": 0.00684931506849315,
+      "position": 14.876712328767123
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-13"
+      ],
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 10
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-16"
+      ],
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 7.5
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-28"
+      ],
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 35.5
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-04"
+      ],
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 10.375
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-12"
+      ],
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 12.25
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-13"
+      ],
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 6.142857142857143
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-14"
+      ],
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 5.428571428571429
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-15"
+      ],
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 5.285714285714286
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-20"
+      ],
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 4.142857142857142
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-25"
+      ],
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 8.5
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-02"
+      ],
+      "clicks": 0,
+      "impressions": 76,
+      "ctr": 0,
+      "position": 22.82894736842105
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-06"
+      ],
+      "clicks": 0,
+      "impressions": 106,
+      "ctr": 0,
+      "position": 29.32075471698113
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-07"
+      ],
+      "clicks": 0,
+      "impressions": 98,
+      "ctr": 0,
+      "position": 29.06122448979592
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-09"
+      ],
+      "clicks": 0,
+      "impressions": 67,
+      "ctr": 0,
+      "position": 26.686567164179106
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-10"
+      ],
+      "clicks": 0,
+      "impressions": 88,
+      "ctr": 0,
+      "position": 28.647727272727273
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-11"
+      ],
+      "clicks": 0,
+      "impressions": 72,
+      "ctr": 0,
+      "position": 21.48611111111111
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-12"
+      ],
+      "clicks": 0,
+      "impressions": 95,
+      "ctr": 0,
+      "position": 24.073684210526316
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-13"
+      ],
+      "clicks": 0,
+      "impressions": 121,
+      "ctr": 0,
+      "position": 27.56198347107438
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-17"
+      ],
+      "clicks": 0,
+      "impressions": 114,
+      "ctr": 0,
+      "position": 31.973684210526315
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-18"
+      ],
+      "clicks": 0,
+      "impressions": 173,
+      "ctr": 0,
+      "position": 32.872832369942195
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-19"
+      ],
+      "clicks": 0,
+      "impressions": 111,
+      "ctr": 0,
+      "position": 29.27027027027027
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-20"
+      ],
+      "clicks": 0,
+      "impressions": 200,
+      "ctr": 0,
+      "position": 25.735
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-21"
+      ],
+      "clicks": 0,
+      "impressions": 147,
+      "ctr": 0,
+      "position": 29.496598639455783
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-23"
+      ],
+      "clicks": 0,
+      "impressions": 135,
+      "ctr": 0,
+      "position": 29.666666666666668
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-28"
+      ],
+      "clicks": 0,
+      "impressions": 202,
+      "ctr": 0,
+      "position": 26.301980198019802
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-29"
+      ],
+      "clicks": 0,
+      "impressions": 129,
+      "ctr": 0,
+      "position": 26.62015503875969
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-30"
+      ],
+      "clicks": 0,
+      "impressions": 230,
+      "ctr": 0,
+      "position": 25.408695652173915
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-10-31"
+      ],
+      "clicks": 0,
+      "impressions": 134,
+      "ctr": 0,
+      "position": 25.02238805970149
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-01"
+      ],
+      "clicks": 0,
+      "impressions": 223,
+      "ctr": 0,
+      "position": 28.1390134529148
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-03"
+      ],
+      "clicks": 0,
+      "impressions": 235,
+      "ctr": 0,
+      "position": 25.29787234042553
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-04"
+      ],
+      "clicks": 0,
+      "impressions": 227,
+      "ctr": 0,
+      "position": 22.704845814977972
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-08"
+      ],
+      "clicks": 0,
+      "impressions": 229,
+      "ctr": 0,
+      "position": 28.602620087336245
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-11"
+      ],
+      "clicks": 0,
+      "impressions": 140,
+      "ctr": 0,
+      "position": 22.364285714285714
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-13"
+      ],
+      "clicks": 0,
+      "impressions": 236,
+      "ctr": 0,
+      "position": 22.885593220338983
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-18"
+      ],
+      "clicks": 0,
+      "impressions": 236,
+      "ctr": 0,
+      "position": 16.58898305084746
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-19"
+      ],
+      "clicks": 0,
+      "impressions": 164,
+      "ctr": 0,
+      "position": 17.682926829268293
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-20"
+      ],
+      "clicks": 0,
+      "impressions": 188,
+      "ctr": 0,
+      "position": 18.03723404255319
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-22"
+      ],
+      "clicks": 0,
+      "impressions": 191,
+      "ctr": 0,
+      "position": 20.80628272251309
+    },
+    {
+      "keys": [
+        "DESKTOP",
+        "2026-11-23"
+      ],
+      "clicks": 0,
+      "impressions": 236,
+      "ctr": 0,
+      "position": 17.322033898305083
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-08"
+      ],
+      "clicks": 0,
+      "impressions": 121,
+      "ctr": 0,
+      "position": 15.49586776859504
+    },
+    {
+      "keys": [
+        "MOBILE",
+        "2026-10-13"
+      ],
+      "clicks": 0,
+      "impressions": 121,
+      "ctr": 0,
+      "position": 12.933884297520661
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-02"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4.5
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-03"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-04"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-05"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-06"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 10.285714285714286
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-07"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 8.666666666666668
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-08"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-09"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-10"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-11"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-12"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-15"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-17"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3.5
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-18"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-20"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 4.6
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-22"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 9.666666666666666
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-24"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 14.5
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-26"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4.5
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-27"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-29"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 35.333333333333336
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-10-30"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 9.666666666666666
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-01"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-02"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-03"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-06"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.75
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-07"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-08"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 6.2
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-09"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-10"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 5.333333333333333
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-11"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 10.142857142857142
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-16"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 18
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-17"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 7.8
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-18"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 7.75
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-19"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 10.833333333333334
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-21"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 5.2
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-22"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7.666666666666667
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-23"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 6.777777777777778
+    },
+    {
+      "keys": [
+        "TABLET",
+        "2026-11-24"
+      ],
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 4.125
+    }
+  ]
+}
