@@ -95,7 +95,7 @@ export default function FocusSoundsAppPage() {
           </a>
 
           <Link
-            href="/"
+            href="/ko"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
             홈으로 돌아가기
@@ -196,7 +196,7 @@ export default function FocusSoundsAppPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <Link
-            href="/blog/best-sounds-for-studying"
+            href="/ko/blog/best-sounds-for-studying"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">공부할 때 좋은 최고의 소리</h3>
@@ -205,7 +205,7 @@ export default function FocusSoundsAppPage() {
             </p>
           </Link>
           <Link
-            href="/blog/binaural-beats-for-sleep-and-focus"
+            href="/ko/blog/binaural-beats-for-sleep-and-focus"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">바이노럴 비트의 효과</h3>

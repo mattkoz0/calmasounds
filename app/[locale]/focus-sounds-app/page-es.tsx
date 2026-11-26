@@ -102,7 +102,7 @@ export default function FocusSoundsAppPage() {
           </a>
 
           <a
-            href="/"
+            href="/es"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
             Volver al inicio
@@ -205,7 +205,7 @@ export default function FocusSoundsAppPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/es/blog/best-sounds-for-studying"
+            href="/es/blog/mejores-sonidos-para-estudiar"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Mejores Sonidos para Estudiar</h3>
@@ -232,7 +232,7 @@ export default function FocusSoundsAppPage() {
             </p>
           </a>
           <a
-            href="/es/blog/brown-noise-vs-white-noise-vs-pink-noise"
+            href="/es/blog/ruido-marron-vs-blanco-vs-rosa"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Ruido Marrón vs Blanco vs Rosa</h3>

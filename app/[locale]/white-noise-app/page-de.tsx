@@ -161,7 +161,7 @@ export default function WhiteNoiseAppPage() {
           </a>
 
           <a
-            href="/"
+            href="/de"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
             Zur Startseite
@@ -264,7 +264,7 @@ export default function WhiteNoiseAppPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/de/blog/white-noise-for-sleep"
+            href="/de/blog/weisses-rauschen-zum-schlafen"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Weißes Rauschen zum Schlafen</h3>
@@ -273,7 +273,7 @@ export default function WhiteNoiseAppPage() {
             </p>
           </a>
           <a
-            href="/de/blog/brown-noise-vs-white-noise-vs-pink-noise"
+            href="/de/blog/braunes-vs-weisses-vs-rosa-rauschen"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Rauschfarben erklärt</h3>

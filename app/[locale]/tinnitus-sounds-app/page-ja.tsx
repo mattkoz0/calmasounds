@@ -125,7 +125,7 @@ export default function WhiteNoiseAppPage() {
           </a>
 
           <a
-            href="/"
+            href="/ja"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
             ホームページに戻る
@@ -225,7 +225,7 @@ export default function WhiteNoiseAppPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/blog/white-noise-for-sleep"
+            href="/ja/blog/white-noise-for-sleep"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">睡眠のための耳鳴り緩和音</h3>
@@ -234,7 +234,7 @@ export default function WhiteNoiseAppPage() {
             </p>
           </a>
           <a
-            href="/blog/brown-noise-vs-white-noise-vs-pink-noise"
+            href="/ja/blog/brown-noise-vs-white-noise-vs-pink-noise"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">ノイズの色の解説</h3>

@@ -103,7 +103,7 @@ export default function RelaxingSoundsPage() {
           </a>
 
           <a
-            href="/"
+            href="/es"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
             Volver a inicio
@@ -206,7 +206,7 @@ export default function RelaxingSoundsPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/es/blog/benefits-of-nature-sounds-for-relaxation"
+            href="/es/blog/beneficios-de-los-sonidos-de-la-naturaleza-para-relajarse"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Beneficios de los Sonidos de la Naturaleza</h3>
@@ -224,7 +224,7 @@ export default function RelaxingSoundsPage() {
             </p>
           </a>
           <a
-            href="/es/blog/best-sounds-for-sleep"
+            href="/es/blog/mejores-sonidos-para-dormir"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Mejores Sonidos para Dormir</h3>

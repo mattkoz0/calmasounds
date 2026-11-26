@@ -102,7 +102,7 @@ export default function WhiteNoiseAppPage() {
           </a>
 
           <a
-            href="/"
+            href="/es"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
             Volver al inicio
@@ -205,7 +205,7 @@ export default function WhiteNoiseAppPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/es/blog/benefits-of-nature-sounds-for-relaxation"
+            href="/es/blog/beneficios-de-los-sonidos-de-la-naturaleza-para-relajarse"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Beneficios de los Sonidos de la Naturaleza</h3>
@@ -223,7 +223,7 @@ export default function WhiteNoiseAppPage() {
             </p>
           </a>
           <a
-            href="/es/blog/rain-sounds-vs-white-noise"
+            href="/es/blog/sonido-de-lluvia-vs-ruido-blanco"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Lluvia vs Ruido Blanco</h3>
@@ -232,7 +232,7 @@ export default function WhiteNoiseAppPage() {
             </p>
           </a>
           <a
-            href="/es/blog/brown-noise-vs-white-noise-vs-pink-noise"
+            href="/es/blog/ruido-marron-vs-blanco-vs-rosa"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Colores de Ruido Explicados</h3>

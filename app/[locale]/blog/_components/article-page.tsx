@@ -374,7 +374,7 @@ export async function ArticlePage({
                     {topicCopy.titles[link.title] ?? link.title}
                   </span>
                 ) : (
-                  <Link key={link.href} href={link.href} className="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sm text-white/75 transition hover:bg-white/10 hover:text-white">
+                  <Link key={link.href} href={getLocalizedHref(link.href)} className="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sm text-white/75 transition hover:bg-white/10 hover:text-white">
                     {topicCopy.titles[link.title] ?? link.title}
                   </Link>
                 );

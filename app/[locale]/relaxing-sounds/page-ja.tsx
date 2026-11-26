@@ -93,7 +93,7 @@ export default function RelaxingSoundsPage() {
           </a>
 
           <a
-            href="/"
+            href="/ja"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
             ホームページに戻る
@@ -193,7 +193,7 @@ export default function RelaxingSoundsPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/blog/benefits-of-nature-sounds-for-relaxation"
+            href="/ja/blog/benefits-of-nature-sounds-for-relaxation"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">自然の音の利点</h3>
@@ -202,7 +202,7 @@ export default function RelaxingSoundsPage() {
             </p>
           </a>
           <a
-            href="/blog/guided-breathing-techniques"
+            href="/ja/blog/guided-breathing-techniques"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">ガイド付き呼吸法</h3>

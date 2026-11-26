@@ -94,7 +94,7 @@ export default function SoundMixerAppPage() {
           </a>
 
           <a
-            href="/"
+            href="/ja"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
             ホームページに戻る
@@ -194,7 +194,7 @@ export default function SoundMixerAppPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/blog/rain-sounds-vs-white-noise"
+            href="/ja/blog/rain-sounds-vs-white-noise"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">雨の音 vs ホワイトノイズ</h3>
@@ -203,7 +203,7 @@ export default function SoundMixerAppPage() {
             </p>
           </a>
           <a
-            href="/blog/brown-noise-vs-white-noise-vs-pink-noise"
+            href="/ja/blog/brown-noise-vs-white-noise-vs-pink-noise"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">ノイズの色</h3>

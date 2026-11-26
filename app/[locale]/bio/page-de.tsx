@@ -38,7 +38,7 @@ export default function BioPage() {
   return (
     <main className="min-h-screen bg-slate-950 px-6 py-10 text-white">
       <div className="mx-auto flex max-w-md flex-col items-center">
-        <a href="/" className="flex items-center justify-center">
+        <a href="/de" className="flex items-center justify-center">
           <Image
             src="/logo.png"
             alt="Calma Sounds Logo - Schlaf & Entspannung App"
@@ -81,7 +81,7 @@ export default function BioPage() {
             </a>
 
             <a
-                href="/"
+                href="/de"
                 className="flex items-center justify-center gap-3 rounded-2xl border border-white/20 bg-gradient-to-br from-violet-500/20 via-white/10 to-slate-800/40 px-6 py-4 text-center font-medium text-white shadow-lg shadow-black/20 transition hover:border-white/30 hover:from-violet-500/30 hover:via-white/15 hover:to-slate-700/50"
             >
                 <FaGlobe className="text-lg" />

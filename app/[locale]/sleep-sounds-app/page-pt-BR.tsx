@@ -204,7 +204,7 @@ export default function SleepSoundsAppPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/pt-BR/blog/best-sounds-for-sleep"
+            href="/pt-BR/blog/melhores-sons-para-dormir"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Melhores Sons para Dormir</h3>

@@ -102,7 +102,7 @@ export default function RelaxingSoundsPage() {
           </a>
 
           <Link
-            href="/"
+            href="/fr"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
             Retour à l'accueil
@@ -205,7 +205,7 @@ export default function RelaxingSoundsPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <Link
-            href="/fr/blog/benefits-of-nature-sounds-for-relaxation"
+            href="/fr/blog/bienfaits-des-sons-de-la-nature-pour-la-relaxation"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Bienfaits des sons de la nature</h3>

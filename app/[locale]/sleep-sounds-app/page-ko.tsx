@@ -95,7 +95,7 @@ export default function SleepSoundsAppPage() {
           </a>
 
           <Link
-            href="/"
+            href="/ko"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
             홈으로 돌아가기
@@ -196,7 +196,7 @@ export default function SleepSoundsAppPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <Link
-            href="/blog/best-sounds-for-sleep"
+            href="/ko/blog/best-sounds-for-sleep"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">최고의 수면 사운드 가이드</h3>
@@ -205,7 +205,7 @@ export default function SleepSoundsAppPage() {
             </p>
           </Link>
           <Link
-            href="/blog/how-to-build-a-bedtime-routine"
+            href="/ko/blog/how-to-build-a-bedtime-routine"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">올바른 취침 루틴 만들기</h3>

@@ -204,7 +204,7 @@ export default function SoundMixerAppPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/pt-BR/blog/rain-sounds-vs-white-noise"
+            href="/pt-BR/blog/sons-de-chuva-vs-ruido-branco"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Sons de Chuva vs Ruído Branco</h3>
@@ -213,7 +213,7 @@ export default function SoundMixerAppPage() {
             </p>
           </a>
           <a
-            href="/pt-BR/blog/brown-noise-vs-white-noise-vs-pink-noise"
+            href="/pt-BR/blog/ruido-marrom-vs-branco-vs-rosa"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">As Cores do Ruído</h3>

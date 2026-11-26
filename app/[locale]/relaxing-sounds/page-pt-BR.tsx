@@ -204,7 +204,7 @@ export default function RelaxingSoundsPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/pt-BR/blog/benefits-of-nature-sounds-for-relaxation"
+            href="/pt-BR/blog/beneficios-dos-sons-da-natureza-para-relaxar"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Benefícios dos Sons da Natureza</h3>

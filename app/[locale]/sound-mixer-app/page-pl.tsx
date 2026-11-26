@@ -97,7 +97,7 @@ export default function SoundMixerAppPage() {
           </a>
 
           <a
-            href="/"
+            href="/pl"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
             Wróć do strony głównej
@@ -200,7 +200,7 @@ export default function SoundMixerAppPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/blog/rain-sounds-vs-white-noise"
+            href="/pl/blog/dzwieki-deszczu-vs-bialy-szum"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Dźwięki deszczu vs Biały Szum</h3>
@@ -209,7 +209,7 @@ export default function SoundMixerAppPage() {
             </p>
           </a>
           <a
-            href="/blog/brown-noise-vs-white-noise-vs-pink-noise"
+            href="/pl/blog/szum-brazowy-vs-bialy-vs-rozowy"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Kolory szumu</h3>

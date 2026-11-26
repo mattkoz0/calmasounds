@@ -96,7 +96,7 @@ export default function SleepSoundsAppPage() {
           </a>
 
           <a
-            href="/"
+            href="/pl"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
             Wróć do strony głównej
@@ -199,7 +199,7 @@ export default function SleepSoundsAppPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/blog/best-sounds-for-sleep"
+            href="/pl/blog/najlepsze-dzwieki-do-snu"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Najlepsze dźwięki do snu</h3>
@@ -208,7 +208,7 @@ export default function SleepSoundsAppPage() {
             </p>
           </a>
           <a
-            href="/blog/how-to-build-a-bedtime-routine"
+            href="/pl/blog/how-to-build-a-bedtime-routine"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Jak zbudować wieczorną rutynę</h3>

@@ -163,7 +163,7 @@ export default function WhiteNoiseAppPage() {
           </a>
 
           <Link
-            href="/"
+            href="/fr"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
             Retour à l'accueil
@@ -266,7 +266,7 @@ export default function WhiteNoiseAppPage() {
 
         <div className="grid gap-6 md:grid-cols-2">
           <Link
-            href="/fr/blog/white-noise-for-sleep"
+            href="/fr/blog/bruit-blanc-pour-dormir"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Le bruit blanc pour dormir</h3>
@@ -275,7 +275,7 @@ export default function WhiteNoiseAppPage() {
             </p>
           </Link>
           <Link
-            href="/fr/blog/brown-noise-vs-white-noise-vs-pink-noise"
+            href="/fr/blog/bruit-marron-vs-blanc-vs-rose"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Les couleurs du bruit</h3>
@@ -293,7 +293,7 @@ export default function WhiteNoiseAppPage() {
             </p>
           </Link>
           <Link
-            href="/fr/blog/rain-sounds-vs-white-noise"
+            href="/fr/blog/bruit-de-pluie-vs-bruit-blanc"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Pluie vs bruit blanc</h3>
