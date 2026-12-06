@@ -152,7 +152,7 @@ export default function BestFreeWhiteNoiseAppPage() {
 
       <ArticleSection id="why-calma" title="Where Calma fits in this checklist">
         <p>
-          Calma is designed for people who value custom mixing and offline use over sleep tracking, stories or an account-based platform. Its free mixer supports three simultaneous layers, and the full library contains more than 190 sounds. Premium access is available as a one-time lifetime unlock rather than a recurring subscription.
+          Calma is designed for people who value custom mixing and offline use over sleep tracking, stories or an account-based platform. Its free mixer supports three simultaneous layers, and the full library contains more than 190 sounds. Premium access is available as a one-time lifetime unlock rather than a recurring subscription. The full feature list is on the <a href="/sleep-sounds-app" className="underline underline-offset-4">Calma sleep sounds app</a> page.
         </p>
         <div className="mt-6 space-y-4">
           <div className="rounded-2xl border border-white/10 bg-white/5 p-5">

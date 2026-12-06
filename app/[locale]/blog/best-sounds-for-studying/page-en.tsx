@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { ArticlePage } from "../_components/article-page";
 import { ArticleSection } from "../_components/article-section";
 import { AudioPlayer } from "../_components/audio-player";
+import { CURRENT_YEAR } from "@/app/utils/year";
 
 export const metadata: Metadata = {
-  title: "Best Sounds for Studying & Focus (2026 Guide) | Calma Blog",
+  title: `Best Sounds for Studying & Focus (${CURRENT_YEAR} Guide) | Calma Blog`,
   description:
     "Discover the best sounds for studying, from brown noise for ADHD to lo-fi ambient tracks. Learn how to increase concentration and focus deeply.",
   keywords: [
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/blog/best-sounds-for-studying",
   },
   openGraph: {
-    title: "Best Sounds for Studying & Focus (2026 Guide)",
+    title: `Best Sounds for Studying & Focus (${CURRENT_YEAR} Guide)`,
     description:
       "Discover the best sounds for studying, from brown noise for ADHD to lo-fi ambient tracks. Learn how to increase concentration and focus deeply.",
     url: "https://www.calmasounds.com/blog/best-sounds-for-studying",

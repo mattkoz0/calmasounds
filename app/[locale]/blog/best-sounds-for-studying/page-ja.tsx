@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { ArticlePage } from "../_components/article-page";
 import { ArticleSection } from "../_components/article-section";
 import { AudioPlayer } from "../_components/audio-player";
+import { CURRENT_YEAR } from "@/app/utils/year";
 
 export const metadata: Metadata = {
-  title: "勉強と集中に最適な音（2026年ガイド）| Calmaブログ",
+  title: `勉強と集中に最適な音（${CURRENT_YEAR}年ガイド）| Calmaブログ`,
   description:
     "ADHD向けのブラウンノイズからLo-Fiアンビエントトラックまで、勉強に最適な音を紹介します。集中力と生産性を高めましょう。",
   keywords: [
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/ja/blog/best-sounds-for-studying",
   },
   openGraph: {
-    title: "勉強と集中に最適な音（2026年ガイド）| Calmaブログ",
+    title: `勉強と集中に最適な音（${CURRENT_YEAR}年ガイド）| Calmaブログ`,
     description:
       "ADHD向けのブラウンノイズからLo-Fiアンビエントトラックまで、勉強に最適な音を紹介します。集中力と生産性を高めましょう。",
     url: "https://www.calmasounds.com/ja/blog/best-sounds-for-studying",
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "勉強と集中に最適な音（2026年ガイド）",
+    title: `勉強と集中に最適な音（${CURRENT_YEAR}年ガイド）`,
     description:
       "ADHD向けのブラウンノイズからLo-Fiアンビエントトラックまで、勉強に最適な音を紹介します。",
   },

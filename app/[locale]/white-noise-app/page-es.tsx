@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { CURRENT_YEAR } from "@/app/utils/year";
 
 export const metadata: Metadata = {
-  title: "Mejor App de Ruido Blanco Gratis 2026 | Calma",
+  title: `Mejor App de Ruido Blanco Gratis ${CURRENT_YEAR} | Calma`,
   description:
     "¿Buscas la mejor app de ruido blanco? Mezcla ruido blanco, marrón, rosa y sonidos de la naturaleza para dormir, TDAH, bebés o tinnitus. versión gratuita disponible, funciona offline.",
   keywords: [
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/es/white-noise-app",
   },
   openGraph: {
-    title: "Mejor App de Ruido Blanco Gratis 2026 | Dormir, TDAH, Bebés | Calma",
+    title: `Mejor App de Ruido Blanco Gratis ${CURRENT_YEAR} | Dormir, TDAH, Bebés | Calma`,
     description:
     "¿Buscas la mejor app de ruido blanco? Mezcla ruido blanco, marrón, rosa y sonidos de la naturaleza para dormir, TDAH, bebés o tinnitus. versión gratuita disponible.",
     url: "https://www.calmasounds.com/es/white-noise-app",

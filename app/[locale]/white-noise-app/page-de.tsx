@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { CURRENT_YEAR } from "@/app/utils/year";
 
 export const metadata: Metadata = {
-  title: "Beste Kostenlose White Noise App 2026 | Calma",
+  title: `Beste Kostenlose White Noise App ${CURRENT_YEAR} | Calma`,
   description:
     "Suchen Sie die beste White Noise App? Mischen Sie weißes, braunes und rosa Rauschen mit Naturklängen für Schlaf, ADHS, Babys oder Tinnitus. 100% kostenlos, ohne Werbung, offline nutzbar.",
   keywords: [

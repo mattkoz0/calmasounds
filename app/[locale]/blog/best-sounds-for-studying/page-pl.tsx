@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { ArticlePage } from "../_components/article-page";
 import { ArticleSection } from "../_components/article-section";
 import { AudioPlayer } from "../_components/audio-player";
+import { CURRENT_YEAR } from "@/app/utils/year";
 
 export const metadata: Metadata = {
-  title: "Najlepsze dźwięki do nauki i koncentracji (2026) | Blog Calma",
+  title: `Najlepsze dźwięki do nauki i koncentracji (${CURRENT_YEAR}) | Blog Calma`,
   description:
     "Odkryj najlepsze dźwięki do nauki. Sprawdź, jak brązowy szum dla ADHD, biały szum i dźwięki natury pomagają wejść w stan głębokiego skupienia.",
   keywords: [
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/pl/blog/best-sounds-for-studying",
   },
   openGraph: {
-    title: "Najlepsze dźwięki do nauki i koncentracji (2026)",
+    title: `Najlepsze dźwięki do nauki i koncentracji (${CURRENT_YEAR})`,
     description:
       "Odkryj najlepsze dźwięki do nauki. Sprawdź, jak brązowy szum dla ADHD, biały szum i dźwięki natury pomagają wejść w stan głębokiego skupienia.",
     url: "https://www.calmasounds.com/pl/blog/best-sounds-for-studying",
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Najlepsze dźwięki do nauki i koncentracji (2026)",
+    title: `Najlepsze dźwięki do nauki i koncentracji (${CURRENT_YEAR})`,
     description:
       "Odkryj najlepsze dźwięki do nauki. Sprawdź, jak brązowy szum dla ADHD, biały szum i dźwięki natury pomagają w skupieniu.",
   },

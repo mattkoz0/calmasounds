@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { CURRENT_YEAR } from "@/app/utils/year";
 
 export const metadata: Metadata = {
-  title: "Meilleure App de Bruit Blanc Gratuite 2026 | Calma",
+  title: `Meilleure App de Bruit Blanc Gratuite ${CURRENT_YEAR} | Calma`,
   description:
     "Vous cherchez la meilleure appli de bruit blanc ? Mélangez bruit blanc, brun, rose et sons de la nature pour dormir, TDAH, bébés ou acouphènes. version gratuite disponible, fonctionne hors ligne.",
   keywords: [

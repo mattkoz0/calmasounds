@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { ArticlePage } from "../_components/article-page";
 import { ArticleSection } from "../_components/article-section";
 import { AudioPlayer } from "../_components/audio-player";
+import { CURRENT_YEAR } from "@/app/utils/year";
 
 export const metadata: Metadata = {
-  title: "Beste Sounds zum Lernen & Fokus (Guide 2026) | Calma Blog",
+  title: `Beste Sounds zum Lernen & Fokus (Guide ${CURRENT_YEAR}) | Calma Blog`,
   description:
     "Finde die besten Sounds zum Lernen, von braunem Rauschen für ADHS bis hin zu Lo-Fi-Ambient-Tracks. Steigere deine Konzentration und deinen Fokus.",
   keywords: [
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/de/blog/best-sounds-for-studying",
   },
   openGraph: {
-    title: "Beste Sounds zum Lernen & Fokus (Guide 2026) | Calma Blog",
+    title: `Beste Sounds zum Lernen & Fokus (Guide ${CURRENT_YEAR}) | Calma Blog`,
     description:
       "Finde die besten Sounds zum Lernen, von braunem Rauschen für ADHS bis hin zu Lo-Fi-Ambient-Tracks. Steigere deine Konzentration und deinen Fokus.",
     url: "https://www.calmasounds.com/de/blog/best-sounds-for-studying",
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Beste Sounds zum Lernen & Fokus (Guide 2026)",
+    title: `Beste Sounds zum Lernen & Fokus (Guide ${CURRENT_YEAR})`,
     description:
       "Finde die besten Sounds zum Lernen, von braunem Rauschen für ADHS bis hin zu Lo-Fi-Ambient-Tracks.",
   },

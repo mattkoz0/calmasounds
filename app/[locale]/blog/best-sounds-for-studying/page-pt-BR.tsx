@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { ArticlePage } from "../_components/article-page";
 import { ArticleSection } from "../_components/article-section";
 import { AudioPlayer } from "../_components/audio-player";
+import { CURRENT_YEAR } from "@/app/utils/year";
 
 export const metadata: Metadata = {
-  title: "Melhores sons para estudar e focar (Guia 2026) | Blog do Calma",
+  title: `Melhores sons para estudar e focar (Guia ${CURRENT_YEAR}) | Blog do Calma`,
   description:
     "Descubra os melhores sons para estudar, do ruído marrom para TDAH a faixas ambientais de lo-fi. Aumente sua concentração e foco profundo.",
   keywords: [
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/pt-BR/blog/best-sounds-for-studying",
   },
   openGraph: {
-    title: "Melhores sons para estudar e focar (Guia 2026) | Blog do Calma",
+    title: `Melhores sons para estudar e focar (Guia ${CURRENT_YEAR}) | Blog do Calma`,
     description:
       "Descubra os melhores sons para estudar, do ruído marrom para TDAH a faixas ambientais de lo-fi. Aumente sua concentração e foco profundo.",
     url: "https://www.calmasounds.com/pt-BR/blog/best-sounds-for-studying",
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Melhores sons para estudar e focar (Guia 2026)",
+    title: `Melhores sons para estudar e focar (Guia ${CURRENT_YEAR})`,
     description:
       "Descubra os melhores sons para estudar, do ruído marrom para TDAH a faixas ambientais de lo-fi.",
   },

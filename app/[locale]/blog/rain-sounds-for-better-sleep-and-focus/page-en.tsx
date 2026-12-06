@@ -186,6 +186,9 @@ export default function RainSoundsBlogPage() {
             </ol>
           </div>
         </div>
+        <p className="mt-6 leading-8 text-white/70">
+          For the bedtime routine, a <a href="/sleep-sounds-app" className="underline underline-offset-4">free sleep sounds app</a> with a timer makes the last two steps easy: save one rain mix and reuse the same volume every night instead of searching for a new video.
+        </p>
       </ArticleSection>
 
       <ArticleSection id="mistakes" title="Common mistakes that make rain less useful">

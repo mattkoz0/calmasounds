@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { ArticlePage } from "../_components/article-page";
 import { ArticleSection } from "../_components/article-section";
 import { AudioPlayer } from "../_components/audio-player";
+import { CURRENT_YEAR } from "@/app/utils/year";
 
 export const metadata: Metadata = {
-  title: "공부와 집중에 좋은 소리 (2026년 가이드) | Calma 블로그",
+  title: `공부와 집중에 좋은 소리 (${CURRENT_YEAR}년 가이드) | Calma 블로그`,
   description:
     "ADHD를 위한 브라운노이즈부터 로파이 앰비언트 음악까지, 공부에 가장 효과적인 소리들을 확인하고 집중력과 작업 능률을 극대화해 보세요.",
   keywords: [
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/ko/blog/best-sounds-for-studying",
   },
   openGraph: {
-    title: "공부와 집중에 좋은 소리 (2026년 가이드) | Calma 블로그",
+    title: `공부와 집중에 좋은 소리 (${CURRENT_YEAR}년 가이드) | Calma 블로그`,
     description:
       "ADHD를 위한 브라운노이즈부터 로파이 앰비언트 음악까지, 공부에 가장 효과적인 소리들을 확인하고 집중력과 작업 능률을 극대화해 보세요.",
     url: "https://www.calmasounds.com/ko/blog/best-sounds-for-studying",
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "공부와 집중에 좋은 소리 (2026년 가이드)",
+    title: `공부와 집중에 좋은 소리 (${CURRENT_YEAR}년 가이드)`,
     description:
       "ADHD를 위한 브라운노이즈부터 로파이 앰비언트 음악까지, 공부에 가장 효과적인 소리들을 확인하고 집중력과 작업 능률을 극대화해 보세요.",
   },

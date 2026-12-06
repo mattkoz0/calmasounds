@@ -5,9 +5,9 @@ import { AudioPlayer } from "../_components/audio-player";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Is Rain White Noise? Hear the Difference | Calma",
+  title: "Is Rain White Noise? Not Quite — Listen Side by Side | Calma",
   description:
-    "Compare real rain, white noise and pink noise with audio samples. Hear the difference and choose a sound for sleep or masking distractions.",
+    "Rain usually sounds closer to pink noise than white noise. Play rain, white and pink noise side by side and find out which one helps you fall asleep.",
   keywords: [
     "is rain considered white noise",
     "is rain white noise",
@@ -24,9 +24,9 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/blog/rain-sounds-vs-white-noise",
   },
   openGraph: {
-    title: "Is Rain White Noise? Hear the Difference in 30 Seconds",
+    title: "Is Rain White Noise? Not Quite — Listen Side by Side",
     description:
-      "Compare rain, white noise and pink noise with free audio samples and hear the difference for yourself.",
+      "Rain usually sounds closer to pink noise than white noise. Play all three side by side and hear the difference for yourself.",
     url: "https://www.calmasounds.com/blog/rain-sounds-vs-white-noise",
     siteName: "Calma",
     locale: "en_US",
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Is Rain White Noise? Hear the Difference in 30 Seconds",
+    title: "Is Rain White Noise? Not Quite — Listen Side by Side",
     description:
-      "Compare rain, pink noise and white noise with clear explanations and free audio samples.",
+      "Rain usually sounds closer to pink noise than white noise. Compare all three with free audio samples.",
   },
 };
 
@@ -235,7 +235,7 @@ export default function RainSoundsVsWhiteNoisePage() {
           The better choice depends on your preference and environment. <strong>Rain often feels more natural, while white noise provides broader masking.</strong> Research does not establish one universal winner for sleep.
         </p>
         <p className="mt-4 leading-8 text-white/70">
-          The best solution? <strong>Mix them together.</strong> Using a free sleep app like <strong>Calma</strong>, you can layer a base of white noise (at 30% volume) with a heavy rainstorm (at 70% volume). This gives you the ultimate acoustic blanket: the comforting, natural feel of rain, backed by the impenetrable masking power of white noise.
+          The best solution? <strong>Mix them together.</strong> Using a <a href="/sleep-sounds-app" className="underline underline-offset-4">free sleep sounds app</a> like <strong>Calma</strong>, you can layer a base of white noise (at 30% volume) with a heavy rainstorm (at 70% volume). This gives you the ultimate acoustic blanket: the comforting, natural feel of rain, backed by the impenetrable masking power of white noise.
         </p>
         <div className="mt-8 flex justify-center">
           <a

@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { ArticlePage } from "../_components/article-page";
 import { ArticleSection } from "../_components/article-section";
 import { AudioPlayer } from "../_components/audio-player";
+import { CURRENT_YEAR } from "@/app/utils/year";
 
 export const metadata: Metadata = {
-  title: "Mejores sonidos para estudiar y concentrarse (Guía 2026) | Blog de Calma",
+  title: `Mejores sonidos para estudiar y concentrarse (Guía ${CURRENT_YEAR}) | Blog de Calma`,
   description:
     "Descubre los mejores sonidos para estudiar, desde el ruido marrón para el TDAH hasta pistas de lo-fi ambient. Mejora tu concentración y enfoque.",
   keywords: [
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/es/blog/best-sounds-for-studying",
   },
   openGraph: {
-    title: "Mejores sonidos para estudiar y concentrarse (Guía 2026) | Blog de Calma",
+    title: `Mejores sonidos para estudiar y concentrarse (Guía ${CURRENT_YEAR}) | Blog de Calma`,
     description:
       "Descubre los mejores sonidos para estudiar, desde el ruido marrón para el TDAH hasta pistas de lo-fi ambient. Mejora tu concentración y enfoque.",
     url: "https://www.calmasounds.com/es/blog/best-sounds-for-studying",
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mejores sonidos para estudiar y concentrarse (Guía 2026)",
+    title: `Mejores sonidos para estudiar y concentrarse (Guía ${CURRENT_YEAR})`,
     description:
       "Descubre los mejores sonidos para estudiar, desde el ruido marrón para el TDAH hasta pistas de lo-fi ambient.",
   },

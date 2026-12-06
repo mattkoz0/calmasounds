@@ -210,6 +210,9 @@ export default function WhiteNoiseForSleepPage() {
           <li><strong>Test a timer:</strong> If sound is only useful while settling, there is no reason to assume it must run all night.</li>
           <li><strong>Compare with a quiet night:</strong> Stop if you notice more awakenings, discomfort, morning fatigue or ringing.</li>
         </ul>
+        <p className="mt-4 leading-8 text-white/70">
+          To test this without buying a sound machine, you can use Calma’s <a href="/sleep-sounds-app" className="underline underline-offset-4">sleep sounds app with no subscription</a>: it plays offline, lets you layer white noise with rain or fan sounds at separate volumes, and has a timer for the settling-only approach.
+        </p>
       </ArticleSection>
 
       <ArticleSection id="faq" title="Frequently Asked Questions (FAQ)">
