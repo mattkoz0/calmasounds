@@ -5,9 +5,9 @@ import { AudioPlayer } from "../_components/audio-player";
 import { CURRENT_YEAR } from "@/app/utils/year";
 
 export const metadata: Metadata = {
-  title: `Mejores sonidos para estudiar y concentrarse (Guía ${CURRENT_YEAR}) | Blog de Calma`,
+  title: `¿Qué ruido es mejor para estudiar? Marrón, blanco o lluvia (${CURRENT_YEAR}) | Calma`,
   description:
-    "Descubre los mejores sonidos para estudiar, desde el ruido marrón para el TDAH hasta pistas de lo-fi ambient. Mejora tu concentración y enfoque.",
+    "Comparamos ruido marrón, ruido blanco, lluvia y sonidos de la naturaleza para estudiar: cuál enmascara mejor las voces, cuál distrae menos y qué sonidos conviene evitar.",
   keywords: [
     "mejores sonidos para estudiar",
     "sonidos para estudiar",
@@ -27,9 +27,9 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/es/blog/best-sounds-for-studying",
   },
   openGraph: {
-    title: `Mejores sonidos para estudiar y concentrarse (Guía ${CURRENT_YEAR}) | Blog de Calma`,
+    title: `¿Qué ruido es mejor para estudiar? Marrón, blanco o lluvia (${CURRENT_YEAR}) | Calma`,
     description:
-      "Descubre los mejores sonidos para estudiar, desde el ruido marrón para el TDAH hasta pistas de lo-fi ambient. Mejora tu concentración y enfoque.",
+      "Comparamos ruido marrón, ruido blanco, lluvia y sonidos de la naturaleza para estudiar: cuál enmascara mejor las voces, cuál distrae menos y qué sonidos conviene evitar.",
     url: "https://www.calmasounds.com/es/blog/best-sounds-for-studying",
     siteName: "Calma",
     locale: "es_ES",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `Mejores sonidos para estudiar y concentrarse (Guía ${CURRENT_YEAR})`,
+    title: `¿Qué ruido es mejor para estudiar? Marrón, blanco o lluvia (${CURRENT_YEAR})`,
     description:
-      "Descubre los mejores sonidos para estudiar, desde el ruido marrón para el TDAH hasta pistas de lo-fi ambient.",
+      "Ruido marrón, blanco, lluvia o naturaleza: cuál ayuda más a estudiar y cuál distrae menos.",
   },
 };
 
@@ -48,7 +48,7 @@ const articleJsonLd = {
   "@type": "Article",
   headline: "Los mejores sonidos para estudiar y concentrarse: una guía basada en la ciencia",
   description:
-    "Descubre los mejores sonidos para estudiar, desde el ruido marrón para el TDAH hasta pistas de lo-fi ambient. Mejora tu concentración y enfoque.",
+    "Comparamos ruido marrón, ruido blanco, lluvia y sonidos de la naturaleza para estudiar: cuál enmascara mejor las voces, cuál distrae menos y qué sonidos conviene evitar.",
   author: {
     "@type": "Organization",
     name: "Calma Team",

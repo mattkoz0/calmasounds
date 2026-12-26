@@ -304,6 +304,7 @@ export default function Home() {
         <h2 className="text-2xl font-semibold">Choose a sound for your mix</h2>
         <div className="mt-6 flex flex-wrap gap-4">
           <Link href="/rain-sounds-app" className="rounded-2xl border border-white/15 bg-white/5 px-6 py-4 hover:bg-white/10">Rain sounds app</Link>
+          <Link href="/nature-sounds-app" className="rounded-2xl border border-white/15 bg-white/5 px-6 py-4 hover:bg-white/10">Nature sounds app</Link>
           <Link href="/pink-noise-app" className="rounded-2xl border border-white/15 bg-white/5 px-6 py-4 hover:bg-white/10">Pink noise app</Link>
           <Link href="/brown-noise-app" className="rounded-2xl border border-white/15 bg-white/5 px-6 py-4 hover:bg-white/10">Brown noise app</Link>
           <Link href="/white-noise-app" className="rounded-2xl border border-white/15 bg-white/5 px-6 py-4 hover:bg-white/10">White noise app</Link>

@@ -73,10 +73,13 @@ export default function RelaxingSoundsPage() {
           A relaxing sounds app for calmer evenings and softer daily routines
         </h1>
         <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-white/70 sm:text-lg">
-          Calma is a beautifully simple relaxing sounds app that helps you slow
-          down, reset after busy days and create a more peaceful environment
-          whenever you need it. Build personalized soundscapes for relaxation,
-          emotional balance and quiet daily rituals.
+          Calma is a relaxing sounds app for Android and iOS with 190+ sounds,
+          from{" "}
+          <a href="/nature-sounds-app" className="underline underline-offset-4">nature sounds</a>{" "}
+          and rain to soft noise colors and ASMR. Layer up to three sounds for
+          free, set each volume separately and use the fade-out timer to wind
+          down after a busy day. Everything plays offline, with no account or
+          monthly subscription required.
         </p>
 
         <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">

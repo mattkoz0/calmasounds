@@ -77,9 +77,12 @@ export default function SleepSoundsAppPage() {
           A free sleep sounds app with offline sound mixing
         </h1>
         <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-white/70 sm:text-lg">
-          Mix white noise, brown noise, rain and nature sounds into a bedtime
-          soundscape you control. Calma offers a free version, works without
-          Wi-Fi or mobile data and does not require a monthly subscription.
+          Mix white noise, brown noise,{" "}
+          <a href="/rain-sounds-app" className="underline underline-offset-4">rain</a> and{" "}
+          <a href="/nature-sounds-app" className="underline underline-offset-4">nature sounds</a>{" "}
+          into a bedtime soundscape you control. Calma has 190+ sounds, a free
+          three-layer mixer (six layers with PRO) and a fade-out sleep timer. It
+          works without Wi-Fi or mobile data and does not require a monthly subscription.
         </p>
 
         <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">

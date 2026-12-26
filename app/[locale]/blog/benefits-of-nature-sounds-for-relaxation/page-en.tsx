@@ -122,7 +122,7 @@ export default function BenefitsOfNatureSoundsPage() {
 
       <ArticleSection id="rain-waterfall" title="Rain & Waterfalls: Natural Masking">
         <p className="mt-4 leading-8 text-white/70">
-          Water sounds are nature's equivalent to pink and brown noise. Gentle rain provides a steady, high-frequency hiss similar to pink noise, while a rushing waterfall delivers the deep, low-frequency rumble of brown noise.
+          Water sounds are nature's equivalent to pink and brown noise. Gentle rain provides a steady, high-frequency hiss similar to pink noise, while a rushing waterfall delivers the deep, low-frequency rumble of brown noise. If rain is the sound you return to most, a dedicated <a href="/rain-sounds-app" className="text-emerald-400 hover:underline">rain sounds app</a> lets you compare light rain, a thunderstorm and rain on a window and keep the one that stays in the background.
         </p>
         <AudioPlayer 
           src="/rain.m4a" 
@@ -167,7 +167,7 @@ export default function BenefitsOfNatureSoundsPage() {
           To get the most out of nature audio, incorporate it organically into your evening wind-down process. Start playing rain or gentle wave sounds 30 to 45 minutes before getting into bed. This early exposure creates a sensory cue for your brain.
         </p>
         <p className="mt-4 leading-8 text-white/70">
-          Combining these sounds with dim lighting and cooler temperatures reinforces the biological signal for sleep. With the <a href="/relaxing-sounds" className="text-emerald-400 hover:underline">Calma app</a>, you can even mix these elements together—like combining a crackling campfire with night cicadas—to engineer your perfect relaxing atmosphere.
+          Combining these sounds with dim lighting and cooler temperatures reinforces the biological signal for sleep. With Calma’s <a href="/nature-sounds-app" className="text-emerald-400 hover:underline">nature sounds app</a>, you can even mix these elements together—like combining a crackling campfire with night cicadas—to engineer your perfect relaxing atmosphere.
         </p>
       </ArticleSection>
 

@@ -11,7 +11,8 @@
     "seo:audit:ai": "node tools/audit-seo.mjs --ai",
     "seo:audit:sitemap": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/audit-seo.ps1",
     "seo:verify": "node tools/verify-seo.mjs",
-    "seo:triage": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/triage-index-urls.ps1"
+    "seo:triage": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/triage-index-urls.ps1",
+    "indexnow": "node tools/indexnow.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

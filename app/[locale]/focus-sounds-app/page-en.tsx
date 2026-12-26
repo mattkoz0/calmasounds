@@ -74,10 +74,12 @@ export default function FocusSoundsAppPage() {
           A focus sounds app for deeper work, studying and calmer concentration
         </h1>
         <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-white/70 sm:text-lg">
-          Calma is a beautifully simple focus sounds app that helps you create
-          personalized audio environments for deep work, reading, studying and
-          quiet concentration. Build your own soundscape and stay immersed
-          without visual clutter or distracting noise.
+          Calma is a focus sounds app for Android and iOS that lets you layer
+          brown noise, white noise, rain and{" "}
+          <a href="/nature-sounds-app" className="underline underline-offset-4">nature sounds</a>{" "}
+          into a steady background for studying, reading or deep work. The free
+          version mixes up to three sounds with separate volume controls, every
+          sound plays offline and there is no required subscription.
         </p>
 
         <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">

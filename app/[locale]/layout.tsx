@@ -23,6 +23,9 @@ import ConversionTracking from "./_components/conversion-tracking";
 import AnalyticsLoader from "./_components/analytics-loader";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
+import { hasLocale } from "next-intl";
+import { notFound } from "next/navigation";
+import { routing } from "@/i18n/routing";
 
 export async function generateMetadata({
   params,
@@ -30,6 +33,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
   const t = await getTranslations({ locale, namespace: "Metadata" });
 
   const localeMap: Record<string, string> = {
@@ -101,6 +105,9 @@ export default async function RootLayout({
   params: Promise<{ locale: string }>;
 }>) {
   const { locale } = await params;
+  // Paths with a dot (e.g. /llms.txt) skip the middleware and land here as a
+  // "locale"; without this check they render the home page with status 200.
+  if (!hasLocale(routing.locales, locale)) notFound();
   const messages = await getMessages();
 
   return (

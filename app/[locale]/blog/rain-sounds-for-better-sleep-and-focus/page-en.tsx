@@ -4,9 +4,9 @@ import { ArticleSection } from "../_components/article-section";
 import { AudioPlayer } from "../_components/audio-player";
 
 const articleUrl = "https://www.calmasounds.com/blog/rain-sounds-for-better-sleep-and-focus";
-const articleTitle = "Rain Sounds for Sleep and Focus: Evidence & Tips | Calma";
+const articleTitle = "Are Rain Sounds Good for Studying and Sleep? | Calma";
 const articleDescription =
-  "Rain can mask changing background noise, but it is not a proven sleep or ADHD treatment. Explore the evidence and build a steadier listening routine.";
+  "Rain can mask changing background noise, but it is not a cure. See when it helps you study or sleep, which recordings work best and two routines to try.";
 
 export const metadata: Metadata = {
   title: articleTitle,
