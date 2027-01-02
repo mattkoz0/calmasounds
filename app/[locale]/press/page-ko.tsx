@@ -1,3 +1,4 @@
+import Developer from "./developer";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -24,7 +25,7 @@ export default function PressPageKo() {
               <li><strong>카테고리:</strong> 건강 및 피트니스 (수면 소리, 백색소음, 휴식, 집중)</li>
               <li><strong>플랫폼:</strong> Android, iOS (App Store)</li>
               <li><strong>비즈니스 모델:</strong> 무료 버전 및 단일 결제로 평생 프리미엄 잠금 해제 (구독 없음)</li>
-              <li><strong>개발사:</strong> Mitysoft</li>
+              <li><strong>개발사:</strong> <Developer /></li>
             </ul>
           </div>
 

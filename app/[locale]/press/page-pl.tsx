@@ -1,3 +1,4 @@
+import Developer from "./developer";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -24,7 +25,7 @@ export default function PressPagePl() {
               <li><strong>Kategoria:</strong> Zdrowie i Fitness (Dźwięki do snu, biały szum, relaksacja, koncentracja)</li>
               <li><strong>Platformy:</strong> Android, iOS (App Store)</li>
               <li><strong>Model Biznesowy:</strong> Darmowa z opcją jednorazowego, dożywotniego odblokowania (Bez subskrypcji)</li>
-              <li><strong>Twórca:</strong> Mitysoft</li>
+              <li><strong>Twórca:</strong> <Developer /></li>
             </ul>
           </div>
 

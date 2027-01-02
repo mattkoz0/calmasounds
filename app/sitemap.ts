@@ -6,6 +6,7 @@ const locales = ["en", "es", "pl", "de", "fr", "ko", "ja", "pt-BR"] as const;
 
 const routeModifiedDates: Partial<Record<string, string>> = {
   "": "2027-01-02",
+  "/press": "2027-01-02",
   "/sound-mixer-app": "2027-01-02",
   "/nature-sounds-app": "2026-08-03",
   "/sleep-sounds-app": "2027-01-02",

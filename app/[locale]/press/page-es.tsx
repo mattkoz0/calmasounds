@@ -1,3 +1,4 @@
+import Developer from "./developer";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -24,7 +25,7 @@ export default function PressPageEs() {
               <li><strong>Categoría:</strong> Salud y Forma Física (Sonidos para dormir, ruido blanco, relajación, concentración)</li>
               <li><strong>Plataformas:</strong> Android, iOS (App Store)</li>
               <li><strong>Modelo de Negocio:</strong> Gratis con desbloqueo premium de por vida mediante un pago único (Sin suscripciones)</li>
-              <li><strong>Desarrollador:</strong> Mitysoft</li>
+              <li><strong>Desarrollador:</strong> <Developer /></li>
             </ul>
           </div>
 

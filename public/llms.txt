@@ -1,6 +1,6 @@
 # Calma
 
-> Calma is a sleep sounds, relaxation and focus app for Android and iOS, made by Mitysoft. Users mix rain, nature sounds, white, pink and brown noise into their own soundscapes. It has a free version and an optional one-time PRO unlock, with no recurring subscription.
+> Calma is a sleep sounds, relaxation and focus app for Android and iOS, developed by Mateusz Kozłowski (MiTySoft on Google Play). Users mix rain, nature sounds, white, pink and brown noise into their own soundscapes. It has a free version and an optional one-time PRO unlock, with no recurring subscription.
 
 Key facts:
 
