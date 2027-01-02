@@ -98,7 +98,7 @@ def browser():
         page = chrome.new_page(viewport={'width': 360, 'height': 820}, locale='en-US')
         errors, media = [], []
         page.on('pageerror', lambda e: errors.append(str(e)))
-        page.on('request', lambda r: media.append(r.url) if '.m4a' in r.url else None)
+        page.on('request', lambda r: media.append(r.url) if '.m4a' in r.url or '/mixer/' in r.url else None)
         page.route('**/*', lambda r: r.continue_() if r.request.url.startswith(base + '/') and '/_vercel/' not in r.request.url else r.abort())
         videos = []
         page.on('request', lambda r: videos.append(r.url) if '/demo.mp4' in r.url else None)
@@ -110,11 +110,13 @@ def browser():
         print("Video loaded on demand.")
         for lang in locales:
             page.context.clear_cookies()
-            page.goto(base + ('' if lang == 'en' else '/' + lang) + plans)
+            page.goto(base + ('' if lang == 'en' else '/' + lang) + plans, wait_until='networkidle')
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), lang
         page.context.clear_cookies()
+        page.context.add_cookies([{'name': 'NEXT_LOCALE', 'value': 'en', 'url': base}])
         page.goto(base + '/sound-mixer-app#try-mixer', wait_until='networkidle')
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+        assert page.locator('html').get_attribute('lang') == 'en', page.url
         assert not media, media
         page.evaluate('() => { window.testEvents = []; window.gtag = (...args) => window.testEvents.push(args); }')
         preview = page.locator('#try-mixer')
@@ -122,6 +124,16 @@ def browser():
         button.click()
         preview.get_by_text('Stop mix', exact=True).wait_for(timeout=10000)
         assert len(media) == 3, media
+        selectors = preview.get_by_role('combobox')
+        assert selectors.count() == 3
+        first = selectors.first
+        assert first.locator('option').count() == 10
+        assert first.locator('option:disabled').count() == 2
+        for sound in ['woods', 'drizzle', 'cicadas', 'ocean', 'lake', 'crickets', 'meadow', 'leaves']:
+            first.select_option(sound)
+            preview.get_by_text('Stop mix', exact=True).wait_for(timeout=10000)
+            assert first.input_value() == sound
+        assert len(set(media)) == 10, media
         for slider in preview.get_by_role('slider').all():
             before = int(slider.input_value())
             slider.press('ArrowRight')
@@ -130,7 +142,7 @@ def browser():
         assert button.inner_text() == 'Play mix'
         events = page.evaluate('window.testEvents.map(x => x[1]).filter(x => typeof x === "string" && x.startsWith("mixer_"))')
         assert events == ['mixer_start', 'mixer_adjust', 'mixer_stop'], events
-        page.route('**/rain.m4a', lambda route: route.abort(), times=1)
+        page.route('**/mixer/leaves.mp3', lambda route: route.abort(), times=1)
         button.click()
         preview.get_by_text("The preview couldn't load.", exact=False).wait_for(timeout=5000)
         button.click()

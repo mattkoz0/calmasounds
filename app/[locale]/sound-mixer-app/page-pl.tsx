@@ -70,7 +70,7 @@ export default function SoundMixerAppPage() {
           Aplikacja mikser dźwięków dla spersonalizowanego snu, relaksu i skupienia
         </h1>
         <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-white/70 sm:text-lg">
-          Połącz deszcz, brązowy szum i odgłosy lasu. Ustaw głośność każdego dźwięku
+          Połącz deszcz na liściach, szmer strumienia i śpiew ptaków. Ustaw głośność każdego dźwięku
           i posłuchaj miksu w przeglądarce. W bezpłatnej wersji aplikacji możesz
           łączyć trzy dźwięki i zapisać pięć miksów.
         </p>

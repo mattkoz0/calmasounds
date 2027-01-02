@@ -5,17 +5,49 @@ import { FaPlay, FaStop } from "react-icons/fa";
 import { useTranslations } from "next-intl";
 import { PRODUCT } from "@/app/utils/product";
 
-const tracks = [
-  { title: "rain", file: "/rain.m4a" },
-  { title: "brown", file: "/brown_noise.m4a" },
-  { title: "forest", file: "/forest.m4a" },
+const sounds = [
+  "leaves", "creek", "morning", "woods", "drizzle",
+  "cicadas", "ocean", "lake", "crickets", "meadow",
 ] as const;
+type Sound = typeof sounds[number];
+type Channel = { source: AudioBufferSourceNode; fade: GainNode };
 
 type Session = {
   context: AudioContext;
   request: AbortController;
   gains: GainNode[];
+  channels: Channel[];
 };
+
+async function loadSound(session: Session, sound: Sound) {
+  const response = await fetch(`/mixer/${sound}.mp3`, { signal: session.request.signal });
+  if (!response.ok) throw new Error("Audio unavailable");
+  return session.context.decodeAudioData(await response.arrayBuffer());
+}
+
+function playChannel(session: Session, index: number, buffer: AudioBuffer) {
+  const { context, channels, gains } = session;
+  const source = context.createBufferSource();
+  const fade = context.createGain();
+  source.buffer = buffer;
+  source.loop = true;
+  // Each whole-second loop is padded with 250 ms of cyclic audio at both ends.
+  source.loopStart = 0.25;
+  source.loopEnd = source.loopStart + Math.round(buffer.duration - 0.5);
+  source.connect(fade).connect(gains[index]);
+  const now = context.currentTime;
+  const previous = channels[index];
+  if (previous) {
+    previous.fade.gain.cancelScheduledValues(now);
+    previous.fade.gain.setValueAtTime(previous.fade.gain.value, now);
+    previous.fade.gain.linearRampToValueAtTime(0, now + 0.25);
+    previous.source.stop(now + 0.26);
+  }
+  fade.gain.setValueAtTime(0, now);
+  fade.gain.linearRampToValueAtTime(1, now + 0.25);
+  source.start(now, source.loopStart);
+  channels[index] = { source, fade };
+}
 
 function dispose(session: Session | null) {
   if (!session) return;
@@ -32,7 +64,8 @@ export default function MixerPreview() {
   const download = useTranslations("Download");
   const active = useRef<Session | null>(null);
   const adjusted = useRef(false);
-  const [levels, setLevels] = useState([35, 18, 10]);
+  const [tracks, setTracks] = useState<Sound[]>(["leaves", "creek", "morning"]);
+  const [levels, setLevels] = useState([42, 26, 16]);
   const [state, setState] = useState<"idle" | "loading" | "playing" | "error">("idle");
 
   useEffect(() => {
@@ -63,30 +96,49 @@ export default function MixerPreview() {
     try {
       // Start the audio context in the user gesture, including on mobile Safari.
       const context = new AudioContext();
-      const session = { context, request, gains: tracks.map(() => context.createGain()) };
+      const master = context.createDynamicsCompressor();
+      master.threshold.value = -6;
+      master.knee.value = 3;
+      master.connect(context.destination);
+      const gains = levels.map(level => {
+        const gain = context.createGain();
+        gain.gain.value = level / 100;
+        gain.connect(master);
+        return gain;
+      });
+      const session: Session = { context, request, gains, channels: [] };
       active.current = session;
       await context.resume();
-      const buffers = await Promise.all(tracks.map(async ({ file }) => {
-        const response = await fetch(file, { signal: request.signal });
-        if (!response.ok) throw new Error("Audio unavailable");
-        return context.decodeAudioData(await response.arrayBuffer());
-      }));
+      const buffers = await Promise.all(tracks.map(sound => loadSound(session, sound)));
       if (request.signal.aborted) return;
-      buffers.forEach((buffer, i) => {
-        const source = context.createBufferSource();
-        source.buffer = buffer;
-        source.loop = true;
-        const gain = session.gains[i];
-        gain.gain.value = levels[i] / 100;
-        source.connect(gain).connect(context.destination);
-        source.start();
-      });
+      buffers.forEach((buffer, i) => playChannel(session, i, buffer));
       adjusted.current = false;
       setState("playing");
       track("mixer_start");
     } catch {
       if (request.signal.aborted) return;
       dispose(active.current);
+      active.current = null;
+      setState("error");
+    }
+  }
+
+  async function choose(index: number, sound: Sound) {
+    setTracks(previous => previous.map((item, i) => i === index ? sound : item));
+    const session = active.current;
+    if (!session) {
+      setState("idle");
+      return;
+    }
+    setState("loading");
+    try {
+      const buffer = await loadSound(session, sound);
+      if (session !== active.current) return;
+      playChannel(session, index, buffer);
+      setState("playing");
+    } catch {
+      if (session !== active.current) return;
+      dispose(session);
       active.current = null;
       setState("error");
     }
@@ -118,13 +170,24 @@ export default function MixerPreview() {
           {state === "playing" && t("playing")}
         </p>
         <div className="my-6 space-y-3">
-          {tracks.map(({ title }, index) => (
-            <label key={title} className="block">
-              <span className="flex justify-between">{t(title)}<span aria-hidden="true" className="tabular-nums text-emerald-200">{levels[index]}%</span></span>
-              <input type="range" min="0" max="100" value={levels[index]} disabled={state === "loading"}
+          {tracks.map((title, index) => (
+            <div key={index}>
+              <div className="flex items-center justify-between gap-2">
+                <select aria-label={t("sound") + " " + (index + 1)} value={title}
+                  disabled={state === "loading"} onChange={event => choose(index, event.target.value as Sound)}
+                  className="min-h-11 min-w-0 flex-1 rounded-xl border border-white/20 bg-slate-900 px-3 text-white">
+                  {sounds.map(sound => (
+                    <option key={sound} value={sound} disabled={sound !== title && tracks.includes(sound)}>
+                      {t(sound)}
+                    </option>
+                  ))}
+                </select>
+                <span aria-hidden="true" className="w-12 text-right tabular-nums text-emerald-200">{levels[index]}%</span>
+              </div>
+              <input aria-label={t(title)} type="range" min="0" max="100" value={levels[index]} disabled={state === "loading"}
                 aria-valuetext={levels[index] + "%"} onChange={event => adjust(index, event.target.valueAsNumber)}
                 className="h-10 w-full cursor-pointer accent-emerald-300" />
-            </label>
+            </div>
           ))}
         </div>
         <p className="mt-6 border-t border-white/10 pt-5 text-white/80">{t("save")}</p>
