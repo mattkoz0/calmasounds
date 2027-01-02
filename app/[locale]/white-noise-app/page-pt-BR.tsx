@@ -5,7 +5,7 @@ import { CURRENT_YEAR } from "@/app/utils/year";
 export const metadata: Metadata = {
   title: `Melhor App de Ruído Branco Grátis ${CURRENT_YEAR} | Calma`,
   description:
-    "Procurando o melhor app de ruído branco? Misture ruído branco, marrom, rosa e sons da natureza para dormir, TDAH, bebês ou zumbido. versão gratuita disponível, funciona offline.",
+    "Procurando o melhor app de ruído branco? Misture ruído branco, marrom, rosa e sons da natureza para dormir, TDAH, bebês ou zumbido. Versão gratuita disponível, funciona offline.",
   keywords: [
     "aplicativo de ruído branco",
     "ruído branco para dormir",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Melhor App de Ruído Branco Grátis | Sono, Bebês, TDAH | Calma",
     description:
-    "Misture ruído branco, marrom e rosa para dormir, TDAH, bebês ou zumbido. versão gratuita disponível.",
+    "Misture ruído branco, marrom e rosa para dormir, TDAH, bebês ou zumbido. Versão gratuita disponível.",
     url: "https://www.calmasounds.com/pt-BR/white-noise-app",
     siteName: "Calma",
     locale: "pt_BR",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Melhor App de Ruído Branco Grátis | Calma",
     description:
-    "Misture ruído branco, marrom e rosa para dormir. 100% grátis, funciona offline.",
+    "Misture ruído branco, marrom e rosa para dormir. Versão grátis, funciona offline.",
   },
 };
 
@@ -68,7 +68,7 @@ const combinedJsonLd = {
             "name": "Qual é o melhor aplicativo gratuito de ruído branco?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Calma é versão gratuita disponível, funciona offline e permite misturar ruído branco com sons da natureza."
+                "text": "Calma tem uma versão grátis, funciona offline e permite misturar ruído branco com sons da natureza."
             }
         },
         {
@@ -299,7 +299,7 @@ export default function WhiteNoiseAppPage() {
               Qual é o melhor aplicativo gratuito de ruído branco?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              O Calma oferece um ambiente simples para misturar ruído branco com sons da natureza, sem anúncios. É 100% grátis e funciona offline.
+              O Calma oferece um ambiente simples para misturar ruído branco com sons da natureza e funciona offline. A versão grátis inclui 55 sons e 3 camadas e mostra anúncios em banner. O PRO libera todos os 193 sons e 6 camadas com uma compra única e remove os anúncios.
             </p>
           </div>
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

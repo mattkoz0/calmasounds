@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "App de Ruido Marrón Gratis para TDAH y Sueño | Calma",
   description:
-    "¿Buscas ruido marrón profundo para TDAH, sueño o concentración? Mezcla ruido marrón con lluvia y sonidos de la naturaleza. App versión gratuita disponible, funciona offline.",
+    "¿Buscas ruido marrón profundo para TDAH, sueño o concentración? Mezcla ruido marrón con lluvia y sonidos de la naturaleza. Versión gratuita disponible, funciona offline.",
   keywords: [
     "app de ruido marrón",
     "ruido marrón para dormir",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "App de Ruido Marrón Gratis | TDAH, Sueño y Concentración | Calma",
     description:
-    "¿Buscas ruido marrón profundo para TDAH, sueño o concentración? Mezcla con lluvia y sonidos de la naturaleza. versión gratuita disponible.",
+    "¿Buscas ruido marrón profundo para TDAH, sueño o concentración? Mezcla con lluvia y sonidos de la naturaleza. Versión gratuita disponible.",
     url: "https://www.calmasounds.com/es/brown-noise-app",
     siteName: "Calma",
     locale: "es_ES",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "App de Ruido Marrón Gratis para TDAH y Sueño | Calma",
     description:
-    "Mezcla ruido marrón con lluvia y sonidos naturales para TDAH, sueño profundo y concentración. 100% gratis, funciona offline.",
+    "Mezcla ruido marrón con lluvia y sonidos naturales para TDAH, sueño profundo y concentración. Versión gratuita, funciona offline.",
   },
 };
 

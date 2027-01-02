@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Application Gratuite Sons Bébé | Bruit Blanc pour Bébés | Calma",
   description:
-    "Vous cherchez du bruit blanc pour votre bébé ? Calmez votre nouveau-né avec des sons doux, de la pluie et des fréquences utérines. version gratuite disponible, hors ligne.",
+    "Vous cherchez du bruit blanc pour votre bébé ? Calmez votre nouveau-né avec des sons doux, de la pluie et des fréquences utérines. Version gratuite disponible, hors ligne.",
   keywords: [
     "application sommeil bébé",
     "bruit blanc pour bébé",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Application Gratuite Sons Bébé | Bruit Blanc | Calma",
     description:
-    "Bruit blanc, pluie et sons utérins pour le sommeil de bébé. version gratuite disponible.",
+    "Bruit blanc, pluie et sons utérins pour le sommeil de bébé. Version gratuite disponible.",
     url: "https://www.calmasounds.com/fr/baby-sleep-sounds-app",
     siteName: "Calma",
     locale: "fr_FR",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sons Bébé Gratuit | Calma",
     description:
-    "Bruit blanc pour bébés. 100% gratuite, hors ligne.",
+    "Bruit blanc pour bébés. Version gratuite, fonctionne hors ligne.",
   },
 };
 

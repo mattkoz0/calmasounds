@@ -6,7 +6,7 @@ import { CURRENT_YEAR } from "@/app/utils/year";
 export const metadata: Metadata = {
   title: `Meilleure App de Bruit Blanc Gratuite ${CURRENT_YEAR} | Calma`,
   description:
-    "Vous cherchez la meilleure appli de bruit blanc ? Mélangez bruit blanc, brun, rose et sons de la nature pour dormir, TDAH, bébés ou acouphènes. version gratuite disponible, fonctionne hors ligne.",
+    "Vous cherchez la meilleure appli de bruit blanc ? Mélangez bruit blanc, brun, rose et sons de la nature pour dormir, TDAH, bébés ou acouphènes. Version gratuite disponible, fonctionne hors ligne.",
   keywords: [
     "application bruit blanc",
     "bruit blanc pour dormir",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Meilleure App de Bruit Blanc Gratuite | Sommeil, Bébés, TDAH | Calma",
     description:
-    "Mélangez bruit blanc, brun et rose pour dormir, TDAH, bébés ou acouphènes. version gratuite disponible.",
+    "Mélangez bruit blanc, brun et rose pour dormir, TDAH, bébés ou acouphènes. Version gratuite disponible.",
     url: "https://www.calmasounds.com/fr/white-noise-app",
     siteName: "Calma",
     locale: "fr_FR",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Meilleure App de Bruit Blanc Gratuite | Calma",
     description:
-    "Mélangez bruit blanc, brun et rose pour dormir. 100% gratuit, fonctionne hors ligne.",
+    "Mélangez bruit blanc, brun et rose pour dormir. Version gratuite, fonctionne hors ligne.",
   },
 };
 
@@ -71,7 +71,7 @@ const combinedJsonLd = {
             "name": "Quelle est la meilleure application gratuite de bruit blanc ?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Calma offre un environnement simple pour mélanger bruit blanc et sons de la nature. version gratuite disponible, fonctionne hors ligne."
+                "text": "Calma offre un environnement simple pour mélanger bruit blanc et sons de la nature. Version gratuite disponible, fonctionne hors ligne."
             }
         },
         {
@@ -319,7 +319,7 @@ export default function WhiteNoiseAppPage() {
               Quelle est la meilleure application gratuite de bruit blanc ?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Calma offre un environnement simple pour mélanger le bruit blanc avec des sons de la nature, sans publicités. Elle est 100% gratuite et fonctionne hors ligne.
+              Calma offre un environnement simple pour mélanger le bruit blanc avec des sons de la nature et fonctionne hors ligne. La version gratuite comprend 55 sons et 3 couches et affiche des bannières publicitaires. PRO débloque les 193 sons et 6 couches avec un achat unique et supprime les publicités.
             </p>
           </div>
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

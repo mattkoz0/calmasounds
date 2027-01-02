@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Kostenlose Entspannungsklänge App | Stressabbau & Wellness | Calma",
   description:
-    "Suchen Sie entspannende Klänge? Mischen Sie Regen, Naturgeräusche und weißes Rauschen für Stressabbau und innere Ruhe. 100% kostenlos, ohne Werbung, funktioniert offline.",
+    "Suchen Sie entspannende Klänge? Mischen Sie Regen, Naturgeräusche und weißes Rauschen für Stressabbau und innere Ruhe. Kostenlos starten, offline nutzbar, kein Abo.",
   keywords: [
     "Entspannungsklänge App",
     "Relaxing Sounds App",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "Naturgeräusche Entspannung",
     "Meditation Hintergrundgeräusche",
     "Regen und Naturklänge",
-    "Wellness App ohne Werbung",
+    "Wellness App ohne Abo",
   ],
   alternates: {
     canonical: "https://www.calmasounds.com/de/relaxing-sounds",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Kostenlose Entspannungsklänge | Stressabbau | Calma",
     description:
-    "Mischen Sie Regen, Naturgeräusche und weißes Rauschen für Entspannung. 100% kostenlos, ohne Werbung.",
+    "Mischen Sie Regen, Naturgeräusche und weißes Rauschen für Entspannung. Kostenlose Version, kein Abo.",
     url: "https://www.calmasounds.com/de/relaxing-sounds",
     siteName: "Calma",
     locale: "de_DE",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Entspannungsklänge Kostenlos | Calma",
     description:
-    "Beruhigende Klänge für Stressabbau. 100% kostenlos, offline.",
+    "Beruhigende Klänge für Stressabbau. Kostenlose Version, offline nutzbar.",
   },
 };
 
@@ -245,7 +245,7 @@ export default function RelaxingSoundsPage() {
               Ist Calma kostenlos?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Ja, Calma ist 100% kostenlos, ohne Werbung und funktioniert komplett offline – keine versteckten Kosten.
+              Ja, Calma kannst du kostenlos und offline nutzen. Die kostenlose Version enthält 55 Sounds und 3 Ebenen und zeigt Bannerwerbung. PRO schaltet mit einem einmaligen Kauf alle 193 Sounds und 6 Ebenen frei und entfernt die Werbung.
             </p>
           </div>
 
@@ -277,7 +277,7 @@ export default function RelaxingSoundsPage() {
           </div>
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was ist eine Entspannungsklänge App?","acceptedAnswer":{"@type":"Answer","text":"Beruhigende Audioinhalte für Stressabbau und Alltag."}},{"@type":"Question","name":"Ist Calma kostenlos?","acceptedAnswer":{"@type":"Answer","text":"Ja, 100% kostenlos, ohne Werbung, offline."}},{"@type":"Question","name":"Wann nutzt man Calma?","acceptedAnswer":{"@type":"Answer","text":"Nach der Arbeit, beim Lesen, Yoga oder Meditation."}},{"@type":"Question","name":"Eigene Klangwelten erstellen?","acceptedAnswer":{"@type":"Answer","text":"Ja, individuelle Mischungen aus Regen, Natur und mehr."}},{"@type":"Question","name":"Funktioniert offline?","acceptedAnswer":{"@type":"Answer","text":"Ja, komplett ohne Internet."}}]}) }}
+            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was ist eine Entspannungsklänge App?","acceptedAnswer":{"@type":"Answer","text":"Beruhigende Audioinhalte für Stressabbau und Alltag."}},{"@type":"Question","name":"Ist Calma kostenlos?","acceptedAnswer":{"@type":"Answer","text":"Ja, Calma kannst du kostenlos und offline nutzen. Die kostenlose Version enthält 55 Sounds und 3 Ebenen und zeigt Bannerwerbung. PRO schaltet mit einem einmaligen Kauf alle 193 Sounds und 6 Ebenen frei und entfernt die Werbung."}},{"@type":"Question","name":"Wann nutzt man Calma?","acceptedAnswer":{"@type":"Answer","text":"Nach der Arbeit, beim Lesen, Yoga oder Meditation."}},{"@type":"Question","name":"Eigene Klangwelten erstellen?","acceptedAnswer":{"@type":"Answer","text":"Ja, individuelle Mischungen aus Regen, Natur und mehr."}},{"@type":"Question","name":"Funktioniert offline?","acceptedAnswer":{"@type":"Answer","text":"Ja, komplett ohne Internet."}}]}) }}
           />
         </div>
       </section>

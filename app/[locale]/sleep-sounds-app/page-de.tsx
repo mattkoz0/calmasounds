@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Kostenlose Schlaf-App mit Sounds | Ohne Werbung | Calma",
+  title: "Kostenlose Schlaf-App mit Sounds | Ohne Abo | Calma",
   description:
-    "Suchen Sie die beste App zum Einschlafen? Mischen Sie weißes Rauschen, Regen und Naturklänge für besseren Schlaf. 100% kostenlos, ohne Werbung, offline nutzbar.",
+    "Suchen Sie die beste App zum Einschlafen? Mischen Sie weißes Rauschen, Regen und Naturklänge für besseren Schlaf. Kostenlos starten, offline nutzbar, kein Abo.",
   keywords: [
     "Schlaf-App",
     "Einschlafhilfen App",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/de/sleep-sounds-app",
   },
   openGraph: {
-    title: "Kostenlose Schlaf-App | Ohne Werbung | Calma",
+    title: "Kostenlose Schlaf-App | Ohne Abo | Calma",
     description:
-    "Weißes Rauschen, Regen und Naturklänge zum Einschlafen. 100% kostenlos, ohne Werbung.",
+    "Weißes Rauschen, Regen und Naturklänge zum Einschlafen. Kostenlose Version, kein Abo.",
     url: "https://www.calmasounds.com/de/sleep-sounds-app",
     siteName: "Calma",
     locale: "de_DE",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Kostenlose Schlaf-App | Calma",
     description:
-    "Weißes Rauschen, Regen und Naturklänge zum Einschlafen. 100% kostenlos, offline nutzbar.",
+    "Weißes Rauschen, Regen und Naturklänge zum Einschlafen. Kostenlose Version, offline nutzbar.",
   },
 };
 
@@ -247,7 +247,7 @@ export default function SleepSoundsAppPage() {
               Wodurch unterscheidet sich Calma?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Calma ist 100% kostenlos, ohne Werbung, offline nutzbar und ermöglicht personalisierte Mixe mit einem schlichten, hochwertigen Design.
+              Calma funktioniert offline, braucht kein Abo und ermöglicht personalisierte Mixe mit einem schlichten, hochwertigen Design. Die kostenlose Version enthält 55 Sounds und 3 Ebenen und zeigt Bannerwerbung. PRO schaltet mit einem einmaligen Kauf alle 193 Sounds und 6 Ebenen frei und entfernt die Werbung.
             </p>
           </div>
 
@@ -279,7 +279,7 @@ export default function SleepSoundsAppPage() {
           </div>
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was ist eine Schlafklänge-App?","acceptedAnswer":{"@type":"Answer","text":"Eine App, die beruhigende Klänge für Entspannung und tieferen Schlaf abspielt."}},{"@type":"Question","name":"Wodurch unterscheidet sich Calma?","acceptedAnswer":{"@type":"Answer","text":"100% kostenlos, ohne Werbung, offline nutzbar, mit personalisierbaren Mixe."}},{"@type":"Question","name":"Kann ich meinen eigenen Mix bauen?","acceptedAnswer":{"@type":"Answer","text":"Ja, erstelle deine eigene Klangwelt."}},{"@type":"Question","name":"Ist es sicher, jede Nacht Sounds zu nutzen?","acceptedAnswer":{"@type":"Answer","text":"Ja, bei moderater Lautstärke. Calma hat einen automatischen Sleep-Timer."}},{"@type":"Question","name":"Welche Sounds helfen beim schnellen Einschlafen?","acceptedAnswer":{"@type":"Answer","text":"Weißes Rauschen, braunes Rauschen und Regen. Calma mischt alle zusammen."}}]}) }}
+            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was ist eine Schlafklänge-App?","acceptedAnswer":{"@type":"Answer","text":"Eine App, die beruhigende Klänge für Entspannung und tieferen Schlaf abspielt."}},{"@type":"Question","name":"Wodurch unterscheidet sich Calma?","acceptedAnswer":{"@type":"Answer","text":"Calma funktioniert offline, braucht kein Abo und ermöglicht personalisierte Mixe. Die kostenlose Version enthält 55 Sounds und 3 Ebenen und zeigt Bannerwerbung. PRO schaltet mit einem einmaligen Kauf alle 193 Sounds und 6 Ebenen frei und entfernt die Werbung."}},{"@type":"Question","name":"Kann ich meinen eigenen Mix bauen?","acceptedAnswer":{"@type":"Answer","text":"Ja, erstelle deine eigene Klangwelt."}},{"@type":"Question","name":"Ist es sicher, jede Nacht Sounds zu nutzen?","acceptedAnswer":{"@type":"Answer","text":"Ja, bei moderater Lautstärke. Calma hat einen automatischen Sleep-Timer."}},{"@type":"Question","name":"Welche Sounds helfen beim schnellen Einschlafen?","acceptedAnswer":{"@type":"Answer","text":"Weißes Rauschen, braunes Rauschen und Regen. Calma mischt alle zusammen."}}]}) }}
           />
         </div>
       </section>

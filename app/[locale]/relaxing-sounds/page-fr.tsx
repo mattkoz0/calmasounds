@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Sons Relaxants Gratuits | Anti-Stress & Bien-être | Calma",
   description:
-    "Cherchez des sons relaxants ? Mélangez pluie, bruits de la nature et bruit blanc pour le calme et le bien-être. version gratuite disponible, fonctionne hors ligne.",
+    "Cherchez des sons relaxants ? Mélangez pluie, bruits de la nature et bruit blanc pour le calme et le bien-être. Version gratuite disponible, fonctionne hors ligne.",
   keywords: [
     "application sons relaxants",
     "sons de relaxation",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Sons Relaxants Gratuits | Anti-Stress | Calma",
     description:
-    "Mélangez pluie, nature et bruit blanc pour la relaxation. version gratuite disponible.",
+    "Mélangez pluie, nature et bruit blanc pour la relaxation. Version gratuite disponible.",
     url: "https://www.calmasounds.com/fr/relaxing-sounds",
     siteName: "Calma",
     locale: "fr_FR",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sons Relaxants Gratuits | Calma",
     description:
-    "Sons apaisants pour le calme quotidien. 100% gratuit, hors ligne.",
+    "Sons apaisants pour le calme quotidien. Version gratuite, fonctionne hors ligne.",
   },
 };
 
@@ -248,7 +248,7 @@ export default function RelaxingSoundsPage() {
               Calma est-elle gratuite ?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Oui, Calma est version gratuite disponible et fonctionne complètement hors ligne – aucun coût caché.
+              Oui, Calma propose une version gratuite et fonctionne hors ligne. La version gratuite comprend 55 sons et 3 couches et affiche des bannières publicitaires. PRO débloque les 193 sons et 6 couches avec un achat unique et supprime les publicités.
             </p>
           </div>
 
@@ -280,7 +280,7 @@ export default function RelaxingSoundsPage() {
           </div>
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Appli de sons relaxants ?","acceptedAnswer":{"@type":"Answer","text":"Sons apaisants pour réduire le stress au quotidien."}},{"@type":"Question","name":"Calma est gratuite ?","acceptedAnswer":{"@type":"Answer","text":"Oui, version gratuite disponible, hors ligne."}},{"@type":"Question","name":"Quand utiliser Calma ?","acceptedAnswer":{"@type":"Answer","text":"Après le travail, yoga, méditation ou lecture."}},{"@type":"Question","name":"Créer ses propres mélanges ?","acceptedAnswer":{"@type":"Answer","text":"Oui, mélanges personnalisés de pluie, nature et plus."}},{"@type":"Question","name":"Fonctionne hors ligne ?","acceptedAnswer":{"@type":"Answer","text":"Oui, complètement sans internet."}}]}) }}
+            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Appli de sons relaxants ?","acceptedAnswer":{"@type":"Answer","text":"Sons apaisants pour réduire le stress au quotidien."}},{"@type":"Question","name":"Calma est gratuite ?","acceptedAnswer":{"@type":"Answer","text":"Oui, Calma propose une version gratuite et fonctionne hors ligne. La version gratuite comprend 55 sons et 3 couches et affiche des bannières publicitaires. PRO débloque les 193 sons et 6 couches avec un achat unique et supprime les publicités."}},{"@type":"Question","name":"Quand utiliser Calma ?","acceptedAnswer":{"@type":"Answer","text":"Après le travail, yoga, méditation ou lecture."}},{"@type":"Question","name":"Créer ses propres mélanges ?","acceptedAnswer":{"@type":"Answer","text":"Oui, mélanges personnalisés de pluie, nature et plus."}},{"@type":"Question","name":"Fonctionne hors ligne ?","acceptedAnswer":{"@type":"Answer","text":"Oui, complètement sans internet."}}]}) }}
           />
         </div>
       </section>

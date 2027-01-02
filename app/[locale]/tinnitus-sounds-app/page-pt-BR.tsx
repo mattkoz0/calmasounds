@@ -64,7 +64,7 @@ const combinedJsonLd = {
             "name": "App grátis para zumbido?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Sim, Calma é 100% grátis com ruído branco, rosa e marrom."
+                "text": "Sim, o Calma oferece ruído branco, rosa e marrom. A versão grátis inclui 55 sons e 3 camadas e mostra anúncios em banner. O PRO libera todos os 193 sons e 6 camadas com uma compra única e remove os anúncios."
             }
         },
         {
@@ -287,7 +287,7 @@ export default function WhiteNoiseAppPage() {
               Existe um app grátis para zumbido?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Sim, o Calma é versão gratuita disponível e oferece ruído branco, rosa e marrom para mascarar o zumbido.
+              Sim, o Calma tem uma versão grátis e oferece ruído branco, rosa e marrom para mascarar o zumbido.
             </p>
           </div>
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

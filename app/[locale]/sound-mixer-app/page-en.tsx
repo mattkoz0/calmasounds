@@ -73,10 +73,10 @@ export default function SoundMixerAppPage() {
           A sound mixer app for personalized sleep, relaxation and focus
         </h1>
         <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-white/70 sm:text-lg">
-          Calma is a sound mixer app for Android and iOS. Choose from 190+
-          sounds — noise colors, rain, nature, water and home ambience — and
-          layer up to three at once in the free version (six with PRO), each
-          with its own volume slider. Mixes play offline, can fade out with a
+          Calma is a sound mixer app for Android and iOS. Layer noise
+          colors, rain, nature, water and home ambience, each with its own volume
+          slider. The free version has 55 sounds and three layers; a one-time PRO
+          unlock opens all 193 sounds and six layers. Mixes play offline, can fade out with a
           sleep timer and need no account or subscription.
         </p>
 

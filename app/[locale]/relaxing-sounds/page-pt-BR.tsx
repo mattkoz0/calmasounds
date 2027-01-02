@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Sons Relaxantes Grátis | Anti-Estresse e Bem-Estar | Calma",
   description:
-    "Procurando sons relaxantes? Misture chuva, natureza e ruído branco para aliviar o estresse. versão gratuita disponível, funciona offline.",
+    "Procurando sons relaxantes? Misture chuva, natureza e ruído branco para aliviar o estresse. Versão gratuita disponível, funciona offline.",
   keywords: [
     "aplicativo de sons relaxantes",
     "sons de relaxamento",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Sons Relaxantes Grátis | Anti-Estresse | Calma",
     description:
-    "Misture chuva, natureza e ruído branco para relaxar. versão gratuita disponível.",
+    "Misture chuva, natureza e ruído branco para relaxar. Versão gratuita disponível.",
     url: "https://www.calmasounds.com/pt-BR/relaxing-sounds",
     siteName: "Calma",
     locale: "pt_BR",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sons Relaxantes Grátis | Calma",
     description:
-    "Sons calmantes para o dia a dia. 100% grátis, offline.",
+    "Sons calmantes para o dia a dia. Versão grátis, funciona offline.",
   },
 };
 
@@ -247,7 +247,7 @@ export default function RelaxingSoundsPage() {
               O Calma é grátis?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Sim, o Calma é versão gratuita disponível e funciona completamente offline – PRO opcional com compra única.
+              Sim, o Calma tem uma versão grátis e funciona offline. A versão grátis inclui 55 sons e 3 camadas e mostra anúncios em banner. O PRO libera todos os 193 sons e 6 camadas com uma compra única e remove os anúncios.
             </p>
           </div>
 
@@ -279,7 +279,7 @@ export default function RelaxingSoundsPage() {
           </div>
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"App de sons relaxantes?","acceptedAnswer":{"@type":"Answer","text":"Sons calmantes para aliviar o estresse."}},{"@type":"Question","name":"Calma é grátis?","acceptedAnswer":{"@type":"Answer","text":"Sim, versão gratuita disponível, offline."}},{"@type":"Question","name":"Quando usar?","acceptedAnswer":{"@type":"Answer","text":"Trabalho, yoga, meditação ou leitura."}},{"@type":"Question","name":"Criar misturas?","acceptedAnswer":{"@type":"Answer","text":"Sim, misturas personalizadas de chuva, natureza e mais."}},{"@type":"Question","name":"Funciona offline?","acceptedAnswer":{"@type":"Answer","text":"Sim, completamente sem internet."}}]}) }}
+            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"App de sons relaxantes?","acceptedAnswer":{"@type":"Answer","text":"Sons calmantes para aliviar o estresse."}},{"@type":"Question","name":"Calma é grátis?","acceptedAnswer":{"@type":"Answer","text":"Sim, o Calma tem uma versão grátis e funciona offline. A versão grátis inclui 55 sons e 3 camadas e mostra anúncios em banner. O PRO libera todos os 193 sons e 6 camadas com uma compra única e remove os anúncios."}},{"@type":"Question","name":"Quando usar?","acceptedAnswer":{"@type":"Answer","text":"Trabalho, yoga, meditação ou leitura."}},{"@type":"Question","name":"Criar misturas?","acceptedAnswer":{"@type":"Answer","text":"Sim, misturas personalizadas de chuva, natureza e mais."}},{"@type":"Question","name":"Funciona offline?","acceptedAnswer":{"@type":"Answer","text":"Sim, completamente sem internet."}}]}) }}
           />
         </div>
       </section>

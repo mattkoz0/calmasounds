@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Kostenlose Brown Noise App für ADHS und Schlaf | Calma",
+  title: "Braunes Rauschen App – kostenlos & offline | Calma",
   description:
-    "Suchen Sie tiefes braunes Rauschen für ADHS, Schlaf oder Konzentration? Mischen Sie Brown Noise mit Regen und Naturklängen. 100% kostenlos, ohne Werbung, offline nutzbar.",
+    "Tiefes braunes Rauschen für Schlaf und Konzentration: mit Regen und Naturklängen mischen und jede Lautstärke einzeln regeln. Kostenlos starten, kein Abo.",
   keywords: [
     "Braunes Rauschen App",
     "Brown Noise App",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/de/brown-noise-app",
   },
   openGraph: {
-    title: "Kostenlose Brown Noise App | ADHS, Schlaf & Fokus | Calma",
+    title: "Braunes Rauschen App – kostenlos & offline | Calma",
     description:
-    "Braunes Rauschen mit Regen und Naturklängen für ADHS, Schlaf und Konzentration. 100% kostenlos.",
+    "Braunes Rauschen mit Regen und Naturklängen für ADHS, Schlaf und Konzentration. Kostenlose Version, kein Abo.",
     url: "https://www.calmasounds.com/de/brown-noise-app",
     siteName: "Calma",
     locale: "de_DE",
@@ -31,9 +31,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kostenlose Brown Noise App für ADHS und Schlaf | Calma",
+    title: "Braunes Rauschen App – kostenlos & offline | Calma",
     description:
-    "Braunes Rauschen mit Regen und Naturklängen. 100% kostenlos, offline nutzbar.",
+    "Braunes Rauschen mit Regen und Naturklängen. Kostenlose Version, offline nutzbar.",
   },
 };
 

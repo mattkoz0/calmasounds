@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Kostenlose Fokus-App für ADHS & Deep Work | Calma",
   description:
-    "Suchen Sie die beste Fokus-App? Mischen Sie braunes Rauschen, Regen und Naturklänge für Deep Work, Lernen und ADHS-Konzentration. 100% kostenlos, ohne Werbung, offline nutzbar.",
+    "Suchen Sie die beste Fokus-App? Mischen Sie braunes Rauschen, Regen und Naturklänge für Deep Work, Lernen und ADHS-Konzentration. Kostenlos starten, offline nutzbar, kein Abo.",
   keywords: [
     "Fokus-App",
     "Konzentrations-App",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Kostenlose Fokus-App | ADHS, Deep Work & Lernen | Calma",
     description:
-    "Braunes Rauschen, Regen und Naturklänge für Deep Work, Lernen und ADHS. 100% kostenlos, ohne Werbung.",
+    "Braunes Rauschen, Regen und Naturklänge für Deep Work, Lernen und ADHS. Kostenlose Version, kein Abo.",
     url: "https://www.calmasounds.com/de/focus-sounds-app",
     siteName: "Calma",
     locale: "de_DE",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Kostenlose Fokus-App für ADHS & Deep Work | Calma",
     description:
-    "Braunes Rauschen und Naturklänge für Deep Work und Lernen. 100% kostenlos, offline nutzbar.",
+    "Braunes Rauschen und Naturklänge für Deep Work und Lernen. Kostenlose Version, offline nutzbar.",
   },
 };
 

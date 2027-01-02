@@ -63,7 +63,7 @@ const combinedJsonLd = {
             "name": "Jaka jest najlepsza darmowa aplikacja z białym szumem?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Calma oferuje proste, pozbawione rozpraszaczy środowisko do miksowania białego szumu z dźwiękami natury, bez inwazyjnych reklam, które mogłyby Cię obudzić."
+                "text": "Calma oferuje proste, pozbawione rozpraszaczy środowisko do miksowania białego szumu z dźwiękami natury. Wersja darmowa ma 55 dźwięków i 3 warstwy oraz wyświetla banery reklamowe. PRO za jednorazową opłatą odblokowuje wszystkie 193 dźwięki i 6 warstw oraz usuwa reklamy."
             }
         },
         {
@@ -269,7 +269,7 @@ export default function WhiteNoiseAppPage() {
               Jaka jest najlepsza darmowa aplikacja z białym szumem?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Calma oferuje proste, pozbawione rozpraszaczy środowisko do miksowania białego szumu z dźwiękami natury, bez inwazyjnych reklam, które mogłyby Cię obudzić.
+              Calma oferuje proste, pozbawione rozpraszaczy środowisko do miksowania białego szumu z dźwiękami natury. Wersja darmowa ma 55 dźwięków i 3 warstwy oraz wyświetla banery reklamowe. PRO za jednorazową opłatą odblokowuje wszystkie 193 dźwięki i 6 warstw oraz usuwa reklamy.
             </p>
           </div>
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

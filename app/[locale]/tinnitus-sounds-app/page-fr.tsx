@@ -65,7 +65,7 @@ const combinedJsonLd = {
             "name": "Application gratuite acouphènes ?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Oui, Calma est 100% gratuite avec bruit blanc, rose et brun."
+                "text": "Oui, Calma propose du bruit blanc, rose et brun. La version gratuite comprend 55 sons et 3 couches et affiche des bannières publicitaires. PRO débloque les 193 sons et 6 couches avec un achat unique et supprime les publicités."
             }
         },
         {
@@ -287,7 +287,7 @@ export default function WhiteNoiseAppPage() {
               Existe-t-il une application gratuite pour les acouphènes ?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Oui, Calma est version gratuite disponible et propose du bruit blanc, rose et brun pour masquer les acouphènes.
+              Oui, Calma a une version gratuite et propose du bruit blanc, rose et brun pour masquer les acouphènes.
             </p>
           </div>
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

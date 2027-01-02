@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "App Grátis de Sons para Foco | Estudo, TDAH e Deep Work | Calma",
   description:
-    "Procurando sons para concentração? O Calma oferece ruído marrom, chuva e paisagens sonoras personalizáveis para estudo, TDAH e deep work. versão gratuita disponível, offline.",
+    "Procurando sons para concentração? O Calma oferece ruído marrom, chuva e paisagens sonoras personalizáveis para estudo, TDAH e deep work. Versão gratuita disponível, offline.",
   keywords: [
     "aplicativo de sons para foco",
     "aplicativo de foco",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "App Grátis Sons para Foco | Estudo e TDAH | Calma",
     description:
-    "Ruído marrom, chuva e sons personalizáveis para foco e estudo. versão gratuita disponível.",
+    "Ruído marrom, chuva e sons personalizáveis para foco e estudo. Versão gratuita disponível.",
     url: "https://www.calmasounds.com/pt-BR/focus-sounds-app",
     siteName: "Calma",
     locale: "pt_BR",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "App Sons para Foco Grátis | Calma",
     description:
-    "Sons para concentração e estudo. 100% grátis, offline.",
+    "Sons para concentração e estudo. Versão grátis, funciona offline.",
   },
 };
 
@@ -257,7 +257,7 @@ export default function FocusSoundsAppPage() {
               Posso personalizar a mistura de foco?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Sim. O Calma é 100% grátis e permite criar misturas personalizadas com ruído marrom, chuva, café e muito mais.
+              Sim. O Calma permite criar misturas personalizadas com ruído marrom, chuva, café e muito mais. A versão grátis inclui 55 sons e 3 camadas e mostra anúncios em banner. O PRO libera todos os 193 sons e 6 camadas com uma compra única e remove os anúncios.
             </p>
           </div>
 
@@ -280,7 +280,7 @@ export default function FocusSoundsAppPage() {
           </div>
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O que é um app de sons para foco?","acceptedAnswer":{"@type":"Answer","text":"Cria um fundo de áudio para concentração e estudo imersivo."}},{"@type":"Question","name":"Ajuda com TDAH?","acceptedAnswer":{"@type":"Answer","text":"Sim, ruído marrom e sons ambientes ajudam na concentração."}},{"@type":"Question","name":"Posso personalizar?","acceptedAnswer":{"@type":"Answer","text":"Sim, 100% grátis com misturas personalizáveis."}},{"@type":"Question","name":"Melhor ruído para estudar?","acceptedAnswer":{"@type":"Answer","text":"Ruído marrom, rosa e chuva. Teste e misture no Calma."}},{"@type":"Question","name":"Funciona offline?","acceptedAnswer":{"@type":"Answer","text":"Sim, completamente sem internet."}}]}) }}
+            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O que é um app de sons para foco?","acceptedAnswer":{"@type":"Answer","text":"Cria um fundo de áudio para concentração e estudo imersivo."}},{"@type":"Question","name":"Ajuda com TDAH?","acceptedAnswer":{"@type":"Answer","text":"Sim, ruído marrom e sons ambientes ajudam na concentração."}},{"@type":"Question","name":"Posso personalizar?","acceptedAnswer":{"@type":"Answer","text":"Sim, o Calma permite criar misturas personalizadas. A versão grátis inclui 55 sons e 3 camadas e mostra anúncios em banner. O PRO libera todos os 193 sons e 6 camadas com uma compra única e remove os anúncios."}},{"@type":"Question","name":"Melhor ruído para estudar?","acceptedAnswer":{"@type":"Answer","text":"Ruído marrom, rosa e chuva. Teste e misture no Calma."}},{"@type":"Question","name":"Funciona offline?","acceptedAnswer":{"@type":"Answer","text":"Sim, completamente sem internet."}}]}) }}
           />
         </div>
       </section>

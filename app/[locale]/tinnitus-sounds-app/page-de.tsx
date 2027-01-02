@@ -64,7 +64,7 @@ const combinedJsonLd = {
             "name": "Gibt es eine kostenlose Tinnitus-App?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja, Calma ist 100% kostenlos mit weißem, rosa und braunem Rauschen."
+                "text": "Ja, Calma bietet weißes, rosa und braunes Rauschen. Die kostenlose Version enthält 55 Sounds und 3 Ebenen und zeigt Bannerwerbung. PRO schaltet mit einem einmaligen Kauf alle 193 Sounds und 6 Ebenen frei und entfernt die Werbung."
             }
         },
         {
@@ -286,7 +286,7 @@ export default function WhiteNoiseAppPage() {
               Gibt es eine kostenlose Tinnitus-App?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Ja, Calma ist 100% kostenlos, ohne Werbung und bietet weißes, rosa und braunes Rauschen, die oft zur Maskierung von Tinnitus eingesetzt werden.
+              Ja, Calma bietet weißes, rosa und braunes Rauschen, die oft zur Maskierung von Tinnitus eingesetzt werden. Die kostenlose Version enthält 55 Sounds und 3 Ebenen und zeigt Bannerwerbung. PRO schaltet mit einem einmaligen Kauf alle 193 Sounds und 6 Ebenen frei und entfernt die Werbung.
             </p>
           </div>
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

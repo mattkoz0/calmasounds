@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Kostenlose Naturklänge App | Regen, Wald, Meer | Calma",
   description:
-    "Hören Sie Regen, Wald, Meer und Vogelgeräusche zum Schlafen und Entspannen. Erstellen Sie individuelle Mixe mit Calma. 100% kostenlos, ohne Werbung, offline nutzbar.",
+    "Hören Sie Regen, Wald, Meer und Vogelgeräusche zum Schlafen und Entspannen. Erstellen Sie individuelle Mixe mit Calma. Kostenlos starten, offline nutzbar, kein Abo.",
   keywords: [
     "Naturklänge App",
     "Naturgeräusche zum Einschlafen",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Kostenlose Naturklänge | Regen, Wald, Meer | Calma",
     description:
-    "Regen, Wald, Meer und Vogelgeräusche zum Schlafen und Entspannen. 100% kostenlos, ohne Werbung.",
+    "Regen, Wald, Meer und Vogelgeräusche zum Schlafen und Entspannen. Kostenlose Version, kein Abo.",
     url: "https://www.calmasounds.com/de/nature-sounds-app",
     siteName: "Calma",
     locale: "de_DE",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Naturklänge zum Schlafen | Calma",
     description:
-    "Mischen Sie Regen, Wald und Meer zum Entspannen. 100% kostenlos, offline nutzbar.",
+    "Mischen Sie Regen, Wald und Meer zum Entspannen. Kostenlose Version, offline nutzbar.",
   },
 };
 

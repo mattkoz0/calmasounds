@@ -5,7 +5,7 @@ import { CURRENT_YEAR } from "@/app/utils/year";
 export const metadata: Metadata = {
   title: `Mejor App de Ruido Blanco Gratis ${CURRENT_YEAR} | Calma`,
   description:
-    "¿Buscas la mejor app de ruido blanco? Mezcla ruido blanco, marrón, rosa y sonidos de la naturaleza para dormir, TDAH, bebés o tinnitus. versión gratuita disponible, funciona offline.",
+    "¿Buscas la mejor app de ruido blanco? Mezcla ruido blanco, marrón, rosa y sonidos de la naturaleza para dormir, TDAH, bebés o tinnitus. Versión gratuita disponible, funciona offline.",
   keywords: [
     "app de ruido blanco",
     "ruido blanco para dormir",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `Mejor App de Ruido Blanco Gratis ${CURRENT_YEAR} | Dormir, TDAH, Bebés | Calma`,
     description:
-    "¿Buscas la mejor app de ruido blanco? Mezcla ruido blanco, marrón, rosa y sonidos de la naturaleza para dormir, TDAH, bebés o tinnitus. versión gratuita disponible.",
+    "¿Buscas la mejor app de ruido blanco? Mezcla ruido blanco, marrón, rosa y sonidos de la naturaleza para dormir, TDAH, bebés o tinnitus. Versión gratuita disponible.",
     url: "https://www.calmasounds.com/es/white-noise-app",
     siteName: "Calma",
     locale: "es_ES",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Mejor App de Ruido Blanco Gratis | Calma",
     description:
-    "Mezcla ruido blanco, marrón y rosa para dormir, TDAH, bebés o tinnitus. 100% gratis, funciona offline.",
+    "Mezcla ruido blanco, marrón y rosa para dormir, TDAH, bebés o tinnitus. Versión gratuita, funciona offline.",
   },
 };
 
@@ -70,7 +70,7 @@ const combinedJsonLd = {
             "name": "¿Cuál es la mejor aplicación gratuita de ruido blanco?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Calma ofrece un entorno sencillo y sin distracciones para mezclar ruido blanco con sonidos de la naturaleza. Es versión gratuita disponible y funciona offline."
+                "text": "Calma ofrece un entorno sencillo y sin distracciones para mezclar ruido blanco con sonidos de la naturaleza. Tiene una versión gratuita y funciona offline."
             }
         },
         {
@@ -110,7 +110,7 @@ const combinedJsonLd = {
             "name": "¿Puedo usar una app de ruido blanco en vez de una máquina de sonido?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Por supuesto. Apps modernas como Calma ofrecen la misma o mejor calidad que las máquinas dedicadas, además de mezclas personalizadas, temporizadores y modo offline. Calma es gratis."
+                "text": "Por supuesto. Apps modernas como Calma ofrecen la misma o mejor calidad que las máquinas dedicadas, además de mezclas personalizadas, temporizadores y modo offline. Calma tiene una versión gratuita."
             }
         }
     ]
@@ -317,7 +317,7 @@ export default function WhiteNoiseAppPage() {
               ¿Cuál es la mejor aplicación gratuita de ruido blanco?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Calma ofrece un entorno sencillo y sin distracciones para mezclar ruido blanco con sonidos de la naturaleza, sin anuncios intrusivos. Es 100% gratis y funciona offline.
+              Calma ofrece un entorno sencillo y sin distracciones para mezclar ruido blanco con sonidos de la naturaleza y funciona offline. La versión gratuita incluye 55 sonidos y 3 capas y muestra anuncios de banner. PRO desbloquea con un pago único los 193 sonidos y 6 capas, y elimina los anuncios.
             </p>
           </div>
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
@@ -357,7 +357,7 @@ export default function WhiteNoiseAppPage() {
               ¿Puedo usar una app de ruido blanco en vez de una máquina de sonido?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Por supuesto. Apps modernas como Calma ofrecen la misma o mejor calidad de sonido que las máquinas de sonido dedicadas, además de poder crear mezclas personalizadas, usar temporizadores y funcionar offline. Y Calma es gratis.
+              Por supuesto. Apps modernas como Calma ofrecen la misma o mejor calidad de sonido que las máquinas de sonido dedicadas, además de poder crear mezclas personalizadas, usar temporizadores y funcionar offline. Calma tiene una versión gratuita.
             </p>
           </div>
           

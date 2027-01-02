@@ -209,7 +209,7 @@ export default function Home() {
               수면 • 휴식 • 집중
             </span>
             <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2">
-              광고 없는 환경
+              오프라인 재생
             </span>
           </div>
 

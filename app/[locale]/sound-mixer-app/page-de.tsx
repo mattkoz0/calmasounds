@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Kostenlose Sound Mixer App | Schlaf, Fokus & Entspannung | Calma",
   description:
-    "Suchen Sie eine Sound Mixer App? Mischen Sie weißes Rauschen, Regen und Naturklänge für Schlaf, Fokus und Entspannung. 100% kostenlos, ohne Werbung, offline nutzbar.",
+    "Suchen Sie eine Sound Mixer App? Mischen Sie weißes Rauschen, Regen und Naturklänge für Schlaf, Fokus und Entspannung. Kostenlos starten, offline nutzbar, kein Abo.",
   keywords: [
     "Sound Mixer App",
     "Schlafklänge Mixer",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Kostenlose Sound Mixer App | Schlaf & Fokus | Calma",
     description:
-    "Mische weißes Rauschen, Regen und Naturklänge für Schlaf, Fokus und Entspannung. 100% kostenlos.",
+    "Mische weißes Rauschen, Regen und Naturklänge für Schlaf, Fokus und Entspannung. Kostenlose Version, kein Abo.",
     url: "https://www.calmasounds.com/de/sound-mixer-app",
     siteName: "Calma",
     locale: "de_DE",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Kostenlose Sound Mixer App | Calma",
     description:
-    "Erstelle deine eigenen Klangwelten. 100% kostenlos, offline nutzbar.",
+    "Erstelle deine eigenen Klangwelten. Kostenlose Version, offline nutzbar.",
   },
 };
 
@@ -247,7 +247,7 @@ export default function SoundMixerAppPage() {
               Wodurch unterscheidet sich Calma?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Calma ist 100% kostenlos, ohne Werbung, offline nutzbar und setzt auf Personalisierung – erstelle deinen eigenen Mix statt aus fertigen Titeln zu wählen.
+              Calma funktioniert offline, braucht kein Abo und setzt auf Personalisierung – erstelle deinen eigenen Mix statt aus fertigen Titeln zu wählen. Die kostenlose Version enthält 55 Sounds und 3 Ebenen und zeigt Bannerwerbung. PRO schaltet mit einem einmaligen Kauf alle 193 Sounds und 6 Ebenen frei und entfernt die Werbung.
             </p>
           </div>
 
@@ -279,7 +279,7 @@ export default function SoundMixerAppPage() {
           </div>
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was ist eine Sound Mixer App?","acceptedAnswer":{"@type":"Answer","text":"Kombiniere verschiedene Klänge zu einer personalisierten Audio-Umgebung."}},{"@type":"Question","name":"Wodurch unterscheidet sich Calma?","acceptedAnswer":{"@type":"Answer","text":"100% kostenlos, ohne Werbung, offline nutzbar, mit personalisierbaren Mixen."}},{"@type":"Question","name":"Mehr als nur Schlaf?","acceptedAnswer":{"@type":"Answer","text":"Ja, für Lernen, Deep Work, Meditation und Entspannung."}},{"@type":"Question","name":"Wie viele Klänge gleichzeitig?","acceptedAnswer":{"@type":"Answer","text":"Mehrere Klänge mit individueller Lautstärke."}},{"@type":"Question","name":"Funktioniert Calma offline?","acceptedAnswer":{"@type":"Answer","text":"Ja, komplett ohne Internet."}}]}) }}
+            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was ist eine Sound Mixer App?","acceptedAnswer":{"@type":"Answer","text":"Kombiniere verschiedene Klänge zu einer personalisierten Audio-Umgebung."}},{"@type":"Question","name":"Wodurch unterscheidet sich Calma?","acceptedAnswer":{"@type":"Answer","text":"Calma funktioniert offline, braucht kein Abo und ermöglicht personalisierte Mixe. Die kostenlose Version enthält 55 Sounds und 3 Ebenen und zeigt Bannerwerbung. PRO schaltet mit einem einmaligen Kauf alle 193 Sounds und 6 Ebenen frei und entfernt die Werbung."}},{"@type":"Question","name":"Mehr als nur Schlaf?","acceptedAnswer":{"@type":"Answer","text":"Ja, für Lernen, Deep Work, Meditation und Entspannung."}},{"@type":"Question","name":"Wie viele Klänge gleichzeitig?","acceptedAnswer":{"@type":"Answer","text":"Mehrere Klänge mit individueller Lautstärke."}},{"@type":"Question","name":"Funktioniert Calma offline?","acceptedAnswer":{"@type":"Answer","text":"Ja, komplett ohne Internet."}}]}) }}
           />
         </div>
       </section>

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Kostenlose Baby Schlaf App | Weißes Rauschen für Babys | Calma",
   description:
-    "Suchen Sie weißes Rauschen für Ihr Baby? Beruhigen Sie Ihr Neugeborenes mit sanftem Rauschen, Regen und Mutterleib-Klängen. 100% kostenlos, ohne Werbung, offline nutzbar.",
+    "Suchen Sie weißes Rauschen für Ihr Baby? Beruhigen Sie Ihr Neugeborenes mit sanftem Rauschen, Regen und Mutterleib-Klängen. Kostenlos starten, offline nutzbar, kein Abo.",
   keywords: [
     "Baby Schlaf-Sounds App",
     "Weißes Rauschen für Babys",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Kostenlose Baby Schlaf App | Weißes Rauschen | Calma",
     description:
-    "Weißes Rauschen, Regen und Mutterleib-Klänge für friedlichen Babyschlaf. 100% kostenlos, ohne Werbung.",
+    "Weißes Rauschen, Regen und Mutterleib-Klänge für friedlichen Babyschlaf. Kostenlose Version, kein Abo.",
     url: "https://www.calmasounds.com/de/baby-sleep-sounds-app",
     siteName: "Calma",
     locale: "de_DE",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Baby Schlaf App | Weißes Rauschen | Calma",
     description:
-    "Beruhigen Sie Ihr Baby mit sanftem Rauschen. 100% kostenlos, offline nutzbar.",
+    "Beruhigen Sie Ihr Baby mit sanftem Rauschen. Kostenlose Version, offline nutzbar.",
   },
 };
 

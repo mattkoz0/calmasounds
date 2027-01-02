@@ -6,9 +6,9 @@ import { YouTubeEmbed } from "@/app/_components/youtube-embed";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Braunes Rauschen vs Weißes Rauschen: Was ist besser? | Calma",
+  title: "Unterschied: braunes und weißes Rauschen zum Anhören | Calma",
   description:
-    "Ist braunes Rauschen besser als weißes Rauschen zum Schlafen? Warum hilft braunes Rauschen bei ADHS? Entdecken Sie die wissenschaftlichen Unterschiede.",
+    "Weißes Rauschen zischt hell, braunes klingt tief wie ein Wasserfall, rosa liegt dazwischen. Hören Sie alle drei an und vergleichen Sie sie in der Tabelle.",
   keywords: [
     "braunes rauschen vs weißes rauschen",
     "rosa rauschen vs weißes rauschen",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/de/blog/brown-noise-vs-white-noise-vs-pink-noise",
   },
   openGraph: {
-    title: "Braunes Rauschen vs Weißes Rauschen: Was ist besser?",
+    title: "Unterschied: braunes und weißes Rauschen zum Anhören",
     description:
-      "Entdecken Sie die wissenschaftlichen Unterschiede zwischen rosa, braunem und weißem Rauschen.",
+      "Weißes, rosa und braunes Rauschen anhören und direkt vergleichen.",
     url: "https://www.calmasounds.com/de/blog/brown-noise-vs-white-noise-vs-pink-noise",
     siteName: "Calma",
     locale: "de_DE",
@@ -69,8 +69,8 @@ export default function NoiseColorsPageDE() {
       jsonLd={articleJsonLd}
       topLinkHref="/de/white-noise-app"
       topLinkLabel="White Noise App entdecken"
-      title="Braunes Rauschen vs Weißes Rauschen: Was ist besser für Schlaf & ADHS?"
-      intro="Nicht jedes 'weiße Rauschen' ist tatsächlich weiß. In der Audiowelt werden Klänge anhand ihrer Frequenzverteilung in 'Farben' eingeteilt. Der Unterschied zwischen weißem, rosa, braunem und grünem Rauschen ist das Geheimnis für besseren Schlaf oder Konzentration."
+      title="Braunes und weißes Rauschen: Was ist der Unterschied?"
+      intro="Weißes Rauschen verteilt seine Energie gleichmäßig über alle Frequenzen und klingt wie ein helles Zischen. Braunes Rauschen betont die tiefen Frequenzen und klingt wie ein entfernter Wasserfall. Rosa Rauschen liegt dazwischen, ähnlich wie gleichmäßiger Regen. Unten können Sie alle drei anhören."
       ctaHref="https://play.google.com/store/apps/details?id=pl.mitysoft.calma"
       ctaLabel="Calma App kostenlos herunterladen"
       secondaryCtaHref="/de/sound-mixer-app"

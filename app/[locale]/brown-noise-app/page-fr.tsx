@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "App de Bruit Brun Gratuite pour TDAH et Sommeil | Calma",
   description:
-    "Vous cherchez du bruit brun profond pour le TDAH, le sommeil ou la concentration ? Mélangez bruit brun avec pluie et sons de la nature. version gratuite disponible, fonctionne hors ligne.",
+    "Vous cherchez du bruit brun profond pour le TDAH, le sommeil ou la concentration ? Mélangez bruit brun avec pluie et sons de la nature. Version gratuite disponible, fonctionne hors ligne.",
   keywords: [
     "application bruit brun",
     "bruit brun pour dormir",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "App de Bruit Brun Gratuite | TDAH, Sommeil et Concentration | Calma",
     description:
-    "Mélangez bruit brun avec pluie et sons naturels pour le TDAH, le sommeil et la concentration. 100% gratuit.",
+    "Mélangez bruit brun avec pluie et sons naturels pour le TDAH, le sommeil et la concentration. Version gratuite, sans abonnement.",
     url: "https://www.calmasounds.com/fr/brown-noise-app",
     siteName: "Calma",
     locale: "fr_FR",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "App Bruit Brun Gratuite pour TDAH et Sommeil | Calma",
     description:
-    "Mélangez bruit brun avec pluie et sons naturels. 100% gratuit, fonctionne hors ligne.",
+    "Mélangez bruit brun avec pluie et sons naturels. Version gratuite, fonctionne hors ligne.",
   },
 };
 

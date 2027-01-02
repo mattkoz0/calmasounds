@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Sonidos Relajantes Gratis para Estrés y Ansiedad | Calma",
   description:
-    "¿Necesitas relajarte? Mezcla sonidos de lluvia, naturaleza y ruido blanco para reducir el estrés y la ansiedad. App versión gratuita disponible, funciona offline.",
+    "¿Necesitas relajarte? Mezcla sonidos de lluvia, naturaleza y ruido blanco para reducir el estrés y la ansiedad. Versión gratuita disponible, funciona offline.",
   keywords: [
     "app de sonidos relajantes",
     "sonidos de relajación",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Sonidos Relajantes Gratis | Estrés, Ansiedad y Sueño | Calma",
     description:
-    "Mezcla sonidos de lluvia, naturaleza y ruido blanco para reducir el estrés y la ansiedad. versión gratuita disponible.",
+    "Mezcla sonidos de lluvia, naturaleza y ruido blanco para reducir el estrés y la ansiedad. Versión gratuita disponible.",
     url: "https://www.calmasounds.com/es/relaxing-sounds",
     siteName: "Calma",
     locale: "es_ES",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sonidos Relajantes Gratis | Calma",
     description:
-    "Mezcla lluvia, naturaleza y ruido blanco para relajarte. 100% gratis, funciona offline.",
+    "Mezcla lluvia, naturaleza y ruido blanco para relajarte. Versión gratuita, funciona offline.",
   },
 };
 

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "App Gratis de Sonidos para Dormir Bebés | Sin Anuncios | Calma",
+  title: "App Gratis de Sonidos para Dormir Bebés | Sin Suscripción | Calma",
   description:
-    "¿Buscas ruido blanco para tu bebé? Calma ofrece sonidos relajantes, lluvia suave y frecuencias del útero. versión gratuita disponible, funciona offline.",
+    "¿Buscas ruido blanco para tu bebé? Calma ofrece sonidos relajantes, lluvia suave y frecuencias del útero. Versión gratuita disponible, funciona offline.",
   keywords: [
     "app de sonidos para bebés",
     "ruido blanco para bebés",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     canonical: "https://www.calmasounds.com/es/baby-sleep-sounds-app",
   },
   openGraph: {
-    title: "App Gratis de Sonidos para Bebés | Sin Anuncios | Calma",
+    title: "App Gratis de Sonidos para Bebés | Sin Suscripción | Calma",
     description:
-    "Ruido blanco, lluvia y sonidos del útero para el sueño de tu bebé. versión gratuita disponible.",
+    "Ruido blanco, lluvia y sonidos del útero para el sueño de tu bebé. Versión gratuita disponible.",
     url: "https://www.calmasounds.com/es/baby-sleep-sounds-app",
     siteName: "Calma",
     locale: "es_ES",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sonidos para Bebés Gratis | Calma",
     description:
-    "Ruido blanco para bebés. 100% gratis, offline.",
+    "Ruido blanco para bebés. Versión gratuita, funciona offline.",
   },
 };
 

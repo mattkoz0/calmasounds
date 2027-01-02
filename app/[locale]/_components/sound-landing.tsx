@@ -26,7 +26,7 @@ const sounds = {
       { title: "Set a fade-out sleep timer", text: "Choose a playback duration and let the timer gradually lower the sound. This makes rain part of your evening routine without having to pick a video with exactly the right length. You can also use a timed mix for a reading session or a short break." },
     ],
     questions: [
-      { question: "Is Calma a free rain sounds app?", answer: "Calma has a free version with a mixer for up to three sound layers. PRO is an optional one-time unlock that adds premium features, including up to six layers. A recurring subscription is not required." },
+      { question: "Is Calma a free rain sounds app?", answer: "Calma has a free version with 55 sounds and a mixer for up to three layers; it shows banner ads. PRO is an optional one-time unlock that opens all 193 sounds and up to six layers and removes the ads. A recurring subscription is not required." },
       { question: "Can I mix rain and brown noise?", answer: "Yes. Add rain and brown noise to the same mix and adjust their volumes separately. You can also combine rain with other available nature sounds." },
       { question: "Can I play rain sounds without Wi-Fi?", answer: "Yes. Calma supports offline playback. Check that the sounds you want are available in the app before going offline." },
       { question: "Is the rain sounds app available for iPhone and Android?", answer: "Yes. Download Calma from the App Store for iPhone or from Google Play for Android. No account is required to get started." },
@@ -54,7 +54,7 @@ const sounds = {
       { title: "Use the timer for a quieter finish", text: "The sleep timer fades playback out gradually after the duration you choose. You can use it for your bedtime routine, a reading session or a break. Adjust the sound to a low, comfortable level and change or stop the mix if it does not feel right for you." },
     ],
     questions: [
-      { question: "Is there a free pink noise app?", answer: "Calma offers a free version on iPhone and Android with a mixer for up to three sound layers. PRO is an optional one-time unlock, with no required recurring subscription." },
+      { question: "Is there a free pink noise app?", answer: "Calma offers a free version on iPhone and Android with 55 sounds and a mixer for up to three layers; it shows banner ads. PRO is an optional one-time unlock that opens all 193 sounds and removes the ads, with no required recurring subscription." },
       { question: "Does Calma play pink noise offline?", answer: "Yes. Calma supports offline playback. Check that your chosen sounds are available in the app before disconnecting." },
       { question: "Can I mix pink noise with rain?", answer: "Yes. Add pink noise and rain to your mix and set each volume independently. You can also try other available nature sounds." },
       { question: "Is pink noise better than white noise?", answer: "Neither is best for everyone. Pink noise has a less bright texture than white noise, while brown noise sounds deeper. Try the samples and choose whichever feels comfortable to you." },

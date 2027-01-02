@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "App de Sonidos para Concentración y TDAH | Calma",
   description:
-    "¿Necesitas concentrarte? Mezcla ruido marrón, ruido blanco y lluvia para estudiar, trabajar o TDAH. App versión gratuita disponible, funciona offline.",
+    "¿Necesitas concentrarte? Mezcla ruido marrón, ruido blanco y lluvia para estudiar, trabajar o TDAH. Versión gratuita disponible, funciona offline.",
   keywords: [
     "app de sonidos para la concentración",
     "app de enfoque",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "App de Sonidos para Concentración y TDAH | Calma",
     description:
-    "¿Necesitas concentrarte? Mezcla ruido marrón, ruido blanco y lluvia para estudiar, trabajar o TDAH. versión gratuita disponible.",
+    "¿Necesitas concentrarte? Mezcla ruido marrón, ruido blanco y lluvia para estudiar, trabajar o TDAH. Versión gratuita disponible.",
     url: "https://www.calmasounds.com/es/focus-sounds-app",
     siteName: "Calma",
     locale: "es_ES",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "App de Sonidos para Concentración y TDAH | Calma",
     description:
-    "Mezcla ruido marrón, ruido blanco y lluvia para estudiar, trabajar o TDAH. 100% gratis, funciona offline.",
+    "Mezcla ruido marrón, ruido blanco y lluvia para estudiar, trabajar o TDAH. Versión gratuita, funciona offline.",
   },
 };
 

@@ -65,7 +65,7 @@ const combinedJsonLd = {
             "name": "¿Existe una aplicación gratuita de ruido blanco para el tinnitus?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Sí, Calma ofrece paisajes sonoros gratuitos, incluyendo ruido blanco y rosa, para enmascarar el tinnitus. Es 100% gratis y funciona offline."
+                "text": "Sí, Calma ofrece paisajes sonoros gratuitos, incluyendo ruido blanco y rosa, para enmascarar el tinnitus. Funciona offline. La versión gratuita incluye 55 sonidos y 3 capas y muestra anuncios de banner. PRO desbloquea con un pago único los 193 sonidos y 6 capas, y elimina los anuncios."
             }
         },
         {
@@ -304,7 +304,7 @@ export default function WhiteNoiseAppPage() {
               ¿Existe una aplicación gratuita de ruido blanco para el tinnitus?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Sí, Calma ofrece paisajes sonoros gratuitos, incluyendo ruido blanco y rosa, que a menudo se utilizan para enmascarar el tinnitus por la noche. Es 100% gratis y funciona offline.
+              Sí, Calma ofrece paisajes sonoros gratuitos, incluyendo ruido blanco y rosa, que a menudo se utilizan para enmascarar el tinnitus por la noche. Funciona offline. La versión gratuita incluye 55 sonidos y 3 capas y muestra anuncios de banner. PRO desbloquea con un pago único los 193 sonidos y 6 capas, y elimina los anuncios.
             </p>
           </div>
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

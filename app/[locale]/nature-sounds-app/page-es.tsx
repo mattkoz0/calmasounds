@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "App de Sonidos de la Naturaleza Gratis | Calma",
   description:
-    "Escucha sonidos de lluvia, bosque, mar y aves para dormir y relajarte. Crea mezclas personalizadas con Calma. versión gratuita disponible, funciona offline.",
+    "Escucha sonidos de lluvia, bosque, mar y aves para dormir y relajarte. Crea mezclas personalizadas con Calma. Versión gratuita disponible, funciona offline.",
   keywords: [
     "app de sonidos de la naturaleza",
     "sonidos de la naturaleza para dormir",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "App de Sonidos de la Naturaleza Gratis | Lluvia, Bosque, Mar | Calma",
     description:
-    "Escucha sonidos de lluvia, bosque, mar y aves para dormir y relajarte. Crea mezclas personalizadas. versión gratuita disponible.",
+    "Escucha sonidos de lluvia, bosque, mar y aves para dormir y relajarte. Crea mezclas personalizadas. Versión gratuita disponible.",
     url: "https://www.calmasounds.com/es/nature-sounds-app",
     siteName: "Calma",
     locale: "es_ES",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sonidos de Lluvia, Bosque y Mar para Dormir | Calma",
     description:
-    "Crea mezclas relajantes con sonidos de la naturaleza. 100% gratis, funciona offline.",
+    "Crea mezclas relajantes con sonidos de la naturaleza. Versión gratuita, funciona offline.",
   },
 };
 

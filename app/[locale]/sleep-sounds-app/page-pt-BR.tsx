@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "App de Sons para Dormir Grátis e Offline | Calma",
   description:
-    "Procurando o melhor app de sons para dormir? Misture ruído branco, chuva e sons da natureza para adormecer mais rápido. versão gratuita disponível, funciona offline.",
+    "Procurando o melhor app de sons para dormir? Misture ruído branco, chuva e sons da natureza para adormecer mais rápido. Versão gratuita disponível, funciona offline.",
   keywords: [
     "aplicativo de sons para dormir",
     "aplicativo de sono",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "App de Sons para Dormir Grátis e Offline | Calma",
     description:
-    "Misture ruído branco, chuva e sons da natureza para adormecer mais rápido. versão gratuita disponível.",
+    "Misture ruído branco, chuva e sons da natureza para adormecer mais rápido. Versão gratuita disponível.",
     url: "https://www.calmasounds.com/pt-BR/sleep-sounds-app",
     siteName: "Calma",
     locale: "pt_BR",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "App de Sons para Dormir Grátis | Calma",
     description:
-    "Misture ruído branco, chuva e sons da natureza para dormir. 100% grátis, funciona offline.",
+    "Misture ruído branco, chuva e sons da natureza para dormir. Versão grátis, funciona offline.",
   },
 };
 
@@ -247,7 +247,7 @@ export default function SleepSoundsAppPage() {
               Como o Calma é diferente?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              O Calma é versão gratuita disponível, funciona offline e permite criar mixagens personalizadas com uma interface simples e premium.
+              O Calma tem uma versão grátis, funciona offline e permite criar mixagens personalizadas com uma interface simples e premium.
             </p>
           </div>
 
@@ -279,7 +279,7 @@ export default function SleepSoundsAppPage() {
           </div>
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O que é um aplicativo de sons para dormir?","acceptedAnswer":{"@type":"Answer","text":"Um app que reproduz áudio relaxante para apoiar o sono e o relaxamento."}},{"@type":"Question","name":"Como o Calma é diferente?","acceptedAnswer":{"@type":"Answer","text":"Calma é versão gratuita disponível, funciona offline e permite mixagens personalizadas."}},{"@type":"Question","name":"Posso criar minha própria mixagem?","acceptedAnswer":{"@type":"Answer","text":"Sim, crie sua própria mixagem de áudio relaxante."}},{"@type":"Question","name":"É seguro usar sons para dormir todas as noites?","acceptedAnswer":{"@type":"Answer","text":"Sim, em volume moderado. Calma tem temporizador automático."}},{"@type":"Question","name":"Quais sons são melhores para adormecer rápido?","acceptedAnswer":{"@type":"Answer","text":"Ruído branco, ruído marrom e sons de chuva. Calma permite misturá-los."}}]}) }}
+            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O que é um aplicativo de sons para dormir?","acceptedAnswer":{"@type":"Answer","text":"Um app que reproduz áudio relaxante para apoiar o sono e o relaxamento."}},{"@type":"Question","name":"Como o Calma é diferente?","acceptedAnswer":{"@type":"Answer","text":"Calma tem uma versão grátis, funciona offline e permite mixagens personalizadas."}},{"@type":"Question","name":"Posso criar minha própria mixagem?","acceptedAnswer":{"@type":"Answer","text":"Sim, crie sua própria mixagem de áudio relaxante."}},{"@type":"Question","name":"É seguro usar sons para dormir todas as noites?","acceptedAnswer":{"@type":"Answer","text":"Sim, em volume moderado. Calma tem temporizador automático."}},{"@type":"Question","name":"Quais sons são melhores para adormecer rápido?","acceptedAnswer":{"@type":"Answer","text":"Ruído branco, ruído marrom e sons de chuva. Calma permite misturá-los."}}]}) }}
           />
         </div>
       </section>

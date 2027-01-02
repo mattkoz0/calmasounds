@@ -5,7 +5,7 @@ import { CURRENT_YEAR } from "@/app/utils/year";
 export const metadata: Metadata = {
   title: `Beste Kostenlose White Noise App ${CURRENT_YEAR} | Calma`,
   description:
-    "Suchen Sie die beste White Noise App? Mischen Sie weißes, braunes und rosa Rauschen mit Naturklängen für Schlaf, ADHS, Babys oder Tinnitus. 100% kostenlos, ohne Werbung, offline nutzbar.",
+    "Suchen Sie die beste White Noise App? Mischen Sie weißes, braunes und rosa Rauschen mit Naturklängen für Schlaf, ADHS, Babys oder Tinnitus. Kostenlos starten, offline nutzbar, kein Abo.",
   keywords: [
     "Weißes Rauschen App",
     "White Noise App",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Beste Kostenlose White Noise App | Schlaf, Babys, ADHS | Calma",
     description:
-    "Weißes, braunes und rosa Rauschen für Schlaf, ADHS, Babys oder Tinnitus. 100% kostenlos, ohne Werbung.",
+    "Weißes, braunes und rosa Rauschen für Schlaf, ADHS, Babys oder Tinnitus. Kostenlose Version, kein Abo.",
     url: "https://www.calmasounds.com/de/white-noise-app",
     siteName: "Calma",
     locale: "de_DE",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Beste Kostenlose White Noise App | Calma",
     description:
-    "Weißes, braunes und rosa Rauschen für besseren Schlaf. 100% kostenlos, offline nutzbar.",
+    "Weißes, braunes und rosa Rauschen für besseren Schlaf. Kostenlose Version, offline nutzbar.",
   },
 };
 
@@ -69,7 +69,7 @@ const combinedJsonLd = {
             "name": "Was ist die beste kostenlose White Noise App?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Calma ist 100% kostenlos, ohne Werbung, offline nutzbar und ermöglicht das Mischen von weißem Rauschen mit Naturklängen."
+                "text": "Calma funktioniert offline und ermöglicht das Mischen von weißem Rauschen mit Naturklängen. Die kostenlose Version enthält 55 Sounds und 3 Ebenen und zeigt Bannerwerbung. PRO schaltet mit einem einmaligen Kauf alle 193 Sounds und 6 Ebenen frei und entfernt die Werbung."
             }
         },
         {
@@ -299,7 +299,7 @@ export default function WhiteNoiseAppPage() {
               Was ist die beste kostenlose White Noise App?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Calma bietet eine einfache Umgebung zum Mischen von weißem Rauschen mit Naturklängen – ohne Werbung. 100% kostenlos und offline nutzbar.
+              Calma bietet eine einfache Umgebung zum Mischen von weißem Rauschen mit Naturklängen und funktioniert offline. Die kostenlose Version enthält 55 Sounds und 3 Ebenen und zeigt Bannerwerbung. PRO schaltet mit einem einmaligen Kauf alle 193 Sounds und 6 Ebenen frei und entfernt die Werbung.
             </p>
           </div>
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

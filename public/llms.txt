@@ -4,8 +4,9 @@
 
 Key facts:
 
-- 190+ sounds: noise colors (white, pink, brown, green), rain, nature, water, ASMR and home ambience.
-- Mixer: up to 3 layers at once in the free version, up to 6 with PRO, each with its own volume.
+- Free version: 55 sounds, 3 layers at once, 5 saved mixes, fade-out sleep timer. It shows banner ads.
+- PRO (one-time purchase): all 193 sounds, 6 layers, 25 saved mixes and no ads.
+- Sounds: white, pink and brown noise, rain, nature, fire, home and machine sounds, travel ambience and music. Each layer has its own volume.
 - All sounds play offline right after installation; no Wi-Fi or mobile data needed.
 - Fade-out sleep timer, bedtime reminders, Night Sky, Brainwave Lab and BreathSync breathing.
 - No account required. PRO is a one-time lifetime purchase, not a subscription.
