@@ -1,5 +1,5 @@
+import AppScreenshots from "@/app/[locale]/_components/app-screenshots";
 import type { Metadata } from "next";
-import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "App Grátis de Sons para Foco | Estudo, TDAH e Deep Work | Calma",
@@ -148,49 +148,7 @@ export default function FocusSoundsAppPage() {
           </h2>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/1_en.png"
-
-              alt="Interface móvel do aplicativo Calma mostrando categorias de foco e concentração"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/2_en.png"
-
-              alt="Interface do Calma para personalizar paisagens sonoras de foco para estudos"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/3_en.png"
-              alt="Interface do misturador de som Calma para áudio de fundo de trabalho profundo"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/4_en.png"
-              alt="Interface do Calma para sons de concentração e batidas binaurais"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-        </div>
+        <AppScreenshots />
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16">

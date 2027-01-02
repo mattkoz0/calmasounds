@@ -143,7 +143,7 @@ console.log("PASS: landing metadata, FAQ consistency, language routing, sitemap,
 
 const images = await (await fetch(base + "/image-sitemap.xml")).text();
 assert.doesNotMatch(images, /<image:title>|&(?!amp;|lt;|gt;|quot;|apos;)/);
-assert.equal((images.match(/<url>/g) ?? []).length, 120);
+assert.equal((images.match(/<url>/g) ?? []).length, 74);
 const locales = ["en", "es", "de", "fr", "ja", "ko", "pl", "pt-BR"];
 for (const locale of locales) {
   const prefix = locale === "en" ? "" : "/" + locale;

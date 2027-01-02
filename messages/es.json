@@ -45,6 +45,21 @@
     "brownVsWhiteNoise": "Colores del ruido",
     "whiteNoiseForBabies": "Ruido blanco para bebés"
   },
+  "MixerPreview": {
+    "try": "Probar el mezclador",
+    "title": "Crea tu mezcla de sonidos",
+    "intro": "Empieza con el volumen bajo. Combina lluvia y ruido marrón y añade sonidos del bosque.",
+    "rain": "Lluvia",
+    "brown": "Ruido marrón",
+    "forest": "Bosque",
+    "play": "Reproducir mezcla",
+    "stop": "Detener mezcla",
+    "cancel": "Cancelar la carga",
+    "loading": "Cargando sonidos…",
+    "playing": "La mezcla se repite hasta que la detengas.",
+    "error": "No se han podido cargar los sonidos. Comprueba tu conexión e inténtalo de nuevo.",
+    "save": "Recrea tu mezcla en Calma y guarda hasta cinco mezclas gratis."
+  },
   "Download": {
     "articleTitle": "Crea tu propia mezcla para dormir con Calma",
     "articleText": "Empieza con lluvia, añade otro sonido y ajusta cada volumen por separado. Guarda tu mezcla para escucharla sin conexión.",

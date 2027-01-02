@@ -1,5 +1,5 @@
+import AppScreenshots from "@/app/[locale]/_components/app-screenshots";
 import type { Metadata } from "next";
-import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "耳鳴り緩和と睡眠のための最高のアプリ (無料) | Calma",
@@ -168,49 +168,7 @@ export default function WhiteNoiseAppPage() {
           </h2>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/1_en.png"
-
-              alt="睡眠音とリラクゼーションのカテゴリーのリストを表示するCalmaモバイルアプリのインターフェース"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/2_en.png"
-
-              alt="睡眠と集中のために耳鳴り緩和音をカスタマイズするためのCalma耳鳴り緩和音アプリインターフェース"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/3_en.png"
-              alt="Calma睡眠音ミキサーインターフェース"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/4_en.png"
-              alt="カスタム耳鳴り緩和音ミックスを作成するためのCalmaサウンドミキサーインターフェース"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-        </div>
+        <AppScreenshots />
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16">

@@ -45,6 +45,21 @@
     "brownVsWhiteNoise": "Noise colors explained",
     "whiteNoiseForBabies": "White noise for babies"
   },
+  "MixerPreview": {
+    "try": "Try the mixer",
+    "title": "Mix your own sounds",
+    "intro": "Start at a low volume. Blend rain with brown noise, then bring in the forest as softly as you like.",
+    "rain": "Rain",
+    "brown": "Brown noise",
+    "forest": "Forest",
+    "play": "Play mix",
+    "stop": "Stop mix",
+    "cancel": "Cancel loading",
+    "loading": "Loading sounds…",
+    "playing": "Playing on repeat until you stop the mix.",
+    "error": "The preview couldn't load. Check your connection and try again.",
+    "save": "Recreate your mix in Calma and save up to five mixes for free."
+  },
   "Download": {
     "articleTitle": "Build your own sleep mix in Calma",
     "articleText": "Start with rain, add a second sound, and adjust each volume. Save your mix to play offline.",

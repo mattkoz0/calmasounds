@@ -4,7 +4,7 @@ import { Link } from "@/i18n/routing";
 import { useLocale, useTranslations } from "next-intl";
 import Image from "next/image";
 import type { ComponentProps } from "react";
-import { makerApps } from "./more-apps";
+import { makerApps, makerUrl } from "./more-apps";
 
 type LocalizedHref = Extract<ComponentProps<typeof Link>["href"], string>;
 
@@ -101,7 +101,7 @@ export default function Footer() {
                 <span key={app.url}>
                   {index > 0 && " · "}
                   <a
-                    href={app.url}
+                    href={makerUrl(app, locale)}
                     target="_blank"
                     rel="noopener"
                     className="transition hover:text-white"

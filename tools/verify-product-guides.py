@@ -28,6 +28,17 @@ def links(path):
     doc = html.fromstring(fetch(path).decode('utf8'))
     assert len(doc.xpath('//h1')) == 1, path
     assert doc.xpath('//link[@rel="canonical"]/@href')[0].rstrip('/') == domain + path, path
+    home = path in ['' if lang == 'en' else '/' + lang for lang in locales]
+    if home or path.endswith('/sound-mixer-app'):
+        assert doc.xpath('//a[@href="#try-mixer"]'), path
+        assert len(doc.xpath('//*[@id="try-mixer"]//input[@type="range"]')) == 3, path
+    if home:
+        urls = doc.xpath('//*[@id="more-apps"]//a/@href')
+        assert any('id6797218195' in url for url in urls), path
+        play = next(url for url in urls if 'id=com.calma.calma_color' in url)
+        if path == '/pl':
+            assert 'https://calmacolor.app/pl' in urls
+            assert play.endswith('&referrer=utm_source%3Dcalmacolor.app%26utm_medium%3Dweb%26utm_campaign%3Dpl')
     if path.endswith((plans, offline)):
         faq = [json.loads(node.text) for node in doc.xpath('//main/script[@type="application/ld+json"]|//main//section/script[@type="application/ld+json"]')]
         qa = next(node for node in faq if node.get('@type') == 'FAQPage')
@@ -47,7 +58,11 @@ def links(path):
 
 def graph():
     images = ElementTree.fromstring(fetch('/image-sitemap.xml'))
-    assert len(images) == 120
+    assert len(images) == 74
+    assets = [node.text for node in images.iter('{http://www.google.com/schemas/sitemap-image/1.1}loc')]
+    assert len(assets) == 292 and len(set(assets)) == 32
+    for url in sorted(set(assets)):
+        assert url.startswith(domain + '/screenshots/') and fetch(url.removeprefix(domain))[8:12] == b'WEBP', url
     sitemap = ElementTree.fromstring(fetch('/sitemap.xml'))
     paths = {node[0].text.removeprefix(domain).rstrip('/') for node in sitemap}
     assert len(paths) == 258
@@ -106,7 +121,7 @@ def browser():
         button = preview.get_by_role('button')
         button.click()
         preview.get_by_text('Stop mix', exact=True).wait_for(timeout=10000)
-        assert len(media) == 2, media
+        assert len(media) == 3, media
         for slider in preview.get_by_role('slider').all():
             before = int(slider.input_value())
             slider.press('ArrowRight')
@@ -121,8 +136,15 @@ def browser():
         button.click()
         preview.get_by_text('Stop mix', exact=True).wait_for(timeout=10000)
         button.click()
+        page.context.clear_cookies()
+        page.goto(base + '/pl', wait_until='networkidle')
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+        page.locator('a[href="#try-mixer"]').first.click()
+        page.wait_for_url('**/pl#try-mixer')
+        preview.get_by_role('button', name='Odtwórz miks').click(timeout=5000)
+        preview.get_by_role('button', name='Zatrzymaj miks').click(timeout=10000)
         assert not errors, errors
-        print('Chrome: no mobile overflow, no preload, play, both sliders, stop, events, error and retry passed.')
+        print('Chrome: no mobile overflow, no preload, play, three sliders, stop, events, error and retry passed.')
         chrome.close()
 
 

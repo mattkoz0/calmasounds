@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import AppScreenshots from "./app-screenshots";
 import { notFound } from "next/navigation";
 import { AudioPlayer } from "../blog/_components/audio-player";
 import SoftwareApplicationSchema from "./software-application-schema";
@@ -122,9 +122,7 @@ export default function SoundLanding({ kind, locale }: { kind: SoundKind; locale
     </section>
     <section className="mx-auto max-w-5xl px-6 pb-16">
       <h2 className="text-3xl font-semibold">See the mixer inside Calma</h2>
-      <div className="mt-8 grid gap-6 sm:grid-cols-2">
-        {["2_en", "3_en"].map((name, index) => <Image key={name} src={`/screenshots/${name}.png`} width={450} height={1000} sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) calc((100vw - 72px) / 2), 476px" alt={index === 0 ? "Calma sound library on a phone" : "Calma mixer with separate sound volume controls"} className="h-auto w-full rounded-3xl" />)}
-      </div>
+      <AppScreenshots compact />
     </section>
     <section className="mx-auto max-w-5xl px-6 pb-16">
       <h2 className="text-3xl font-semibold">Questions before you download</h2>
