@@ -5,6 +5,8 @@ const BASE_URL = "https://www.calmasounds.com";
 const locales = ["en", "es", "pl", "de", "fr", "ko", "ja", "pt-BR"] as const;
 
 const routeModifiedDates: Partial<Record<string, string>> = {
+  "": "2027-01-02",
+  "/sound-mixer-app": "2027-01-02",
   "/nature-sounds-app": "2026-08-03",
   "/sleep-sounds-app": "2027-01-02",
   "/white-noise-app": "2027-01-02",
@@ -29,12 +31,10 @@ const routeModifiedDates: Partial<Record<string, string>> = {
 
 // Use editorial dates only. A change to one translation must not refresh its siblings.
 const localizedModifiedDates: Partial<Record<string, string>> = {
-  "/": "2027-01-02",
-  "/pl": "2027-01-02",
+  "/blog/best-sounds-for-studying": "2027-01-02",
   "/pl/brown-noise-app": "2027-01-02",
   "/pl/nature-sounds-app": "2027-01-02",
   "/nature-sounds-app": "2027-01-02",
-  "/sound-mixer-app": "2027-01-02",
   "/rain-sounds-app": "2027-01-02",
   "/pink-noise-app": "2026-10-07",
   "/blog/brown-noise-vs-white-noise-vs-pink-noise": "2027-01-02",

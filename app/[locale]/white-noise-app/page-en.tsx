@@ -180,6 +180,16 @@ export default function WhiteNoiseAppPage() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-3xl px-6 py-8">
+        <h2 className="text-2xl font-semibold">Try white noise with a sleep timer in Calma</h2>
+        <p className="mt-4 leading-7 text-white/75">
+          Listen to the sample first. In the app, select Pure White Noise, leave the other layers
+          off and set a 20-minute timer with fade-out. Try a shorter timer if you prefer silence sooner.
+        </p>
+        <AudioPlayer src="/white_noise.m4a" title="White noise sample" description="This browser preview loops until you pause it. The timer is in the app." />
+        <p className="mt-4 leading-7 text-white/70">Compare <a href="/pink-noise-app" className="underline underline-offset-4">pink noise</a> or try <a href="/rain-sounds-app" className="underline underline-offset-4">rain sounds</a> as another layer.</p>
+      </section>
+
       <section className="mx-auto max-w-6xl px-6 py-16">
         <div className="grid gap-6 md:grid-cols-3">
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
@@ -335,12 +345,6 @@ export default function WhiteNoiseAppPage() {
           </div>
           
         </div>
-      </section>
-
-      <section className="mx-auto max-w-3xl px-6 py-8">
-        <h2 className="text-2xl font-semibold">Hear white noise before you download</h2>
-        <AudioPlayer src="/white_noise.m4a" title="White noise sample" description="Play at a comfortable volume and choose the texture that suits you." />
-        <p className="mt-4 leading-7 text-white/70">Compare <a href="/pink-noise-app" className="underline underline-offset-4">pink noise</a> or try <a href="/rain-sounds-app" className="underline underline-offset-4">rain sounds</a> as another layer.</p>
       </section>
 
       <section className="mx-auto max-w-4xl px-6 py-16 text-center">
