@@ -1,3 +1,4 @@
+import Developer from "./developer";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -24,7 +25,7 @@ export default function PressPageEn() {
               <li><strong>Category:</strong> Health & Fitness (Sleep sounds, white noise, relaxation, focus)</li>
               <li><strong>Platforms:</strong> Android, iOS (App Store)</li>
               <li><strong>Business Model:</strong> Free with one-time lifetime unlock (No subscriptions)</li>
-              <li><strong>Developer:</strong> Mitysoft</li>
+              <li><strong>Developer:</strong> <Developer /></li>
             </ul>
           </div>
 

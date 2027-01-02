@@ -2,6 +2,8 @@ import { productCopy } from "./product-copy";
 
 export const PRODUCT = {
   name: "Calma",
+  developer: "Mateusz Kozłowski",
+  developerBrand: "MiTySoft",
   url: "https://www.calmasounds.com",
   appId: "https://www.calmasounds.com/#app",
   organizationId: "https://www.calmasounds.com/#organization",
@@ -42,6 +44,12 @@ export function getSoftwareApplicationSchema(locale: string, applicationCategory
     image: PRODUCT.logo,
     sameAs: [...PRODUCT.stores],
     downloadUrl: [...PRODUCT.stores],
+    creator: {
+      "@type": "Person",
+      "@id": PRODUCT.url + "/#developer",
+      name: PRODUCT.developer,
+    },
+    brand: { "@type": "Brand", name: PRODUCT.name },
     publisher: {
       "@type": "Organization",
       "@id": PRODUCT.organizationId,

@@ -32,7 +32,15 @@ def links(path):
     if home or path.endswith('/sound-mixer-app'):
         assert doc.xpath('//a[@href="#try-mixer"]'), path
         assert len(doc.xpath('//*[@id="try-mixer"]//input[@type="range"]')) == 3, path
+    if path.endswith('/press'):
+        assert 'Mateusz Kozłowski' in doc.text_content() and 'MiTySoft' in doc.text_content()
+        assert len(doc.xpath('//a[@data-cta-location="press_developer"]')) == 2, path
     if home:
+        nodes = [json.loads(node.text) for node in doc.xpath('//script[@type="application/ld+json"]')]
+        schemas = {item.get('@id'): item for node in nodes for item in node.get('@graph', [node])}
+        app = schemas[domain + '/#app']
+        assert app['creator']['name'] == 'Mateusz Kozłowski' and len(app['sameAs']) == 2, path
+        assert not set(app['sameAs']).intersection(schemas[domain + '/#organization']['sameAs']), path
         urls = doc.xpath('//*[@id="more-apps"]//a/@href')
         assert any('id6797218195' in url for url in urls), path
         play = next(url for url in urls if 'id=com.calma.calma_color' in url)

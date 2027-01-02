@@ -64,8 +64,6 @@ const organizationJsonLd = {
   },
   sameAs: [
     "https://www.tiktok.com/@.calma.app",
-    "https://play.google.com/store/apps/details?id=pl.mitysoft.calma",
-    "https://apps.apple.com/us/app/calma-sleep-sounds-relax/id6761824923",
     "https://www.instagram.com/calma.app.official",
     "https://www.youtube.com/@CalmaApp",
     "https://www.facebook.com/profile.php?id=61580760185966"
