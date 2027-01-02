@@ -141,7 +141,13 @@ def browser():
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         page.locator('a[href="#try-mixer"]').first.click()
         page.wait_for_url('**/pl#try-mixer')
-        preview.get_by_role('button', name='Odtwórz miks').click(timeout=5000)
+        play = preview.get_by_role('button', name='Odtwórz miks')
+        page.wait_for_function("""() => {
+            const button = document.querySelector('#try-mixer button')
+            const rect = button.getBoundingClientRect()
+            return button.contains(document.elementFromPoint(rect.x + 10, rect.y + 10))
+        }""", timeout=5000)
+        play.click(timeout=5000)
         preview.get_by_role('button', name='Zatrzymaj miks').click(timeout=10000)
         assert not errors, errors
         print('Chrome: no mobile overflow, no preload, play, three sliders, stop, events, error and retry passed.')

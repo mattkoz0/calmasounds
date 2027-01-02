@@ -104,10 +104,19 @@ export default function MixerPreview() {
   }
 
   return (
-    <section id="try-mixer" aria-labelledby="preview-title" className="mx-auto max-w-3xl scroll-mt-28 px-5 py-8 text-white">
+    <section id="try-mixer" aria-labelledby="preview-title" className="mx-auto max-w-3xl px-5 pb-8 pt-2 text-white">
       <div className="rounded-3xl border border-emerald-200/20 bg-gradient-to-br from-emerald-950/60 to-slate-900 p-6 sm:p-9">
         <h2 id="preview-title" className="text-2xl font-semibold">{t("title")}</h2>
         <p className="mt-2 leading-7 text-white/75">{t("intro")}</p>
+        <button type="button" onClick={toggle} className="mt-5 inline-flex min-h-12 items-center gap-3 rounded-full bg-emerald-300 px-6 font-semibold text-slate-950">
+          {state === "playing" || state === "loading" ? <FaStop aria-hidden="true" /> : <FaPlay aria-hidden="true" />}
+          {state === "loading" ? t("cancel") : state === "playing" ? t("stop") : t("play")}
+        </button>
+        <p role="status" className="mt-3 text-sm text-white/75">
+          {state === "error" && t("error")}
+          {state === "loading" && t("loading")}
+          {state === "playing" && t("playing")}
+        </p>
         <div className="my-6 space-y-3">
           {tracks.map(({ title }, index) => (
             <label key={title} className="block">
@@ -118,15 +127,6 @@ export default function MixerPreview() {
             </label>
           ))}
         </div>
-        <button type="button" onClick={toggle} className="inline-flex min-h-12 items-center gap-3 rounded-full bg-emerald-300 px-6 font-semibold text-slate-950">
-          {state === "playing" || state === "loading" ? <FaStop aria-hidden="true" /> : <FaPlay aria-hidden="true" />}
-          {state === "loading" ? t("cancel") : state === "playing" ? t("stop") : t("play")}
-        </button>
-        <p role="status" className="mt-3 text-sm text-white/75">
-          {state === "error" && t("error")}
-          {state === "loading" && t("loading")}
-          {state === "playing" && t("playing")}
-        </p>
         <p className="mt-6 border-t border-white/10 pt-5 text-white/80">{t("save")}</p>
         <div className="mt-4 flex flex-wrap gap-4">
           {PRODUCT.stores.map((href, i) => (

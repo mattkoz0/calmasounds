@@ -33,7 +33,7 @@ html { scroll-padding-top: 7rem; }
 }
 .home-hero h1 { letter-spacing: -0.045em; text-wrap: balance; }
 .home-page h2 { text-wrap: balance; }
-.home-page section { scroll-margin-top: 7rem; }
+.home-page section:where(:not(#try-mixer)) { scroll-margin-top: 7rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
