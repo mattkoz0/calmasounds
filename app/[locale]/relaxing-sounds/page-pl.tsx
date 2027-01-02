@@ -1,5 +1,5 @@
+import AppScreenshots from "@/app/[locale]/_components/app-screenshots";
 import type { Metadata } from "next";
-import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Relaksujące Dźwięki do Odprężenia | Calma",
@@ -142,49 +142,7 @@ export default function RelaxingSoundsPage() {
           </h2>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/1_en.png"
-
-              alt="Interfejs aplikacji mobilnej Calma do wyboru kategorii relaksujących dźwięków"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/2_en.png"
-
-              alt="Interfejs Calmy do personalizacji relaksujących pejzaży dźwiękowych"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/3_en.png"
-              alt="Mikser dźwięków Calma pokazujący naturalne tekstury i kojące warstwy audio"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/4_en.png"
-              alt="Interfejs Calmy do zarządzania spersonalizowanymi miksami relaksacyjnymi"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-        </div>
+        <AppScreenshots />
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16">

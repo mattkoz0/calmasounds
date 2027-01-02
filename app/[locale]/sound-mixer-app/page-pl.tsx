@@ -1,5 +1,6 @@
+import AppScreenshots from "@/app/[locale]/_components/app-screenshots";
+import MixerPreview from "./mixer-preview";
 import type { Metadata } from "next";
-import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Mikser Dźwięków do Snu i Pracy | Calma",
@@ -69,13 +70,15 @@ export default function SoundMixerAppPage() {
           Aplikacja mikser dźwięków dla spersonalizowanego snu, relaksu i skupienia
         </h1>
         <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-white/70 sm:text-lg">
-          Calma to pięknie prosta aplikacja do miksowania dźwięków, która pozwala Ci tworzyć
-          własne środowisko audio zamiast polegać na jednej, ustalonej ścieżce.
-          Buduj spersonalizowane pejzaże dźwiękowe przed snem, podczas wieczornego wyciszenia, 
-          głębokiej pracy i spokojniejszych codziennych rutyn.
+          Połącz deszcz, brązowy szum i odgłosy lasu. Ustaw głośność każdego dźwięku
+          i posłuchaj miksu w przeglądarce. W bezpłatnej wersji aplikacji możesz
+          łączyć trzy dźwięki i zapisać pięć miksów.
         </p>
 
-        <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
+        <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row sm:flex-wrap">
+          <a href="#try-mixer" data-cta-location="mixer_jump" className="rounded-2xl bg-emerald-300 px-6 py-3 font-semibold text-slate-950 hover:bg-emerald-200">
+            Wypróbuj mikser
+          </a>
           <a
             href="https://play.google.com/store/apps/details?id=pl.mitysoft.calma"
             target="_blank"
@@ -104,6 +107,8 @@ export default function SoundMixerAppPage() {
           </a>
         </div>
       </section>
+
+      <MixerPreview />
 
       <section className="mx-auto max-w-6xl px-6 py-16">
         <div className="grid gap-6 md:grid-cols-3">
@@ -143,49 +148,7 @@ export default function SoundMixerAppPage() {
           </h2>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/1_en.png"
-
-              alt="Interfejs aplikacji mobilnej Calma do tworzenia własnych miksów dźwiękowych"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/2_en.png"
-
-              alt="Interfejs miksera dźwięków Calma do personalizacji pejzaży dźwiękowych"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/3_en.png"
-              alt="Interfejs pokazujący wiele warstw audio dla spersonalizowanego relaksu"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/4_en.png"
-              alt="Sterowanie mikserem dźwięków Calma dla snu i koncentracji"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-        </div>
+        <AppScreenshots />
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16">

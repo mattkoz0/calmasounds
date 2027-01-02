@@ -45,6 +45,21 @@
     "brownVsWhiteNoise": "Kolory szumu",
     "whiteNoiseForBabies": "Biały szum dla niemowląt"
   },
+  "MixerPreview": {
+    "try": "Wypróbuj mikser",
+    "title": "Stwórz własny miks dźwięków",
+    "intro": "Zacznij od niskiej głośności. Połącz deszcz z brązowym szumem i dodaj odgłosy lasu.",
+    "rain": "Deszcz",
+    "brown": "Brązowy szum",
+    "forest": "Las",
+    "play": "Odtwórz miks",
+    "stop": "Zatrzymaj miks",
+    "cancel": "Anuluj ładowanie",
+    "loading": "Ładowanie dźwięków…",
+    "playing": "Miks gra w pętli, dopóki go nie zatrzymasz.",
+    "error": "Nie udało się wczytać dźwięków. Sprawdź połączenie i spróbuj ponownie.",
+    "save": "Odtwórz te ustawienia w aplikacji Calma i zapisz do pięciu miksów za darmo."
+  },
   "Download": {
     "articleTitle": "Stwórz własny miks do snu w aplikacji Calma",
     "articleText": "Zacznij od deszczu, dodaj drugi dźwięk i ustaw głośność każdego z nich. Zapisz miks, żeby słuchać go offline.",

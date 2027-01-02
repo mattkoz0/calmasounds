@@ -1,3 +1,5 @@
+import AppScreenshots from "@/app/[locale]/_components/app-screenshots";
+import MixerPreview from "./sound-mixer-app/mixer-preview";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
@@ -194,10 +196,10 @@ export default function Home() {
             </Link>
 
             <a
-              href="#features"
+              href="#try-mixer" data-cta-location="mixer_jump"
               className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
             >
-              기능 살펴보기
+              믹서 체험하기
             </a>
           </div>
 
@@ -251,6 +253,8 @@ export default function Home() {
         </div>
       </section>
 
+      <MixerPreview />
+
       <AiDefinition showFacts />
 
       <section id="features" className="mx-auto max-w-6xl px-6 py-16">
@@ -300,52 +304,7 @@ export default function Home() {
           </h2>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              sizes="(max-width: 640px) calc(100vw - 74px), (max-width: 1024px) calc((100vw - 124px) / 2), 232px"
-              src="/screenshots/1_en.png"
-              alt="Calma 앱 인터페이스 - 다양한 사운드 카테고리"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              sizes="(max-width: 640px) calc(100vw - 74px), (max-width: 1024px) calc((100vw - 124px) / 2), 232px"
-              src="/screenshots/2_en.png"
-              priority
-              alt="Calma 앱 인터페이스 - 사운드 믹서 커스터마이징"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              sizes="(max-width: 640px) calc(100vw - 74px), (max-width: 1024px) calc((100vw - 124px) / 2), 232px"
-              src="/screenshots/3_en.png"
-              alt="Calma 앱 인터페이스 - 몰입형 오디오 레이어"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              sizes="(max-width: 640px) calc(100vw - 74px), (max-width: 1024px) calc((100vw - 124px) / 2), 232px"
-              src="/screenshots/4_en.png"
-              alt="Calma 앱 인터페이스 - 저장된 믹스 관리"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-        </div>
+        <AppScreenshots />
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16">

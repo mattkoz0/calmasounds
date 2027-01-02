@@ -1,5 +1,5 @@
+import AppScreenshots from "@/app/[locale]/_components/app-screenshots";
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -142,51 +142,7 @@ export default function NatureSoundsAppPage() {
           </h2>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              sizes="(max-width: 640px) calc(100vw - 74px), (max-width: 1024px) calc((100vw - 124px) / 2), 232px"
-              src="/screenshots/1_en.png"
-              alt="Calma 앱 화면 - 수면 사운드와 휴식 카테고리 목록"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              sizes="(max-width: 640px) calc(100vw - 74px), (max-width: 1024px) calc((100vw - 124px) / 2), 232px"
-              src="/screenshots/2_en.png"
-              alt="Calma 자연의 소리 앱 화면 - 수면과 휴식을 위한 자연의 소리 설정"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              sizes="(max-width: 640px) calc(100vw - 74px), (max-width: 1024px) calc((100vw - 124px) / 2), 232px"
-              src="/screenshots/3_en.png"
-              alt="Calma 수면 사운드 믹서 화면"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              sizes="(max-width: 640px) calc(100vw - 74px), (max-width: 1024px) calc((100vw - 124px) / 2), 232px"
-              src="/screenshots/4_en.png"
-              alt="Calma 사운드 믹서 - 나만의 자연의 소리 믹스 만들기"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-        </div>
+        <AppScreenshots />
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16">

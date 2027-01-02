@@ -45,6 +45,21 @@
     "brownVsWhiteNoise": "Couleurs du bruit",
     "whiteNoiseForBabies": "Bruit blanc pour bébés"
   },
+  "MixerPreview": {
+    "try": "Essayer le mixeur",
+    "title": "Créez votre ambiance sonore",
+    "intro": "Commencez à faible volume. Ajoutez du bruit brun à la pluie, puis quelques sons de forêt.",
+    "rain": "Pluie",
+    "brown": "Bruit brun",
+    "forest": "Forêt",
+    "play": "Écouter le mix",
+    "stop": "Arrêter le mix",
+    "cancel": "Annuler",
+    "loading": "Chargement des sons…",
+    "playing": "Le mix se répète jusqu’à ce que vous l’arrêtiez.",
+    "error": "Impossible de charger les sons. Vérifiez votre connexion et réessayez.",
+    "save": "Recréez votre mix dans Calma et enregistrez gratuitement jusqu’à cinq mix."
+  },
   "Download": {
     "articleTitle": "Créez votre ambiance sonore pour la nuit avec Calma",
     "articleText": "Commencez par la pluie, ajoutez un autre son et réglez chaque volume séparément. Enregistrez votre mix pour l’écouter hors connexion.",

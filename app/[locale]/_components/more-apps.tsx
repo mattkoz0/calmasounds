@@ -9,11 +9,26 @@ export type MakerApp = {
   description: string;
   applicationCategory: string;
   operatingSystem: string;
+  stores?: { apple: string; google: string };
 };
 
 // The other apps by the maker of Calma. Adding a new app is a one-object change
 // (plus its localized copy below and an icon in /public).
 export const makerApps: MakerApp[] = [
+  {
+    name: "Calma Color",
+    url: "https://calmacolor.app/",
+    domain: "calmacolor.app",
+    icon: "/calma-color.png",
+    category: "Color by number",
+    description: "Pick a picture, match colors to numbers, and fill it in at your own pace.",
+    applicationCategory: "GameApplication",
+    operatingSystem: "Android, iOS",
+    stores: {
+      apple: "https://apps.apple.com/us/app/calma-color-color-by-number/id6797218195",
+      google: "https://play.google.com/store/apps/details?id=com.calma.calma_color",
+    },
+  },
   {
     name: "PayClear",
     url: "https://www.pay-clear.com/",
@@ -38,6 +53,16 @@ export const makerApps: MakerApp[] = [
   },
 ];
 
+function colorLocale(locale: string) {
+  if (locale === "pt-BR") return "pt";
+  return ["pl", "de", "es", "fr"].includes(locale) ? locale : "en";
+}
+
+export function makerUrl(app: MakerApp, locale: string) {
+  const language = colorLocale(locale);
+  return app.domain === "calmacolor.app" && language !== "en" ? app.url + language : app.url;
+}
+
 const moreAppsJsonLd = {
   "@context": "https://schema.org",
   "@type": "ItemList",
@@ -53,6 +78,7 @@ const moreAppsJsonLd = {
       description: app.description,
       applicationCategory: app.applicationCategory,
       operatingSystem: app.operatingSystem,
+      ...(app.stores && { sameAs: [app.stores.apple, app.stores.google] }),
     },
   })),
 };
@@ -73,6 +99,10 @@ const copy: Record<string, Copy> = {
     subline:
       "Private by design, useful offline and no extra subscription — the same philosophy behind Calma.",
     apps: {
+      "Calma Color": {
+        category: "Color by number",
+        description: "Pick a picture, match colors to numbers, and fill it in at your own pace.",
+      },
       PayClear: {
         category: "Subscription tracker",
         description:
@@ -91,6 +121,10 @@ const copy: Record<string, Copy> = {
     subline:
       "Prywatność w standardzie, działanie offline i bez dodatkowej subskrypcji — ta sama filozofia, która stoi za Calmą.",
     apps: {
+      "Calma Color": {
+        category: "Kolorowanie po numerach",
+        description: "Wybierz obrazek, dopasuj kolory do numerów i koloruj we własnym tempie.",
+      },
       PayClear: {
         category: "Menedżer subskrypcji",
         description:
@@ -109,6 +143,10 @@ const copy: Record<string, Copy> = {
     subline:
       "Privadas por diseño, útiles sin conexión y sin suscripción adicional: la misma filosofía detrás de Calma.",
     apps: {
+      "Calma Color": {
+        category: "Colorear por números",
+        description: "Elige una imagen y colorea cada zona a tu ritmo siguiendo los números.",
+      },
       PayClear: {
         category: "Control de suscripciones",
         description:
@@ -127,6 +165,10 @@ const copy: Record<string, Copy> = {
     subline:
       "Privat by Design, offline nutzbar und ohne zusätzliches Abo — dieselbe Philosophie wie hinter Calma.",
     apps: {
+      "Calma Color": {
+        category: "Malen nach Zahlen",
+        description: "Wähle ein Bild und male die nummerierten Felder in deinem Tempo aus.",
+      },
       PayClear: {
         category: "Abo-Tracker",
         description:
@@ -145,6 +187,10 @@ const copy: Record<string, Copy> = {
     subline:
       "Privées par conception, utiles hors ligne et sans abonnement supplémentaire — la même philosophie que Calma.",
     apps: {
+      "Calma Color": {
+        category: "Coloriage par numéro",
+        description: "Choisissez une image et coloriez chaque zone à votre rythme en suivant les numéros.",
+      },
       PayClear: {
         category: "Suivi d'abonnements",
         description:
@@ -163,6 +209,10 @@ const copy: Record<string, Copy> = {
     subline:
       "설계부터 지키는 프라이버시, 오프라인 사용, 추가 구독 없음 — Calma와 같은 철학으로 만들었습니다.",
     apps: {
+      "Calma Color": {
+        category: "숫자 색칠하기",
+        description: "마음에 드는 그림을 고르고 숫자에 맞춰 내 속도로 색을 채워 보세요.",
+      },
       PayClear: {
         category: "구독 관리",
         description:
@@ -181,6 +231,10 @@ const copy: Record<string, Copy> = {
     subline:
       "プライバシー重視の設計、オフラインで使える、追加のサブスクなし — Calmaと同じ哲学で作られています。",
     apps: {
+      "Calma Color": {
+        category: "数字で塗り絵",
+        description: "好きな絵を選び、数字に合う色で自分のペースで塗りましょう。",
+      },
       PayClear: {
         category: "サブスク管理",
         description:
@@ -199,6 +253,10 @@ const copy: Record<string, Copy> = {
     subline:
       "Privados por padrão, úteis offline e sem assinatura extra — a mesma filosofia por trás do Calma.",
     apps: {
+      "Calma Color": {
+        category: "Pintura por números",
+        description: "Escolha uma imagem e pinte no seu ritmo seguindo as cores indicadas pelos números.",
+      },
       PayClear: {
         category: "Controle de assinaturas",
         description:
@@ -213,40 +271,35 @@ const copy: Record<string, Copy> = {
   },
 };
 
-function AppCard({ app, appCopy }: { app: MakerApp; appCopy: AppCopy }) {
+function AppCard({ app, appCopy, locale }: { app: MakerApp; appCopy: AppCopy; locale: string }) {
+  const referrer = new URLSearchParams({
+    utm_source: app.domain,
+    utm_medium: "web",
+    utm_campaign: colorLocale(locale),
+  });
+  const button = "inline-flex min-h-11 items-center rounded-xl border border-white/20 px-3 text-sm font-medium hover:bg-white/10";
   return (
-    <a
-      href={app.url}
-      target="_blank"
-      rel="noopener"
-      className="group flex items-start gap-4 rounded-3xl border border-white/10 bg-white/5 p-6 transition hover:border-white/20 hover:bg-white/[0.07]"
-    >
-      <Image
-        src={app.icon}
-        alt={`${app.name} app icon`}
-        width={56}
-        height={56}
-        className="h-14 w-14 shrink-0 rounded-2xl shadow-lg shadow-black/30"
-      />
-      <div>
-        <div className="flex flex-wrap items-center gap-2">
-          <h3 className="text-lg font-semibold text-white">{app.name}</h3>
-          <span className="rounded-full border border-white/10 bg-white/10 px-2.5 py-0.5 text-xs font-medium text-white/70">
-            {appCopy.category}
-          </span>
+    <article className="flex min-w-0 flex-col rounded-3xl border border-white/10 bg-white/5 p-5 transition hover:border-white/20">
+      <a href={makerUrl(app, locale)} target="_blank" rel="noopener" className="group flex-1">
+        <div className="flex items-center gap-4">
+          <Image src={app.icon} alt="" width={56} height={56} className="size-14 shrink-0 rounded-2xl shadow-lg shadow-black/30" />
+          <div className="min-w-0">
+            <h3 className="text-lg font-semibold text-white">{app.name}</h3>
+            <p className="text-sm text-white/70">{appCopy.category}</p>
+          </div>
         </div>
-        <p className="mt-2 text-sm leading-6 text-white/70">{appCopy.description}</p>
-        <p className="mt-3 text-xs font-bold text-white/80">
-          {app.domain}
-          <span
-            aria-hidden
-            className="ml-1 inline-block transition group-hover:translate-x-0.5"
-          >
-            ↗
-          </span>
+        <p className="mt-4 text-sm leading-6 text-white/75">{appCopy.description}</p>
+        <p className="mt-3 text-sm font-medium text-emerald-300 group-hover:underline">
+          {app.domain} <span aria-hidden="true">↗</span>
         </p>
-      </div>
-    </a>
+      </a>
+      {app.stores && (
+        <div className="mt-4 flex flex-wrap gap-2">
+          <a className={button} href={app.stores.apple} target="_blank" rel="noopener noreferrer" aria-label={app.name + " – App Store"}>App Store</a>
+          <a className={button} href={app.stores.google + "&referrer=" + encodeURIComponent(referrer.toString())} target="_blank" rel="noopener noreferrer" aria-label={app.name + " – Google Play"}>Google Play</a>
+        </div>
+      )}
+    </article>
   );
 }
 
@@ -265,9 +318,9 @@ export default function MoreApps({
     />
   );
   const cards = (
-    <div className="grid gap-6 md:grid-cols-2">
+    <div className="grid gap-5 md:grid-cols-3">
       {makerApps.map((app) => (
-        <AppCard key={app.url} app={app} appCopy={text.apps[app.name]} />
+        <AppCard locale={locale} key={app.url} app={app} appCopy={text.apps[app.name]} />
       ))}
     </div>
   );
@@ -280,7 +333,7 @@ export default function MoreApps({
         aria-labelledby="more-apps-title"
       >
         {jsonLdScript}
-        <div className="mx-auto max-w-6xl rounded-[2rem] border border-white/10 bg-white/[0.03] p-8 sm:p-10">
+        <div className="mx-auto max-w-6xl rounded-[2rem] border border-white/10 bg-white/[0.03] p-4 sm:p-8">
           <p className="text-sm font-medium uppercase tracking-[0.2em] text-white/50">
             {text.eyebrow}
           </p>

@@ -45,6 +45,21 @@
     "brownVsWhiteNoise": "Farben des Rauschens",
     "whiteNoiseForBabies": "Weißes Rauschen für Babys"
   },
+  "MixerPreview": {
+    "try": "Mixer ausprobieren",
+    "title": "Mische deine eigenen Klänge",
+    "intro": "Beginne leise. Kombiniere Regen mit braunem Rauschen und mische Waldgeräusche dazu.",
+    "rain": "Regen",
+    "brown": "Braunes Rauschen",
+    "forest": "Wald",
+    "play": "Mix abspielen",
+    "stop": "Mix stoppen",
+    "cancel": "Laden abbrechen",
+    "loading": "Klänge werden geladen…",
+    "playing": "Der Mix läuft in einer Schleife, bis du ihn stoppst.",
+    "error": "Die Vorschau konnte nicht geladen werden. Prüfe deine Verbindung und versuche es erneut.",
+    "save": "Stelle den Mix in Calma nach und speichere bis zu fünf Mixe kostenlos."
+  },
   "Download": {
     "articleTitle": "Erstelle deinen eigenen Schlafmix mit Calma",
     "articleText": "Beginne mit Regen, füge einen zweiten Klang hinzu und passe die Lautstärke für beide einzeln an. Speichere deinen Mix zum Offlinehören.",

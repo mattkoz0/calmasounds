@@ -1,5 +1,6 @@
+import AppScreenshots from "@/app/[locale]/_components/app-screenshots";
+import MixerPreview from "./mixer-preview";
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -79,7 +80,10 @@ export default function SoundMixerAppPage() {
           profond et vos moments de calme au quotidien.
         </p>
 
-        <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
+        <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row sm:flex-wrap">
+          <a href="#try-mixer" data-cta-location="mixer_jump" className="rounded-2xl bg-emerald-300 px-6 py-3 font-semibold text-slate-950 hover:bg-emerald-200">
+            Essayer le mixeur
+          </a>
           <a
             href="https://play.google.com/store/apps/details?id=pl.mitysoft.calma"
             target="_blank"
@@ -108,6 +112,8 @@ export default function SoundMixerAppPage() {
           </Link>
         </div>
       </section>
+
+      <MixerPreview />
 
       <section className="mx-auto max-w-6xl px-6 py-16">
         <div className="grid gap-6 md:grid-cols-3">
@@ -147,49 +153,7 @@ export default function SoundMixerAppPage() {
           </h2>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/1_en.png"
-
-              alt="Interface mobile de l'application Calma montrant la création de mélanges personnalisés"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/2_en.png"
-
-              alt="Interface du mixeur Calma pour personnaliser les paysages sonores ambiants"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/3_en.png"
-              alt="Interface de mixage avec plusieurs couches audio"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              src="/screenshots/4_en.png"
-              alt="Contrôles du mixer Calma pour les sons de sommeil et concentration"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-        </div>
+        <AppScreenshots />
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16">

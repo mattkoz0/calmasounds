@@ -1,3 +1,5 @@
+import AppScreenshots from "@/app/[locale]/_components/app-screenshots";
+import MixerPreview from "./sound-mixer-app/mixer-preview";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
@@ -205,10 +207,10 @@ export default function Home() {
             </Link>
 
             <a
-              href="#features"
+              href="#try-mixer" data-cta-location="mixer_jump"
               className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
             >
-              Funktionen entdecken
+              Mixer ausprobieren
             </a>
           </div>
 
@@ -260,6 +262,8 @@ export default function Home() {
           <DesktopDownloadQr />
         </div>
       </section>
+
+      <MixerPreview />
 
       <AiDefinition showFacts />
 
@@ -346,51 +350,7 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              sizes="(max-width: 640px) calc(100vw - 74px), (max-width: 1024px) calc((100vw - 124px) / 2), 232px"
-              src="/screenshots/3_en.png"
-              alt="Calma Mobile Interface mit Kategorien für Schlaf und Entspannung"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              sizes="(max-width: 640px) calc(100vw - 74px), (max-width: 1024px) calc((100vw - 124px) / 2), 232px"
-              src="/screenshots/4_en.png"
-              alt="Calma Sound-Mixer zur Anpassung von weißem Rauschen"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              sizes="(max-width: 640px) calc(100vw - 74px), (max-width: 1024px) calc((100vw - 124px) / 2), 232px"
-              src="/screenshots/5_en.png"
-              alt="Calma App Screenshot 3"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-
-          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
-            <Image
-              sizes="(max-width: 640px) calc(100vw - 74px), (max-width: 1024px) calc((100vw - 124px) / 2), 232px"
-              src="/screenshots/7_en.png"
-              alt="Calma Mixer Interface für individuelle Sound-Kombinationen"
-              width={720}
-              height={1600}
-              className="h-auto w-full rounded-2xl"
-            />
-          </div>
-        </div>
+        <AppScreenshots />
       </section>
 
       <section className="mx-auto max-w-6xl px-6 py-16">
