@@ -7,9 +7,18 @@ import { PRODUCT } from "@/app/utils/product";
 
 const sounds = [
   "leaves", "creek", "morning", "woods", "drizzle",
+  "fireplace", "winter", "snow", "thunder", "city", "rain", "sea", "window",
   "cicadas", "ocean", "lake", "crickets", "meadow",
 ] as const;
 type Sound = typeof sounds[number];
+const presets = {
+  forestMix: { tracks: ["leaves", "creek", "morning"], levels: [42, 26, 16] },
+  cabinMix: { tracks: ["fireplace", "winter", "snow"], levels: [48, 14, 24] },
+  stormMix: { tracks: ["rain", "thunder", "city"], levels: [38, 22, 16] },
+  coastMix: { tracks: ["ocean", "drizzle", "sea"], levels: [43, 19, 13] },
+} satisfies Record<string, { tracks: Sound[]; levels: number[] }>;
+type Preset = keyof typeof presets;
+
 type Channel = { source: AudioBufferSourceNode; fade: GainNode };
 
 type Session = {
@@ -55,17 +64,17 @@ function dispose(session: Session | null) {
   void session.context.close();
 }
 
-function track(action: string) {
-  window.gtag?.("event", action, { page_path: window.location.pathname });
+function track(action: string, selection?: string) {
+  window.gtag?.("event", action, { page_path: window.location.pathname, ...(selection && { selection }) });
 }
 
-export default function MixerPreview() {
+export default function MixerPreview({ initial = "forestMix" }: { initial?: Preset }) {
   const t = useTranslations("MixerPreview");
   const download = useTranslations("Download");
   const active = useRef<Session | null>(null);
   const adjusted = useRef(false);
-  const [tracks, setTracks] = useState<Sound[]>(["leaves", "creek", "morning"]);
-  const [levels, setLevels] = useState([42, 26, 16]);
+  const [tracks, setTracks] = useState<Sound[]>(presets[initial].tracks);
+  const [levels, setLevels] = useState(presets[initial].levels);
   const [state, setState] = useState<"idle" | "loading" | "playing" | "error">("idle");
 
   useEffect(() => {
@@ -114,7 +123,7 @@ export default function MixerPreview() {
       buffers.forEach((buffer, i) => playChannel(session, i, buffer));
       adjusted.current = false;
       setState("playing");
-      track("mixer_start");
+      track("mixer_start", tracks.join(","));
     } catch {
       if (request.signal.aborted) return;
       dispose(active.current);
@@ -123,8 +132,9 @@ export default function MixerPreview() {
     }
   }
 
-  async function choose(index: number, sound: Sound) {
-    setTracks(previous => previous.map((item, i) => i === index ? sound : item));
+  async function changeMix(next: Sound[], volumes: number[]) {
+    setTracks(next);
+    setLevels(volumes);
     const session = active.current;
     if (!session) {
       setState("idle");
@@ -132,9 +142,14 @@ export default function MixerPreview() {
     }
     setState("loading");
     try {
-      const buffer = await loadSound(session, sound);
+      const buffers = await Promise.all(next.map((sound, i) =>
+        sound === tracks[i] ? null : loadSound(session, sound)
+      ));
       if (session !== active.current) return;
-      playChannel(session, index, buffer);
+      buffers.forEach((buffer, i) => {
+        if (buffer) playChannel(session, i, buffer);
+        session.gains[i].gain.setTargetAtTime(volumes[i] / 100, session.context.currentTime, 0.05);
+      });
       setState("playing");
     } catch {
       if (session !== active.current) return;
@@ -142,6 +157,11 @@ export default function MixerPreview() {
       active.current = null;
       setState("error");
     }
+  }
+
+  function choose(index: number, sound: Sound) {
+    track("mixer_sound", sound);
+    void changeMix(tracks.map((item, i) => i === index ? sound : item), levels);
   }
 
   function adjust(index: number, value: number) {
@@ -159,7 +179,7 @@ export default function MixerPreview() {
     <section id="try-mixer" aria-labelledby="preview-title" className="mx-auto max-w-3xl px-5 pb-8 pt-2 text-white">
       <div className="rounded-3xl border border-emerald-200/20 bg-gradient-to-br from-emerald-950/60 to-slate-900 p-6 sm:p-9">
         <h2 id="preview-title" className="text-2xl font-semibold">{t("title")}</h2>
-        <p className="mt-2 leading-7 text-white/75">{t("intro")}</p>
+        <p className="mt-2 leading-7 text-white/75">{t("intro", { count: sounds.length })}</p>
         <button type="button" onClick={toggle} className="mt-5 inline-flex min-h-12 items-center gap-3 rounded-full bg-emerald-300 px-6 font-semibold text-slate-950">
           {state === "playing" || state === "loading" ? <FaStop aria-hidden="true" /> : <FaPlay aria-hidden="true" />}
           {state === "loading" ? t("cancel") : state === "playing" ? t("stop") : t("play")}
@@ -169,6 +189,22 @@ export default function MixerPreview() {
           {state === "loading" && t("loading")}
           {state === "playing" && t("playing")}
         </p>
+        <div className="mt-4 flex flex-wrap gap-2">
+          {(Object.keys(presets) as Preset[]).map(name => {
+            const preset = presets[name];
+            const selected = tracks.every((sound, i) => sound === preset.tracks[i] && levels[i] === preset.levels[i]);
+            return (
+              <button key={name} type="button" disabled={state === "loading"} aria-pressed={selected}
+                onClick={() => {
+                  track("mixer_preset", name);
+                  void changeMix(preset.tracks, preset.levels);
+                }}
+                className="min-h-11 rounded-2xl border border-white/20 px-3 text-sm hover:border-emerald-300 aria-pressed:bg-emerald-200 aria-pressed:text-slate-950">
+                {t(name)}
+              </button>
+            );
+          })}
+        </div>
         <div className="my-6 space-y-3">
           {tracks.map((title, index) => (
             <div key={index}>

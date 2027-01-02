@@ -1,3 +1,4 @@
+import MixerPreview from "../sound-mixer-app/mixer-preview";
 import AppScreenshots from "@/app/[locale]/_components/app-screenshots";
 import type { Metadata } from "next";
 
@@ -101,13 +102,22 @@ export default function NatureSoundsAppPage() {
           </a>
 
           <a
-            href="/"
+            href="#try-mixer" data-cta-location="nature_ocean"
             className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 font-medium text-white transition hover:bg-white/10"
           >
-            Back to homepage
+            Try ocean sounds with rain
           </a>
         </div>
       </section>
+
+      <div className="mx-auto max-w-3xl px-6 pb-6">
+        <h2 className="text-2xl font-semibold">Ocean sounds for sleep, with a little rain</h2>
+        <p className="mt-3 leading-7 text-white/75">
+          Listen for the gap between waves. If the pause catches your attention, raise the autumn rain
+          slider a little. For the sound of the shore alone, turn the other two layers down to zero.
+        </p>
+      </div>
+      <MixerPreview initial="coastMix" />
 
       <section className="mx-auto max-w-6xl px-6 py-16">
         <div className="grid gap-6 md:grid-cols-3">

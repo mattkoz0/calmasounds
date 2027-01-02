@@ -39,6 +39,10 @@ def links(path):
         if path == '/pl':
             assert 'https://calmacolor.app/pl' in urls
             assert play.endswith('&referrer=utm_source%3Dcalmacolor.app%26utm_medium%3Dweb%26utm_campaign%3Dpl')
+    if path == '/blog/best-sounds-for-studying':
+        assert doc.xpath('//a[@data-cta-location="study_focus"]/@href') == ['/focus-sounds-app']
+    if path == '/sound-mixer-app':
+        assert doc.xpath('//a[@data-cta-location="mixer_fan"]/@href') == ['/download']
     if path.endswith((plans, offline)):
         faq = [json.loads(node.text) for node in doc.xpath('//main/script[@type="application/ld+json"]|//main//section/script[@type="application/ld+json"]')]
         qa = next(node for node in faq if node.get('@type') == 'FAQPage')
@@ -120,20 +124,29 @@ def browser():
         assert not media, media
         page.evaluate('() => { window.testEvents = []; window.gtag = (...args) => window.testEvents.push(args); }')
         preview = page.locator('#try-mixer')
-        button = preview.get_by_role('button')
+        button = preview.get_by_role('button').first
         button.click()
         preview.get_by_text('Stop mix', exact=True).wait_for(timeout=10000)
         assert len(media) == 3, media
         selectors = preview.get_by_role('combobox')
         assert selectors.count() == 3
         first = selectors.first
-        assert first.locator('option').count() == 10
+        assert first.locator('option').count() == 18
         assert first.locator('option:disabled').count() == 2
-        for sound in ['woods', 'drizzle', 'cicadas', 'ocean', 'lake', 'crickets', 'meadow', 'leaves']:
+        for sound in ['woods', 'drizzle', 'cicadas', 'ocean', 'lake', 'crickets', 'meadow', 'window', 'leaves']:
             first.select_option(sound)
             preview.get_by_text('Stop mix', exact=True).wait_for(timeout=10000)
             assert first.input_value() == sound
-        assert len(set(media)) == 10, media
+        for name, sounds in [
+            ('Winter cabin', ['fireplace', 'winter', 'snow']),
+            ('City storm', ['rain', 'thunder', 'city']),
+            ('Ocean and rain', ['ocean', 'drizzle', 'sea']),
+            ('Forest morning', ['leaves', 'creek', 'morning']),
+        ]:
+            preview.get_by_role('button', name=name).click()
+            preview.get_by_text('Stop mix', exact=True).wait_for(timeout=15000)
+            assert [el.input_value() for el in selectors.all()] == sounds
+        assert len(set(media)) == 18, media
         for slider in preview.get_by_role('slider').all():
             before = int(slider.input_value())
             slider.press('ArrowRight')
@@ -141,13 +154,27 @@ def browser():
         button.click()
         assert button.inner_text() == 'Play mix'
         events = page.evaluate('window.testEvents.map(x => x[1]).filter(x => typeof x === "string" && x.startsWith("mixer_"))')
-        assert events == ['mixer_start', 'mixer_adjust', 'mixer_stop'], events
+        assert events == ['mixer_start'] + ['mixer_sound'] * 9 + ['mixer_preset'] * 4 + ['mixer_adjust', 'mixer_stop'], events
         page.route('**/mixer/leaves.mp3', lambda route: route.abort(), times=1)
         button.click()
         preview.get_by_text("The preview couldn't load.", exact=False).wait_for(timeout=5000)
         button.click()
         preview.get_by_text('Stop mix', exact=True).wait_for(timeout=10000)
         button.click()
+        page.context.clear_cookies()
+        media.clear()
+        page.goto(base + '/nature-sounds-app#try-mixer', wait_until='networkidle')
+        assert not media and first.input_value() == 'ocean'
+        button.click()
+        preview.get_by_text('Stop mix', exact=True).wait_for(timeout=15000)
+        assert sorted(url.split('/')[-1] for url in media) == ['drizzle.mp3','ocean.mp3','sea.mp3']
+        button.click()
+        media.clear()
+        page.goto(base + '/white-noise-app', wait_until='networkidle')
+        assert not media
+        page.get_by_role('button', name='Play audio').first.click()
+        page.get_by_role('button', name='Pause audio').first.wait_for(timeout=10000)
+        assert any(url.endswith('/white_noise.m4a') for url in media)
         page.context.clear_cookies()
         page.goto(base + '/pl', wait_until='networkidle')
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')

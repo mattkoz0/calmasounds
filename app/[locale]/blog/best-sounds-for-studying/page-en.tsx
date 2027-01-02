@@ -112,7 +112,10 @@ export default function BestSoundsForStudyingPage() {
           colorClass="bg-orange-500/20 text-orange-300"
         />
         <p className="mt-4 leading-8 text-white/70">
-          Many students, particularly those with ADHD, report that brown noise provides enough sensory input to satisfy their brain's need for stimulation without triggering the language or analytical centers. This allows racing thoughts to quiet down, clearing the way for intense studying.
+          Try proofreading one paragraph in silence and another of similar length with the sample
+          playing quietly. Note how often you lose your place. If you like the deeper sound,
+          try the <a href="/brown-noise-app" data-cta-location="study_brown" className="underline">brown noise app</a>.
+          For a longer session, choose a <a href="/focus-sounds-app" data-cta-location="study_focus" className="underline">focus sound</a> and set a timer for one assignment.
         </p>
       </ArticleSection>
 

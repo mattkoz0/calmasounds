@@ -118,6 +118,19 @@ export default function SoundMixerAppPage() {
 
       <MixerPreview />
 
+      <section className="mx-auto max-w-3xl px-6 py-8">
+        <h2 className="text-2xl font-semibold">Fan noise or ocean waves?</h2>
+        <p className="mt-3 leading-7 text-white/75">
+          Try the Ocean and rain preset above for a changing rhythm. For a steadier background,
+          select Ceiling Fan in the free app and bring in a little Light Rainfall.
+          Turn the rain down until you can just pick out the fan.
+        </p>
+        <div className="mt-4 flex flex-wrap gap-5 text-emerald-200 underline underline-offset-4">
+          <a href="/download" data-cta-location="mixer_fan">Get Calma for fan sounds</a>
+          <a href="/nature-sounds-app#try-mixer" data-cta-location="mixer_ocean">Try the ocean mix</a>
+        </div>
+      </section>
+
       <section className="mx-auto max-w-6xl px-6 py-12">
         <h2 className="text-3xl font-semibold">Build your mix in three steps</h2>
         <ol className="mt-6 list-decimal space-y-4 pl-6 leading-8 text-white/70">
