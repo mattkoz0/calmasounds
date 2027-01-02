@@ -1,0 +1,12 @@
+﻿url,status,chain,final,robots,mime,size,cache,canonical
+https://www.calmasounds.com,200,307,https://www.calmasounds.com/pl,,text/html; charset=utf-8,,"private, no-cache, no-store, max-age=0, must-revalidate",https://www.calmasounds.com/pl
+https://www.calmasounds.com/,200,307,https://www.calmasounds.com/pl,,text/html; charset=utf-8,,"private, no-cache, no-store, max-age=0, must-revalidate",https://www.calmasounds.com/pl
+https://www.calmasounds.com/sleep-sounds-app/,200,308 307,https://www.calmasounds.com/pl/sleep-sounds-app,,text/html; charset=utf-8,,"private, no-cache, no-store, max-age=0, must-revalidate",https://www.calmasounds.com/pl/sleep-sounds-app
+https://www.calmasounds.com/?utm_source=test,200,307,https://www.calmasounds.com/pl?utm_source=test,,text/html; charset=utf-8,,"private, no-cache, no-store, max-age=0, must-revalidate",https://www.calmasounds.com/pl
+https://www.calmasounds.com/seo-audit-no-such-page-643,404,307,https://www.calmasounds.com/pl/seo-audit-no-such-page-643,,text/html; charset=utf-8,,"public, max-age=0, must-revalidate",
+http://calmasounds.com,200,308 308 307,https://www.calmasounds.com/pl,,text/html; charset=utf-8,,"private, no-cache, no-store, max-age=0, must-revalidate",https://www.calmasounds.com/pl
+http://www.calmasounds.com,200,308 307,https://www.calmasounds.com/pl,,text/html; charset=utf-8,,"private, no-cache, no-store, max-age=0, must-revalidate",https://www.calmasounds.com/pl
+https://calmasounds.com,200,308 307,https://www.calmasounds.com/pl,,text/html; charset=utf-8,,"private, no-cache, no-store, max-age=0, must-revalidate",https://www.calmasounds.com/pl
+https://www.calmasounds.com/en,200,307,https://www.calmasounds.com/,,text/html; charset=utf-8,,"private, no-cache, no-store, max-age=0, must-revalidate",https://www.calmasounds.com
+https://www.calmasounds.com/pl/sleep-sounds-app,200,,https://www.calmasounds.com/pl/sleep-sounds-app,,text/html; charset=utf-8,,"private, no-cache, no-store, max-age=0, must-revalidate",https://www.calmasounds.com/pl/sleep-sounds-app
+https://www.calmasounds.com/pl,200,,https://www.calmasounds.com/pl,,text/html; charset=utf-8,,"private, no-cache, no-store, max-age=0, must-revalidate",https://www.calmasounds.com/pl
