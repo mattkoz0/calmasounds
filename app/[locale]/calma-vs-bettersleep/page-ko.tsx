@@ -1,3 +1,4 @@
+import ComparisonStoreLinks from "../_components/comparison-store-links";
 import type { Metadata } from "next";
 import AiDefinition from "../_components/ai-definition";
 
@@ -102,17 +103,7 @@ export default function CalmaVsBetterSleepPageKo() {
           두 앱 모두 더 나은 수면을 위해 소리를 혼합할 수 있지만, 서로 다른 요구 사항을 충족합니다. 최선의 선택을 하는 데 도움이 되는 사실적인 비교입니다.
         </p>
 
-        <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-          <a
-            href="https://play.google.com/store/apps/details?id=pl.mitysoft.calma"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Google Play 스토어에서 Calma 다운로드"
-            className="rounded-2xl bg-white px-6 py-3 font-medium text-slate-950 transition hover:scale-[1.02]"
-          >
-            Calma 무료 체험
-          </a>
-        </div>
+        <ComparisonStoreLinks />
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16">

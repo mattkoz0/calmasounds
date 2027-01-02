@@ -1,3 +1,4 @@
+import { SleepGuideCards } from "../_components/product-guides";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -112,22 +113,7 @@ export default function SleepSoundsAppPage() {
               자유롭게 레이어링하여 완벽한 밤을 만드세요.
             </p>
           </div>
-
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">평온한 밤을 향한 전이</h2>
-            <p className="mt-4 leading-7 text-white/70">
-              안정적인 오디오 환경은 뇌가 수면 상태로 전환되는 것을 돕고 
-              외부 소음을 차단하여 자다 깨는 것을 방지합니다.
-            </p>
-          </div>
-
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">심플함의 미학</h2>
-            <p className="mt-4 leading-7 text-white/70">
-              취침 전 복잡한 조작은 수면을 방해할 수 있습니다. Calma는 
-              가장 직관적이고 빠르게 사운드를 재생할 수 있도록 돕습니다.
-            </p>
-          </div>
+          <SleepGuideCards />
         </div>
       </section>
 

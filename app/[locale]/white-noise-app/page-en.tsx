@@ -1,3 +1,4 @@
+import { NoiseComparisonLink } from "../_components/product-guides";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { AudioPlayer } from "../blog/_components/audio-player";
@@ -184,9 +185,10 @@ export default function WhiteNoiseAppPage() {
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
             <h2 className="text-2xl font-semibold">Mix noise colors and nature</h2>
             <p className="mt-4 leading-7 text-white/70">
-              Layer white, pink or brown noise with rain and nature sounds, then
-              adjust each sound to build a personal mix.
+              Play Pure White Noise for free without creating an account. Add Light Rainfall,
+              adjust each volume, and set a timer to fade out your mix.
             </p>
+            <NoiseComparisonLink />
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

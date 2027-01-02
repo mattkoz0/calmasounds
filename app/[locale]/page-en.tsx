@@ -8,16 +8,14 @@ import DesktopDownloadQr from "./_components/desktop-download-qr";
 import MoreApps from "./_components/more-apps";
 
 export const metadata: Metadata = {
-  title: "Free Sleep Sounds App — Offline, No Subscription | Calma",
-  description:
-    "Mix rain, nature sounds, white noise and brown noise for sleep or focus. Calma works offline, has a free version and requires no subscription.",
+  title: "Calma – Mix Your Own Sounds for Sleep and Focus",
+  description: "Blend rain, ocean waves, and colored noise on iPhone or Android. Start with 55 free sounds, adjust each layer, and listen offline.",
   alternates: {
     canonical: "https://www.calmasounds.com",
   },
   openGraph: {
-    title: "Free Sleep Sounds App — Offline, No Subscription | Calma",
-    description:
-      "Calma is a sleep sounds app for relaxation, white noise and focus. Create personalized soundscapes for better sleep, calmer evenings and deeper concentration.",
+    title: "Calma – Mix Your Own Sounds for Sleep and Focus",
+    description: "Blend rain, ocean waves, and colored noise on iPhone or Android. Start with 55 free sounds, adjust each layer, and listen offline.",
     url: "https://www.calmasounds.com",
     siteName: "Calma",
     locale: "en_US",
@@ -25,9 +23,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Free Sleep Sounds App — Offline, No Subscription | Calma",
-    description:
-      "Calma is a sleep sounds app for relaxation, white noise and focus. Create personalized soundscapes for better sleep, calmer evenings and deeper concentration.",
+    title: "Calma – Mix Your Own Sounds for Sleep and Focus",
+    description: "Blend rain, ocean waves, and colored noise on iPhone or Android. Start with 55 free sounds, adjust each layer, and listen offline.",
   },
 };
 
@@ -186,13 +183,13 @@ export default function Home() {
           </span>
 
           <h1 className="max-w-4xl text-4xl font-bold leading-tight sm:text-5xl md:text-6xl">
-            Sleep better, relax deeper and focus with personalized soundscapes
+            Make a soundscape that feels like yours
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-7 text-white/70 sm:text-lg">
-            Calma is a beautifully simple sleep sounds and relaxation app that helps
-            you create personalized audio mixes for better sleep, calmer evenings and
-            deeper focus.
+            Mix rain, ocean waves, and colored noise for sleep or focus. Choose
+            from 55 free sounds, set the volume of each layer, and listen offline
+            on iPhone or Android.
           </p>
 
           <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:justify-center lg:justify-start w-full">
@@ -331,7 +328,7 @@ export default function Home() {
             width={1920}
             height={1080}
             controls
-            preload="metadata"
+            preload="none"
             playsInline
             poster="/demo-poster.jpg"
             title="Calma app demo video"

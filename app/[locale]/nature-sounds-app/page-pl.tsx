@@ -6,10 +6,10 @@ export const metadata: Metadata = {
   description:
     "Stwórz uspokajające miksy z dźwiękami natury, deszczu i lasu. Użyj aplikacji Calma, aby się odprężyć i poprawić jakość snu.",
   keywords: [
-    "aplikacja z białym szumem",
+    "aplikacja z dźwiękami natury",
     "dźwięki natury do snu",
     "dźwięki natury aplikacja",
-    "kojący dźwięki natury",
+    "kojące dźwięki natury",
     "dźwięki natury dla niemowląt",
     "calma dźwięki natury",
   ],
@@ -46,13 +46,13 @@ const breadcrumbJsonLd = {
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Aplikacja z białym szumem",
+      "name": "Aplikacja z dźwiękami natury",
       "item": "https://www.calmasounds.com/pl/nature-sounds-app"
     }
   ]
 };
 
-export default function WhiteNoiseAppPage() {
+export default function NatureSoundsAppPage() {
   return (
     <main className="min-h-screen bg-slate-950 text-white">
       <script
@@ -63,16 +63,13 @@ export default function WhiteNoiseAppPage() {
 
       <section className="mx-auto max-w-6xl px-6 py-16 text-center">
         <p className="text-sm uppercase tracking-[0.25em] text-white/50">
-          Aplikacja z białym szumem
+          Aplikacja z dźwiękami natury
         </p>
         <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl">
           Dźwięki natury dla lepszego snu i spokojniejszego otoczenia
         </h1>
         <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-white/70 sm:text-lg">
-          Calma to pięknie prosta aplikacja z białym szumem, która pomaga tworzyć
-          łagodniejsze, kontrolowane środowisko dźwiękowe dla snu, relaksu i
-          codziennego spokoju. Używaj jej, aby wspierać rutyny wieczorne, redukować
-          rozpraszający hałas i budować bardziej stabilną atmosferę wokół siebie.
+          Połącz fale oceanu, szum leśnego strumienia i odgłosy deszczu. W aplikacji Calma możesz ustawić głośność każdej warstwy i zapisać miks do słuchania offline.
         </p>
 
         <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
@@ -108,26 +105,23 @@ export default function WhiteNoiseAppPage() {
       <section className="mx-auto max-w-6xl px-6 py-16">
         <div className="grid gap-6 md:grid-cols-3">
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">Wsparcie zdrowego snu</h2>
+            <h2 className="text-2xl font-semibold">Fale i delikatny deszcz</h2>
             <p className="mt-4 leading-7 text-white/70">
-              Dźwięki natury pomaga stworzyć bardziej stabilne tło dźwiękowe przed snem
-              i łagodniejsze przejście w fazę odpoczynku.
+              Wybierz Distant Ocean, dodaj Light Rainfall i ścisz deszcz tak, żeby nadal słyszeć rytm fal.
             </p>
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">Redukcja rozpraszaczy</h2>
+            <h2 className="text-2xl font-semibold">Las w tle</h2>
             <p className="mt-4 leading-7 text-white/70">
-              Używaj kontrolowanej warstwy audio, aby złagodzić nagłe dźwięki otoczenia
-              i stworzyć spokojniejszą przestrzeń wokół Ciebie.
+              Wypróbuj Forest Stream podczas czytania. Jeśli chcesz urozmaicić tło, dodaj cichy deszcz.
             </p>
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">Prostota i spokój</h2>
+            <h2 className="text-2xl font-semibold">Słuchanie offline</h2>
             <p className="mt-4 leading-7 text-white/70">
-              Calma jest zaprojektowana tak, aby dźwięki natury stał się naturalną częścią Twojej rutyny,
-              a nie tylko technicznym narzędziem.
+              Po instalacji odtwarzaj dostępne nagrania także w trybie samolotowym.
             </p>
           </div>
         </div>
@@ -139,7 +133,7 @@ export default function WhiteNoiseAppPage() {
             Podgląd aplikacji
           </p>
           <h2 className="mt-4 text-3xl font-semibold sm:text-4xl">
-            Doswiadcz spokoju z aplikacją Calma
+            Zobacz, jak połączyć odgłosy natury
           </h2>
         </div>
 
@@ -159,7 +153,7 @@ export default function WhiteNoiseAppPage() {
             <Image
               src="/screenshots/2_en.png"
 
-              alt="Interfejs białego szumu Calma do personalizacji dźwięku"
+              alt="Biblioteka dźwięków w aplikacji Calma"
               width={720}
               height={1600}
               className="h-auto w-full rounded-2xl"
@@ -179,7 +173,7 @@ export default function WhiteNoiseAppPage() {
           <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
             <Image
               src="/screenshots/4_en.png"
-              alt="Interfejs miksera do tworzenia własnych miksów białego szumu"
+              alt="Interfejs miksera do tworzenia własnych miksów z odgłosami natury"
               width={720}
               height={1600}
               className="h-auto w-full rounded-2xl"
@@ -191,30 +185,30 @@ export default function WhiteNoiseAppPage() {
       <section className="mx-auto max-w-5xl px-6 py-16">
         <div className="mb-12 text-center">
           <p className="text-sm uppercase tracking-[0.25em] text-white/50">
-            Poradniki i Wiedza
+            Poradniki
           </p>
           <h2 className="mt-4 text-3xl font-semibold sm:text-4xl">
-            Dowiedz się więcej o białym szumie
+            Poznaj odgłosy natury
           </h2>
         </div>
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/pl/blog/bialy-szum-do-snu"
+            href="/pl/blog/korzysci-z-dzwiekow-natury-dla-relaksu"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Dźwięki natury do snu</h3>
             <p className="mt-3 text-white/70">
-              Dowiedz się, jak dźwięki natury pomaga stworzyć stabilne otoczenie wieczorem i poprawić jakość odpoczynku.
+              Sprawdź, jak wybrać między odgłosami lasu, deszczu i fal.
             </p>
           </a>
           <a
-            href="/pl/blog/szum-brazowy-vs-bialy-vs-rozowy"
+            href="/pl/blog/dzwieki-deszczu-vs-bialy-szum"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
-            <h3 className="text-xl font-semibold text-white">Wyjaśnienie kolorów szumu</h3>
+            <h3 className="text-xl font-semibold text-white">Deszcz a biały szum</h3>
             <p className="mt-3 text-white/70">
-              Poznaj różnice między białym, różowym, brązowym i zielonym szumem, aby znaleźć swój idealny dźwięk.
+              Posłuchaj obu próbek i porównaj zmienny rytm deszczu z jednostajnym szumem.
             </p>
           </a>
         </div>
@@ -231,31 +225,28 @@ export default function WhiteNoiseAppPage() {
         <div className="space-y-6">
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
             <h3 className="text-xl font-semibold">
-              Czym jest aplikacja z białym szumem?
+              Jakie odgłosy natury są dostępne za darmo?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              To aplikacja pomagająca stworzyć stały dźwięk tła, który wspiera sen, 
-              relaksację i bardziej ciche środowisko akustyczne.
+              W darmowej bibliotece znajdziesz między innymi szum fal Distant Ocean, lekki deszcz Light Rainfall i leśny strumień Forest Stream.
             </p>
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
             <h3 className="text-xl font-semibold">
-              Czy dźwięki natury pomaga w spaniu?
+              Czy można jednocześnie słuchać fal i deszczu?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Wiele osób używa białego szumu, aby wyciszyć się przed snem i zredukować 
-              wpływ rozpraszających dźwięków z otoczenia.
+              Tak. Wybierz Distant Ocean i dodaj Light Rainfall. Ustaw osobno głośność deszczu i fal, a potem zapisz miks.
             </p>
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
             <h3 className="text-xl font-semibold">
-              Czy Calma oferuje tylko dźwięki natury?
+              Czy potrzebuję internetu podczas słuchania?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Nie. Calma wspiera także dźwięki natury, relaksujące pejzaże dźwiękowe i miksy 
-              do koncentracji, dzięki czemu możesz dostosować aplikację do swoich potrzeb.
+              Po zainstalowaniu aplikacji możesz odtwarzać dostępne dźwięki bez połączenia z siecią. Internet jest potrzebny między innymi do zakupów i reklam z nagrodą.
             </p>
           </div>
         </div>
@@ -264,11 +255,10 @@ export default function WhiteNoiseAppPage() {
       <section className="mx-auto max-w-4xl px-6 py-16 text-center">
         <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-white/10 to-white/5 p-10 shadow-2xl shadow-black/20 sm:p-12">
           <h2 className="text-3xl font-semibold sm:text-4xl">
-            Wypróbuj Calmę dla snu i codziennego spokoju
+            Zabierz odgłosy natury ze sobą
           </h2>
           <p className="mt-4 leading-7 text-white/70">
-            Pobierz Calmę z Google Play i stwórz wyciszone środowisko audio 
-            dzięki białemu szumowi i spersonalizowanym pejzażom dźwiękowym.
+            Pobierz aplikację na Androida lub iPhone’a i zapisz swój pierwszy miks.
           </p>
 
           <div className="mt-8 flex flex-wrap justify-center gap-4">

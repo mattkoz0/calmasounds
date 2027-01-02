@@ -1,3 +1,4 @@
+import { SleepGuideCards } from "../_components/product-guides";
 import type { Metadata } from "next";
 import Image from "next/image";
 
@@ -122,27 +123,12 @@ export default function SleepSoundsAppPage() {
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
             <h2 className="text-2xl font-semibold">Create your own bedtime mix</h2>
             <p className="mt-4 leading-7 text-white/70">
-              Instead of listening to one generic track, you can build a sound
-              environment that feels right for your evening and your mood.
+              Layer up to three sounds and save five mixes for free. Try{" "}
+              <a href="/sound-mixer-app#try-mixer" className="text-emerald-300 underline underline-offset-4">mixing rain and brown noise</a>{" "}
+              before you download Calma.
             </p>
           </div>
-
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">Listen completely offline</h2>
-            <p className="mt-4 leading-7 text-white/70">
-              All sounds are available immediately after installation, without Wi-Fi or mobile data, including in
-              airplane mode or anywhere a stable connection is unavailable.
-            </p>
-          </div>
-
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">Skip the monthly subscription</h2>
-            <p className="mt-4 leading-7 text-white/70">
-              Start with up to three sound layers and individual volume controls
-              in the free version. Choose an optional one-time PRO unlock for
-              premium features and up to six layers—without monthly or annual billing.
-            </p>
-          </div>
+          <SleepGuideCards />
         </div>
       </section>
 
@@ -162,8 +148,8 @@ export default function SleepSoundsAppPage() {
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
             <h2 className="text-2xl font-semibold">White, brown and pink sleep noise</h2>
             <p className="mt-4 leading-7 text-white/70">
-              People look for a sleep noise app for different reasons. White
-              noise is bright and even, brown noise is deeper and softer on the
+              People look for a sleep noise app for different reasons.{" "}
+              <a href="/white-noise-app" className="underline underline-offset-4">White noise</a> is bright and even, brown noise is deeper and softer on the
               ear, pink noise sits between the two. Calma includes all three, so
               you can try them and keep whichever suits you — see the{" "}
               <a href="/white-noise-brown-noise-pink-noise" className="underline underline-offset-4 hover:text-white">
@@ -269,7 +255,7 @@ export default function SleepSoundsAppPage() {
           >
             <h3 className="text-xl font-semibold text-white">White Noise for Sleep</h3>
             <p className="mt-3 text-white/70">
-              Learn how white noise masks distractions and helps you stay in deeper sleep stages.
+              Hear what white noise sounds like and how to use it as a steady background at bedtime.
             </p>
           </a>
           <a
@@ -329,7 +315,7 @@ export default function SleepSoundsAppPage() {
               What is the best free sleep sounds app?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              The best free sleep sounds app lets you customize your own sound mixes rather than playing a single fixed track. Calma’s free version includes 55 sounds, three layers at once and a fade-out timer, and it shows banner ads. A one-time PRO purchase unlocks all 193 sounds and six layers and removes the ads. It works completely offline and doesn't require a subscription.
+              The best free sleep sounds app lets you customize your own sound mixes. Calma’s free version includes 55 sounds, three layers at once and a fade-out timer, and it shows banner ads. A one-time PRO purchase unlocks all 193 sounds and six layers and removes the ads. Playback works offline without a subscription.
             </p>
           </div>
 
@@ -369,7 +355,7 @@ export default function SleepSoundsAppPage() {
           </div>
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a sleep sounds app?","acceptedAnswer":{"@type":"Answer","text":"A sleep sounds app helps you play calming audio designed to support bedtime routines, relaxation and a quieter mental state before sleep."}},{"@type":"Question","name":"How is Calma different from other sleep apps?","acceptedAnswer":{"@type":"Answer","text":"Calma focuses on personalized soundscapes, a simple interface and a calm premium feel instead of overwhelming you with too many layers of complexity."}},{"@type":"Question","name":"Can I build my own sleep mix?","acceptedAnswer":{"@type":"Answer","text":"Yes. Calma is designed around creating your own relaxing audio mix rather than only choosing one fixed track."}},{"@type":"Question","name":"What is the best free sleep sounds app?","acceptedAnswer":{"@type":"Answer","text":"The best free sleep sounds app lets you customize your own sound mixes. Calma’s free version includes 55 sounds, three layers at once and a fade-out timer, and it shows banner ads. A one-time PRO purchase unlocks all 193 sounds and six layers and removes the ads. It works offline and doesn't require a subscription."}},{"@type":"Question","name":"Can I use Calma as a sleep noise app?","acceptedAnswer":{"@type":"Answer","text":"Yes. Calma includes white noise, brown noise and pink noise, and you can layer any of them with rain, fan or nature sounds. Each layer has its own volume, so you can keep the noise quiet in the background rather than running it at a fixed level."}},{"@type":"Question","name":"Does it work as a night sounds app for the whole night?","acceptedAnswer":{"@type":"Answer","text":"You can play a mix all night or use the sleep timer to fade it out after a set time. Playback works offline, so an unstable connection will not interrupt it once the sounds are saved."}},{"@type":"Question","name":"Are sleep sound apps safe to use every night?","acceptedAnswer":{"@type":"Answer","text":"Keep playback quiet and place the speaker away from your head. Stop or reduce the volume if the sound causes discomfort, ringing or more disrupted sleep. Anyone with hearing concerns should ask a qualified hearing professional for individual guidance."}}]}) }}
+            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a sleep sounds app?","acceptedAnswer":{"@type":"Answer","text":"A sleep sounds app helps you play calming audio designed to support bedtime routines, relaxation and a quieter mental state before sleep."}},{"@type":"Question","name":"How is Calma different from other sleep apps?","acceptedAnswer":{"@type":"Answer","text":"Calma focuses on personalized soundscapes, a simple interface and a calm premium feel instead of overwhelming you with too many layers of complexity."}},{"@type":"Question","name":"Can I build my own sleep mix?","acceptedAnswer":{"@type":"Answer","text":"Yes. Calma is designed around creating your own relaxing audio mix rather than only choosing one fixed track."}},{"@type":"Question","name":"What is the best free sleep sounds app?","acceptedAnswer":{"@type":"Answer","text":"The best free sleep sounds app lets you customize your own sound mixes. Calma’s free version includes 55 sounds, three layers at once and a fade-out timer, and it shows banner ads. A one-time PRO purchase unlocks all 193 sounds and six layers and removes the ads. Playback works offline without a subscription."}},{"@type":"Question","name":"Can I use Calma as a sleep noise app?","acceptedAnswer":{"@type":"Answer","text":"Yes. Calma includes white noise, brown noise and pink noise, and you can layer any of them with rain, fan or nature sounds. Each layer has its own volume, so you can keep the noise quiet in the background rather than running it at a fixed level."}},{"@type":"Question","name":"Does it work as a night sounds app for the whole night?","acceptedAnswer":{"@type":"Answer","text":"You can play a mix all night or use the sleep timer to fade it out after a set time. Playback works offline, so an unstable connection will not interrupt it once the sounds are saved."}},{"@type":"Question","name":"Are sleep sound apps safe to use every night?","acceptedAnswer":{"@type":"Answer","text":"Keep playback quiet and place the speaker away from your head. Stop or reduce the volume if the sound causes discomfort, ringing or more disrupted sleep. Anyone with hearing concerns should ask a qualified hearing professional for individual guidance."}}]}) }}
           />
         </div>
       </section>

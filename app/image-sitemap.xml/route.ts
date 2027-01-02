@@ -21,29 +21,7 @@ const productPages = [
   "/white-noise-brown-noise-pink-noise",
 ];
 
-const screenshots = [
-  {
-    loc: "/screenshots/1_en.png",
-    title: "Calma App - Sound categories for sleep and relaxation",
-  },
-  {
-    loc: "/screenshots/2_en.png",
-    title: "Calma App - Customize white noise and brown noise",
-  },
-  {
-    loc: "/screenshots/3_en.png",
-    title: "Calma App - Sound mixer for sleep sounds",
-  },
-  {
-    loc: "/screenshots/4_en.png",
-    title: "Calma App - Create custom sound mixes",
-  },
-];
-
-const ogImage = {
-  loc: "/og-image.png",
-  title: "Calma - Free Sleep Sounds, White Noise & Relaxation App",
-};
+const screenshots = [1, 2, 3, 4].map(number => `/screenshots/${number}_en.png`);
 
 function buildImageSitemap(): string {
   let xml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -57,8 +35,7 @@ function buildImageSitemap(): string {
     xml += `  <url>
     <loc>${BASE_URL}${prefix}</loc>
     <image:image>
-      <image:loc>${BASE_URL}${ogImage.loc}</image:loc>
-      <image:title>${ogImage.title}</image:title>
+      <image:loc>${BASE_URL}/og-image.png</image:loc>
     </image:image>
   </url>
 `;
@@ -73,8 +50,7 @@ function buildImageSitemap(): string {
 `;
       for (const screenshot of screenshots) {
         xml += `    <image:image>
-      <image:loc>${BASE_URL}${screenshot.loc}</image:loc>
-      <image:title>${screenshot.title}</image:title>
+      <image:loc>${BASE_URL}${screenshot}</image:loc>
     </image:image>
 `;
       }

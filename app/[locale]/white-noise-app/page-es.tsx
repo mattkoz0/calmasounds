@@ -1,3 +1,4 @@
+import { NoiseComparisonLink } from "../_components/product-guides";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { CURRENT_YEAR } from "@/app/utils/year";
@@ -178,6 +179,7 @@ export default function WhiteNoiseAppPage() {
               El ruido blanco puede ayudar a crear un fondo de sonido más estable para 
               la hora de acostarte y una transición suave e ininterrumpida hacia el sueño.
             </p>
+            <NoiseComparisonLink />
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

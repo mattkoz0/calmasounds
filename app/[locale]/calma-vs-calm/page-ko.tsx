@@ -1,3 +1,4 @@
+import ComparisonStoreLinks from "../_components/comparison-store-links";
 import type { Metadata } from "next";
 import AiDefinition from "../_components/ai-definition";
 
@@ -102,17 +103,7 @@ export default function CalmaVsCalmPageKo() {
           두 앱 모두 긴장을 풀고 더 잘 수면을 취하도록 돕는 것을 목표로 하지만 접근 방식은 매우 다릅니다. 야간 루틴에 가장 적합한 것을 선택하는 데 도움이 되는 솔직하고 사실적인 비교입니다.
         </p>
 
-        <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-          <a
-            href="https://play.google.com/store/apps/details?id=pl.mitysoft.calma"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Google Play 스토어에서 Calma 다운로드"
-            className="rounded-2xl bg-white px-6 py-3 font-medium text-slate-950 transition hover:scale-[1.02]"
-          >
-            Calma 무료 체험
-          </a>
-        </div>
+        <ComparisonStoreLinks />
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16">

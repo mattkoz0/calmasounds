@@ -3,6 +3,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect } from "react";
 import Image from "next/image";
+import { campaignToken, storeCampaign } from "@/app/utils/store-campaign";
 import { FaApple, FaGooglePlay } from "react-icons/fa";
 
 const APP_STORE_URL = "https://apps.apple.com/us/app/calma-sleep-sounds-relax/id6761824923";
@@ -16,36 +17,22 @@ export default function DownloadClient() {
     const legacyWindow = window as Window & { opera?: string; MSStream?: unknown };
     const userAgent = navigator.userAgent || navigator.vendor || legacyWindow.opera || "";
     const searchParams = new URLSearchParams(window.location.search);
-    
-    const utmSource = searchParams.get("utm_source") || "website";
-    const utmMedium = searchParams.get("utm_medium") || "referral";
-    const utmCampaign = searchParams.get("utm_campaign") || "website_download";
-    const utmContent = searchParams.get("utm_content") || "";
+
+    const campaign = storeCampaign(searchParams, "");
+    const utmSource = campaign.get("utm_source")!;
+    const utmMedium = campaign.get("utm_medium")!;
+    const utmCampaign = campaign.get("utm_campaign")!;
+    const utmContent = campaign.get("utm_content");
 
     const isIos = /iPad|iPhone|iPod/.test(userAgent) && !legacyWindow.MSStream;
     const isMacIpados = /Macintosh/.test(userAgent) && navigator.maxTouchPoints > 0;
     const isAndroid = /Android/i.test(userAgent);
 
-    const appStoreParams = new URLSearchParams();
+    const appStoreParams = new URLSearchParams(campaign);
     appStoreParams.set("pt", "127453443");
-    appStoreParams.set("ct", utmCampaign);
-    appStoreParams.set("utm_source", utmSource);
-    appStoreParams.set("utm_medium", utmMedium);
-    appStoreParams.set("utm_campaign", utmCampaign);
-    if (utmContent) appStoreParams.set("utm_content", utmContent);
-
-    const referrerParts = [
-      `utm_source=${encodeURIComponent(utmSource)}`,
-      `utm_medium=${encodeURIComponent(utmMedium)}`,
-      `utm_campaign=${encodeURIComponent(utmCampaign)}`
-    ];
-    if (utmContent) {
-      referrerParts.push(`utm_content=${encodeURIComponent(utmContent)}`);
-    }
-    const referrer = referrerParts.join("&");
-
-    const appStoreUrl = `https://apps.apple.com/us/app/calma-sleep-sounds-relax/id6761824923?${appStoreParams.toString()}`;
-    const googlePlayUrl = `https://play.google.com/store/apps/details?id=pl.mitysoft.calma&referrer=${encodeURIComponent(referrer)}`;
+    appStoreParams.set("ct", campaignToken(utmCampaign));
+    const appStoreUrl = `${APP_STORE_URL}?${appStoreParams}`;
+    const googlePlayUrl = `${GOOGLE_PLAY_URL}&referrer=${encodeURIComponent(campaign.toString())}`;
 
     if (utmMedium.toLowerCase() === "qr") {
       window.gtag?.("event", "qr_landing", {

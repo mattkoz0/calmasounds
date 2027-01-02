@@ -1,3 +1,4 @@
+import MixerPreview from "./mixer-preview";
 import type { Metadata } from "next";
 import Image from "next/image";
 
@@ -111,6 +112,8 @@ export default function SoundMixerAppPage() {
           </a>
         </div>
       </section>
+
+      <MixerPreview />
 
       <section className="mx-auto max-w-6xl px-6 py-12">
         <h2 className="text-3xl font-semibold">Build your mix in three steps</h2>

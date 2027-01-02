@@ -10,11 +10,15 @@ const base = process.argv[2] || "http://localhost:3126";
 // every visitor as organic, and existing campaign links must stay intact.
 const source = readFileSync(new URL("../app/[locale]/_components/conversion-tracking.tsx", import.meta.url), "utf8");
 const compiled = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 } }).outputText;
+const helper = { exports: {}, URLSearchParams };
+vm.runInNewContext(ts.transpileModule(readFileSync(new URL("../app/utils/store-campaign.ts", import.meta.url), "utf8"),
+  { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 } }).outputText, helper);
 const events = [];
 let clickHandler;
 const context = {
   exports: {}, URL, URLSearchParams,
   require: name => {
+    if (name === "@/app/utils/store-campaign") return helper.exports;
     assert.equal(name, "react");
     return { useEffect: effect => effect() };
   },
@@ -41,6 +45,17 @@ const apple = click("https://apps.apple.com/us/app/calma-sleep-sounds-relax/id67
 assert.equal(apple.searchParams.get("pt"), "123");
 assert.equal(apple.searchParams.get("ct"), "newsletter");
 assert.equal(events.at(-1)[2].store, "app_store");
+const store = "https://apps.apple.com/us/app/calma/id6761824923";
+const long = "a".repeat(60);
+assert.notEqual(click(store + "?ct=" + long + "1").searchParams.get("ct"), click(store + "?ct=" + long + "2").searchParams.get("ct"));
+assert.match(click(store + "?ct=" + long).searchParams.get("ct"), /^[a-z0-9_]{1,30}$/);
+context.window.location.href = base + "/ja/sleep-sounds-app?utm_campaign=冬&utm_source=search&utm_medium=qr";
+context.window.location.pathname = "/ja/sleep-sounds-app";
+assert.equal(click(base + "/download").searchParams.get("utm_campaign"), "冬");
+assert.equal(new URLSearchParams(click("https://play.google.com/store/apps/details?id=pl.mitysoft.calma").searchParams.get("referrer")).get("utm_source"), "search");
+assert.equal(events.at(-1)[2].landing_path, "/brown-noise-app");
+assert.equal(events.at(-1)[2].page_path, "/ja/sleep-sounds-app");
+assert.equal(click("https://apps.apple.com/us/app/other/id1234").search, "");
 console.log("PASS: store click attribution and existing campaign parameters.");
 
 // Changing language from an English-only landing must lead to an existing page.
@@ -98,6 +113,17 @@ for (const path of ["/rain-sounds-app", "/pink-noise-app", "/brown-noise-app", "
 }
 const sitemap = await (await fetch(base + "/sitemap.xml")).text();
 for (const path of ["/rain-sounds-app", "/pink-noise-app"]) {
+  for (const locale of ["en", "es", "de", "fr", "ja", "ko", "pl", "pt-BR"]) {
+    for (const cookie of ["", "NEXT_LOCALE=" + locale]) {
+      const result = await fetch(base + path + "?utm_campaign=check", {
+        headers: { "Accept-Language": locale, cookie }, redirect: "manual"
+      });
+      assert.equal(result.status, 200, path + " " + locale + " " + cookie);
+      assert.ok(!result.headers.get("set-cookie")?.includes("NEXT_LOCALE"));
+      assert.ok(!result.headers.get("link")?.includes('hreflang="pl"'));
+      assert.ok((await result.text()).includes('<html lang="en"'));
+    }
+  }
   assert.ok(sitemap.includes(`<loc>https://www.calmasounds.com${path}</loc>`), `sitemap: ${path}`);
   assert.ok(!sitemap.includes(`/es${path}`) && !sitemap.includes(`/pl${path}`), `no untranslated sitemap entries: ${path}`);
   assert.equal((await fetch(base + "/es" + path)).status, 404, `untranslated route: ${path}`);
@@ -110,7 +136,35 @@ for (const path of ["/blog/rain-sounds-for-better-sleep-and-focus", "/pl/blog/ra
   assert.ok(cta.includes('data-cta-location="article_end"'), `App Store CTA: ${path}`);
   assert.ok(cta.includes('href="https://play.google.com'), `Google Play CTA: ${path}`);
 }
-for (const sound of ["rain", "pink_noise", "brown_noise", "white_noise"]) {
+for (const sound of ["rain", "green_noise", "pink_noise", "brown_noise", "white_noise"]) {
   assert.equal((await fetch(`${base}/${sound}.m4a`, { method: "HEAD" })).status, 200, `audio file: ${sound}`);
 }
 console.log("PASS: landing metadata, FAQ consistency, language routing, sitemap, store buttons and audio files.");
+
+const images = await (await fetch(base + "/image-sitemap.xml")).text();
+assert.doesNotMatch(images, /<image:title>|&(?!amp;|lt;|gt;|quot;|apos;)/);
+assert.equal((images.match(/<url>/g) ?? []).length, 120);
+const locales = ["en", "es", "de", "fr", "ja", "ko", "pl", "pt-BR"];
+for (const locale of locales) {
+  const prefix = locale === "en" ? "" : "/" + locale;
+  const messages = JSON.parse(readFileSync(new URL("../messages/" + locale + ".json", import.meta.url), "utf8"));
+  for (const slug of ["calma-vs-calm", "calma-vs-bettersleep"]) {
+    const path = prefix + "/" + slug;
+    const html = await (await fetch(base + path)).text();
+    const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "";
+    assert.ok(main.includes("id6761824923") && main.includes("id=pl.mitysoft.calma"), path);
+    assert.ok(main.replaceAll("&#x27;", "'").includes(messages.Download.appStore) && main.includes(messages.Download.googlePlay), path);
+    assert.equal((main.match(/data-cta-location="comparison_hero"/g) ?? []).length, 2, path);
+  }
+  const article = await (await fetch(base + prefix + "/blog/rain-sounds-for-better-sleep-and-focus")).text();
+  assert.ok(!article.includes("Explore sleep soundscapes with Calma"));
+}
+const polish = await (await fetch(base + "/pl")).text();
+assert.doesNotMatch(polish, /noise-colors\.jpg|rain-sleep\.jpg|sleep-mask\.jpg/);
+for (const slug of ["nature-sounds-app", "brown-noise-app"]) {
+  const html = await (await fetch(base + "/pl/" + slug)).text();
+  assert.ok(html.includes(slug === "nature-sounds-app" ? "Distant Ocean" : "Deep Brown Noise"));
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+  assert.ok(main && !main.includes("Aplikacja z białym szumem"), slug);
+}
+console.log("PASS: image sitemap, comparison links, localized article defaults and Polish landing pages.");

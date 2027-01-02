@@ -1,3 +1,4 @@
+import { SleepGuideCards } from "../_components/product-guides";
 import type { Metadata } from "next";
 import Image from "next/image";
 
@@ -109,20 +110,7 @@ export default function SleepSoundsAppPage() {
               1つの一般的なトラックを聴く代わりに、夕方や気分に合った音環境を構築できます。
             </p>
           </div>
-
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">睡眠前にリラックスする</h2>
-            <p className="mt-4 leading-7 text-white/70">
-              忙しい一日の後にペースを落とし、睡眠へのより平和な移行を作成するために、落ち着くサウンドスケープを使用します。
-            </p>
-          </div>
-
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">ルーティンをシンプルに保つ</h2>
-            <p className="mt-4 leading-7 text-white/70">
-              Calmaは、明確でエレガントであり、摩擦や圧倒されることなく毎晩簡単に戻ることができるように設計されています。
-            </p>
-          </div>
+          <SleepGuideCards />
         </div>
       </section>
 

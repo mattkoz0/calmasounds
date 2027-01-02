@@ -114,8 +114,8 @@ export default function NatureSoundsAppPage() {
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
             <h2 className="text-2xl font-semibold">Mix nature sounds your way</h2>
             <p className="mt-4 leading-7 text-white/70">
-              Combine rain, ocean, forest and other ambient layers, then adjust
-              each sound independently instead of relying on one fixed track.
+              Start with Distant Ocean and add Light Rainfall. Turn the rain down
+              until you can hear the rhythm of the waves. Both sounds are free.
             </p>
           </div>
 
