@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     "Stwórz spokojne miksy do snu z brązowym i białym szumem. Użyj aplikacji Calma, aby się zrelaksować, skupić uwagę i zasnąć.",
   keywords: [
-    "aplikacja z białym szumem",
+    "aplikacja z brązowym szumem",
     "brązowy szum do snu",
     "brązowy szum aplikacja",
     "kojący brązowy szum",
@@ -59,26 +59,26 @@ const combinedJsonLd = {
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Czym jest szum brązowy?",
+          "name": "Czym różni się brązowy szum od białego?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Szum brązowy to głęboki, basowy dźwięk o niskiej częstotliwości, przypominający grzmot lub wodospad. Jest łagodniejszy i bardziej relaksujący niż szum biały."
+            "text": "W brązowym szumie dominują niskie częstotliwości. Brzmi głębiej niż biały szum, w którym wyraźniej słychać wysokie tony."
           }
         },
         {
           "@type": "Question",
-          "name": "Czy szum brązowy pomaga w ADHD?",
+          "name": "Czy brązowy szum jest dostępny za darmo?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tak, wiele osób z ADHD zgłasza poprawę koncentracji dzięki głębokiej, przewidywalnej naturze szumu brązowego, który maskuje rozpraszacze."
+            "text": "Tak. Wybierz Deep Brown Noise z darmowej biblioteki. Możesz dołożyć dwa inne bezpłatne dźwięki i osobno ustawić ich głośność."
           }
         },
         {
           "@type": "Question",
-          "name": "Szum biały czy brązowy - który jest lepszy do snu?",
+          "name": "Jak połączyć brązowy szum z deszczem?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Szum brązowy jest głębszy i często preferowany przez dorosłych do długiego relaksu. Szum biały lepiej maskuje nagłe hałasy. Calma pozwala miksować oba."
+            "text": "Włącz Deep Brown Noise, dodaj Steady Rain i powoli ściszaj szum, aż usłyszysz krople na pierwszym planie. Zapisz ustawienia jako własny miks."
           }
         }
       ]
@@ -86,7 +86,7 @@ const combinedJsonLd = {
   ]
 };
 
-export default function WhiteNoiseAppPage() {
+export default function BrownNoiseAppPage() {
   return (
     <main className="min-h-screen bg-slate-950 text-white">
       <script
@@ -97,16 +97,13 @@ export default function WhiteNoiseAppPage() {
 
       <section className="mx-auto max-w-6xl px-6 py-16 text-center">
         <p className="text-sm uppercase tracking-[0.25em] text-white/50">
-          Aplikacja z białym szumem
+          Aplikacja z brązowym szumem
         </p>
         <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl">
           Brązowy szum dla lepszego snu i spokojniejszego otoczenia
         </h1>
         <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-white/70 sm:text-lg">
-          Calma to pięknie prosta aplikacja z białym szumem, która pomaga tworzyć
-          łagodniejsze, kontrolowane środowisko dźwiękowe dla snu, relaksu i
-          codziennego spokoju. Używaj jej, aby wspierać rutyny wieczorne, redukować
-          rozpraszający hałas i budować bardziej stabilną atmosferę wokół siebie.
+          Wybierz Deep Brown Noise, żeby usłyszeć niski, równomierny szum. Dodaj deszcz lub wentylator i ustaw głośność każdej warstwy. Wszystkie trzy dźwięki znajdziesz w darmowej wersji aplikacji Calma.
         </p>
 
         <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
@@ -142,26 +139,23 @@ export default function WhiteNoiseAppPage() {
       <section className="mx-auto max-w-6xl px-6 py-16">
         <div className="grid gap-6 md:grid-cols-3">
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">Wsparcie zdrowego snu</h2>
+            <h2 className="text-2xl font-semibold">Głębokie brzmienie</h2>
             <p className="mt-4 leading-7 text-white/70">
-              Brązowy szum pomaga stworzyć bardziej stabilne tło dźwiękowe przed snem
-              i łagodniejsze przejście w fazę odpoczynku.
+              Zacznij od samego brązowego szumu. Porównaj jego niski ton z jaśniejszym brzmieniem białego szumu.
             </p>
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">Redukcja rozpraszaczy</h2>
+            <h2 className="text-2xl font-semibold">Własne proporcje</h2>
             <p className="mt-4 leading-7 text-white/70">
-              Używaj kontrolowanej warstwy audio, aby złagodzić nagłe dźwięki otoczenia
-              i stworzyć spokojniejszą przestrzeń wokół Ciebie.
+              Połącz szum z deszczem i dopasuj proporcje suwakiem. Zapisz miks, aby wrócić do niego wieczorem.
             </p>
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">Prostota i spokój</h2>
+            <h2 className="text-2xl font-semibold">Stopniowe wyciszenie</h2>
             <p className="mt-4 leading-7 text-white/70">
-              Calma jest zaprojektowana tak, aby brązowy szum stał się naturalną częścią Twojej rutyny,
-              a nie tylko technicznym narzędziem.
+              Ustaw minutnik, żeby dźwięk stopniowo cichł przed zakończeniem odtwarzania.
             </p>
           </div>
         </div>
@@ -173,7 +167,7 @@ export default function WhiteNoiseAppPage() {
             Podgląd aplikacji
           </p>
           <h2 className="mt-4 text-3xl font-semibold sm:text-4xl">
-            Doswiadcz spokoju z aplikacją Calma
+            Jak wygląda mikser dźwięków?
           </h2>
         </div>
 
@@ -193,7 +187,7 @@ export default function WhiteNoiseAppPage() {
             <Image
               src="/screenshots/2_en.png"
 
-              alt="Interfejs białego szumu Calma do personalizacji dźwięku"
+              alt="Wybór dźwięku w aplikacji Calma"
               width={720}
               height={1600}
               className="h-auto w-full rounded-2xl"
@@ -213,7 +207,7 @@ export default function WhiteNoiseAppPage() {
           <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-3">
             <Image
               src="/screenshots/4_en.png"
-              alt="Interfejs miksera do tworzenia własnych miksów białego szumu"
+              alt="Interfejs miksera do tworzenia własnych miksów z brązowym szumem"
               width={720}
               height={1600}
               className="h-auto w-full rounded-2xl"
@@ -225,21 +219,21 @@ export default function WhiteNoiseAppPage() {
       <section className="mx-auto max-w-5xl px-6 py-16">
         <div className="mb-12 text-center">
           <p className="text-sm uppercase tracking-[0.25em] text-white/50">
-            Poradniki i Wiedza
+            Poradniki
           </p>
           <h2 className="mt-4 text-3xl font-semibold sm:text-4xl">
-            Dowiedz się więcej o białym szumie
+            Porównaj różne rodzaje szumu
           </h2>
         </div>
 
         <div className="grid gap-6 md:grid-cols-2">
           <a
-            href="/pl/blog/bialy-szum-do-snu"
+            href="/pl/blog/najlepsze-dzwieki-do-snu"
             className="rounded-3xl border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
             <h3 className="text-xl font-semibold text-white">Brązowy szum do snu</h3>
             <p className="mt-3 text-white/70">
-              Dowiedz się, jak brązowy szum pomaga stworzyć stabilne otoczenie wieczorem i poprawić jakość odpoczynku.
+              Sprawdź, jak dobrać dźwięk do wieczornej rutyny.
             </p>
           </a>
           <a
@@ -265,31 +259,28 @@ export default function WhiteNoiseAppPage() {
         <div className="space-y-6">
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
             <h3 className="text-xl font-semibold">
-              Czym jest aplikacja z białym szumem?
+              Czym różni się brązowy szum od białego?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              To aplikacja pomagająca stworzyć stały dźwięk tła, który wspiera sen, 
-              relaksację i bardziej ciche środowisko akustyczne.
+              W brązowym szumie dominują niskie częstotliwości. Brzmi głębiej niż biały szum, w którym wyraźniej słychać wysokie tony.
             </p>
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
             <h3 className="text-xl font-semibold">
-              Czy brązowy szum pomaga w spaniu?
+              Czy brązowy szum jest dostępny za darmo?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Wiele osób używa białego szumu, aby wyciszyć się przed snem i zredukować 
-              wpływ rozpraszających dźwięków z otoczenia.
+              Tak. Wybierz Deep Brown Noise z darmowej biblioteki. Możesz dołożyć dwa inne bezpłatne dźwięki i osobno ustawić ich głośność.
             </p>
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
             <h3 className="text-xl font-semibold">
-              Czy Calma oferuje tylko brązowy szum?
+              Jak połączyć brązowy szum z deszczem?
             </h3>
             <p className="mt-3 leading-7 text-white/70">
-              Nie. Calma wspiera także dźwięki natury, relaksujące pejzaże dźwiękowe i miksy 
-              do koncentracji, dzięki czemu możesz dostosować aplikację do swoich potrzeb.
+              Włącz Deep Brown Noise, dodaj Steady Rain i powoli ściszaj szum, aż usłyszysz krople na pierwszym planie. Zapisz ustawienia jako własny miks.
             </p>
           </div>
         </div>
@@ -298,11 +289,10 @@ export default function WhiteNoiseAppPage() {
       <section className="mx-auto max-w-4xl px-6 py-16 text-center">
         <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-white/10 to-white/5 p-10 shadow-2xl shadow-black/20 sm:p-12">
           <h2 className="text-3xl font-semibold sm:text-4xl">
-            Wypróbuj Calmę dla snu i codziennego spokoju
+            Wypróbuj brązowy szum w aplikacji Calma
           </h2>
           <p className="mt-4 leading-7 text-white/70">
-            Pobierz Calmę z Google Play i stwórz wyciszone środowisko audio 
-            dzięki białemu szumowi i spersonalizowanym pejzażom dźwiękowym.
+            Pobierz aplikację na Androida lub iPhone’a i zapisz swój pierwszy miks.
           </p>
 
           <div className="mt-8 flex flex-wrap justify-center gap-4">

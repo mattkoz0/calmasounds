@@ -6,7 +6,10 @@ const locales = ["en", "es", "pl", "de", "fr", "ko", "ja", "pt-BR"] as const;
 
 const routeModifiedDates: Partial<Record<string, string>> = {
   "/nature-sounds-app": "2026-08-03",
-  "/sleep-sounds-app": "2026-08-19",
+  "/sleep-sounds-app": "2027-01-02",
+  "/white-noise-app": "2027-01-02",
+  "/offline-sleep-sounds-app": "2027-01-02",
+  "/best-sleep-sounds-app-without-subscription": "2027-01-02",
   "/blog/benefits-of-nature-sounds-for-relaxation": "2026-07-10",
   "/blog/best-color-noise-for-adhd": "2026-07-16",
   "/blog/best-free-white-noise-app": "2026-07-16",
@@ -22,6 +25,19 @@ const routeModifiedDates: Partial<Record<string, string>> = {
   "/blog/sounds-for-tinnitus-relief": "2026-07-16",
   "/blog/white-noise-for-babies": "2026-07-10",
   "/blog/white-noise-for-sleep": "2026-07-16",
+};
+
+// Use editorial dates only. A change to one translation must not refresh its siblings.
+const localizedModifiedDates: Partial<Record<string, string>> = {
+  "/": "2027-01-02",
+  "/pl": "2027-01-02",
+  "/pl/brown-noise-app": "2027-01-02",
+  "/pl/nature-sounds-app": "2027-01-02",
+  "/nature-sounds-app": "2027-01-02",
+  "/sound-mixer-app": "2027-01-02",
+  "/rain-sounds-app": "2027-01-02",
+  "/pink-noise-app": "2026-10-07",
+  "/blog/brown-noise-vs-white-noise-vs-pink-noise": "2027-01-02",
 };
 
 const routes = [
@@ -78,17 +94,19 @@ function languageAlternates(route: string) {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const localizedEntries = routes.flatMap((route) =>
-    locales.map((locale) => ({
-      url: `${BASE_URL}${localizedPath(route, locale)}`,
-      ...(routeModifiedDates[route] ? { lastModified: routeModifiedDates[route] } : {}),
-      alternates: {
-        languages: languageAlternates(route),
-      },
-    }))
+    locales.map((locale) => {
+      const path = localizedPath(route, locale);
+      const modified = localizedModifiedDates[path || "/"] ?? routeModifiedDates[route];
+      return {
+        url: `${BASE_URL}${path}`,
+        ...(modified ? { lastModified: modified } : {}),
+        alternates: { languages: languageAlternates(route) },
+      };
+    })
   );
   const englishSoundPages = ["/rain-sounds-app", "/pink-noise-app"].map((path) => ({
     url: `${BASE_URL}${path}`,
-    lastModified: "2026-10-07",
+    lastModified: localizedModifiedDates[path],
     alternates: { languages: { en: `${BASE_URL}${path}`, "x-default": `${BASE_URL}${path}` } },
   }));
   return [...localizedEntries, ...englishSoundPages];

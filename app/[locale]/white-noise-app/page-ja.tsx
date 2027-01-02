@@ -1,3 +1,4 @@
+import { NoiseComparisonLink } from "../_components/product-guides";
 import type { Metadata } from "next";
 import Image from "next/image";
 
@@ -143,6 +144,7 @@ export default function WhiteNoiseAppPage() {
             <p className="mt-4 leading-7 text-white/70">
               ホワイトノイズは、就寝時により安定した音の背景を作成し、睡眠へのより穏やかな移行をサポートするのに役立ちます。
             </p>
+            <NoiseComparisonLink />
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

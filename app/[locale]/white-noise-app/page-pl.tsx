@@ -1,3 +1,4 @@
+import { NoiseComparisonLink } from "../_components/product-guides";
 import type { Metadata } from "next";
 import Image from "next/image";
 
@@ -148,6 +149,7 @@ export default function WhiteNoiseAppPage() {
               Biały szum pomaga stworzyć bardziej stabilne tło dźwiękowe przed snem
               i łagodniejsze przejście w fazę odpoczynku.
             </p>
+            <NoiseComparisonLink />
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

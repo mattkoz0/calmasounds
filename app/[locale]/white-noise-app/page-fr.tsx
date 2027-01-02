@@ -1,3 +1,4 @@
+import { NoiseComparisonLink } from "../_components/product-guides";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -180,6 +181,7 @@ export default function WhiteNoiseAppPage() {
               Le bruit blanc aide à créer un fond sonore stable pour le coucher, 
               permettant une transition plus douce vers le sommeil réparateur.
             </p>
+            <NoiseComparisonLink />
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

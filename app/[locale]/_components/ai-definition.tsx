@@ -1,3 +1,5 @@
+import { Link } from "@/i18n/routing";
+import { guideCopy } from "./product-guide-copy";
 import { useLocale } from "next-intl";
 import { getProductDefinition } from "@/app/utils/product";
 import { productCopy } from "@/app/utils/product-copy";
@@ -36,6 +38,7 @@ export default function AiDefinition({ title, description, className = "", showF
               ))}
             </dl>
             <p className="mt-5 text-sm leading-6 text-white/65">{text.note}</p>
+            <Link href="/press" className="mt-4 inline-block text-sm text-emerald-300 underline underline-offset-4">{guideCopy(locale).press}</Link>
           </>
         )}
       </div>

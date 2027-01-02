@@ -1,3 +1,4 @@
+import { SleepGuideCards } from "../_components/product-guides";
 import type { Metadata } from "next";
 import Image from "next/image";
 
@@ -119,22 +120,7 @@ export default function SleepSoundsAppPage() {
               entorno sonoro que se sienta adecuado para tu noche y tu estado de ánimo.
             </p>
           </div>
-
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">Relájate antes de dormir</h2>
-            <p className="mt-4 leading-7 text-white/70">
-              Usa paisajes sonoros calmantes para bajar el ritmo después de días ocupados y crear una
-              transición más pacífica hacia el sueño.
-            </p>
-          </div>
-
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h2 className="text-2xl font-semibold">Mantén tu rutina fácil</h2>
-            <p className="mt-4 leading-7 text-white/70">
-              Calma está diseñada para sentirse clara, elegante y fácil de retomar
-              cada noche, sin fricciones ni abrumarte.
-            </p>
-          </div>
+          <SleepGuideCards />
         </div>
       </section>
 

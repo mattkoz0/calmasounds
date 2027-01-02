@@ -171,12 +171,12 @@ export default function NoiseColorsPage() {
           <div>
             <h3 className="text-xl font-bold text-white mb-3">4. Green Noise (Mid-Range)</h3>
             <p className="mb-4 leading-8 text-white/70">
-              Green noise focuses the energy directly in the center of the frequency spectrum, mimicking the sound of a rushing river. It avoids both the sharp hissing of white noise and the heavy bass of brown noise.
+              The term “green noise” varies across recordings. This example emphasizes the midrange around 500 Hz. Compare it with the lower rumble of brown noise above.
             </p>
             <AudioPlayer 
               src="/green_noise.m4a" 
               title="Green Noise Sample" 
-              description="Mid-range frequencies, similar to a flowing river."
+              description="Filtered noise centered around 500 Hz."
               colorClass="bg-emerald-500/20 text-emerald-300"
             />
           </div>

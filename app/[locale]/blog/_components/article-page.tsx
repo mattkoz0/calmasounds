@@ -180,8 +180,8 @@ export async function ArticlePage({
   intro,
   children,
   relatedArticles = [],
-  ctaTitle = "Explore sleep soundscapes with Calma",
-  ctaText = "Calma helps you explore calming audio, sleep soundscapes and more personalized bedtime environments.",
+  ctaTitle,
+  ctaText,
   slug,
   tableOfContents = [],
 }: ArticlePageProps & { tableOfContents?: { id: string; title: string }[] }) {
@@ -189,7 +189,10 @@ export async function ArticlePage({
   const downloadT = await getTranslations("Download");
   const isStoreCta = /^https:\/\/(?:play\.google\.com|apps\.apple\.com)\//.test(ctaHref);
   const ui = articleUiTranslations[locale] ?? articleUiTranslations.en;
-  const dates = slug ? editorialDates[slug] : undefined;
+  const editorialDate = slug ? editorialDates[slug] : undefined;
+  const dates = locale === "en" && slug === "brown-noise-vs-white-noise-vs-pink-noise" && editorialDate
+    ? { ...editorialDate, modified: "2027-01-02" }
+    : editorialDate;
   const topicCluster = slug
     ? articleTopicClusters.find((cluster) => (cluster.slugs as readonly string[]).includes(slug))
     : undefined;
@@ -405,8 +408,8 @@ export async function ArticlePage({
 
         <section className="mt-10 rounded-3xl border border-white/10 bg-gradient-to-br from-white/10 to-white/5 p-8 shadow-2xl shadow-black/20 lg:grid lg:grid-cols-12 lg:gap-8 lg:text-left lg:items-center">
           <div className="lg:col-span-8 flex flex-col items-center lg:items-start text-center lg:text-left">
-            <h2 className="text-2xl font-semibold">{ctaTitle}</h2>
-            <p className="mt-4 leading-8 text-white/70">{ctaText}</p>
+            <h2 className="text-2xl font-semibold">{ctaTitle ?? downloadT("articleTitle")}</h2>
+            <p className="mt-4 leading-8 text-white/70">{ctaText ?? downloadT("articleText")}</p>
 
             <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:flex-wrap w-full lg:justify-start">
               {isStoreCta ? <>

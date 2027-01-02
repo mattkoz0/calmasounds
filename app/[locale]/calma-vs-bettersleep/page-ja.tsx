@@ -1,3 +1,4 @@
+import ComparisonStoreLinks from "../_components/comparison-store-links";
 import type { Metadata } from "next";
 import AiDefinition from "../_components/ai-definition";
 
@@ -102,17 +103,7 @@ export default function CalmaVsBetterSleepPageJa() {
           どちらのアプリも、よりよく眠れるように音を混ぜることができますが、異なるニーズを満たします。最良の選択をするのに役立つ事実に基づいた比較をご紹介します。
         </p>
 
-        <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-          <a
-            href="https://play.google.com/store/apps/details?id=pl.mitysoft.calma"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Google Play ストアでCalmaをダウンロード"
-            className="rounded-2xl bg-white px-6 py-3 font-medium text-slate-950 transition hover:scale-[1.02]"
-          >
-            Calmaを無料で試す
-          </a>
-        </div>
+        <ComparisonStoreLinks />
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16">

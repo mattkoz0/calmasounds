@@ -320,7 +320,7 @@ export default function Home() {
             width={1920}
             height={1080}
             controls
-            preload="metadata"
+            preload="none"
             playsInline
             poster="/demo-poster.jpg"
             title="Vidéo démo de l'application Calma"

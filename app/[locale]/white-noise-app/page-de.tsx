@@ -1,3 +1,4 @@
+import { NoiseComparisonLink } from "../_components/product-guides";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { CURRENT_YEAR } from "@/app/utils/year";
@@ -178,6 +179,7 @@ export default function WhiteNoiseAppPage() {
               Weißes Rauschen kann helfen, einen stabilen Audio-Hintergrund für die Nacht 
               und einen sanfteren Übergang in den Schlaf zu schaffen.
             </p>
+            <NoiseComparisonLink />
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

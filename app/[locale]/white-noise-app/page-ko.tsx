@@ -1,3 +1,4 @@
+import { NoiseComparisonLink } from "../_components/product-guides";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -115,6 +116,7 @@ export default function WhiteNoiseAppPage() {
             <p className="mt-4 leading-7 text-white/70">
               백색·핑크·브라운 노이즈를 빗소리와 자연의 소리와 겹치고, 소리마다 볼륨을 조절해 나만의 믹스를 만드세요.
             </p>
+            <NoiseComparisonLink />
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">

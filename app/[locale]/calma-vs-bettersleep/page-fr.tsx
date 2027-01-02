@@ -1,3 +1,4 @@
+import ComparisonStoreLinks from "../_components/comparison-store-links";
 import type { Metadata } from "next";
 import AiDefinition from "../_components/ai-definition";
 
@@ -107,17 +108,7 @@ export default function CalmaVsBetterSleepPageFr() {
           Les deux applications vous permettent de mélanger des sons pour mieux dormir, mais elles répondent à des besoins différents. Voici une comparaison factuelle pour vous aider à choisir la meilleure option.
         </p>
 
-        <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-          <a
-            href="https://play.google.com/store/apps/details?id=pl.mitysoft.calma"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Télécharger Calma sur Google Play Store"
-            className="rounded-2xl bg-white px-6 py-3 font-medium text-slate-950 transition hover:scale-[1.02]"
-          >
-            Essayez Calma Gratuitement
-          </a>
-        </div>
+        <ComparisonStoreLinks />
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16">

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { FaWaveSquare, FaCloudRain, FaMoon } from "react-icons/fa";
 import { Link } from "@/i18n/routing";
 import { productCopy } from "@/app/utils/product-copy";
 import { PRODUCT, getSoftwareApplicationSchema } from "@/app/utils/product";
@@ -320,7 +321,7 @@ export default function Home() {
             width={1920}
             height={1080}
             controls
-            preload="metadata"
+            preload="none"
             playsInline
             poster="/demo-poster.jpg"
             title="Wideo demo aplikacji Calma"
@@ -863,14 +864,8 @@ export default function Home() {
             href="/blog/brown-noise-vs-white-noise-vs-pink-noise"
             className="group flex flex-col rounded-[2rem] border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
-            <div className="relative h-48 w-full overflow-hidden rounded-2xl">
-              <Image
-                src="/blog/noise-colors.jpg"
-                alt="Kolory szumu"
-                fill
-                sizes="(max-width: 768px) 100vw, (max-width: 1152px) 33vw, 320px"
-                className="object-cover transition duration-300 group-hover:scale-110"
-              />
+            <div className="grid size-14 place-items-center rounded-2xl text-emerald-300 bg-emerald-400/10">
+              <FaWaveSquare aria-hidden="true" className="size-6" />
             </div>
             <h3 className="mt-6 text-2xl font-semibold">Brązowy, biały czy różowy szum?</h3>
             <p className="mt-4 flex-grow leading-7 text-white/60">
@@ -885,14 +880,8 @@ export default function Home() {
             href="/blog/rain-sounds-for-better-sleep-and-focus"
             className="group flex flex-col rounded-[2rem] border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
-            <div className="relative h-48 w-full overflow-hidden rounded-2xl">
-              <Image
-                src="/blog/rain-sleep.jpg"
-                alt="Dźwięki deszczu do snu"
-                fill
-                sizes="(max-width: 768px) 100vw, (max-width: 1152px) 33vw, 320px"
-                className="object-cover transition duration-300 group-hover:scale-110"
-              />
+            <div className="grid size-14 place-items-center rounded-2xl text-sky-300 bg-sky-400/10">
+              <FaCloudRain aria-hidden="true" className="size-6" />
             </div>
             <h3 className="mt-6 text-2xl font-semibold">Moc dźwięków deszczu</h3>
             <p className="mt-4 flex-grow leading-7 text-white/60">
@@ -907,14 +896,8 @@ export default function Home() {
             href="/blog/best-sounds-for-sleep"
             className="group flex flex-col rounded-[2rem] border border-white/10 bg-white/5 p-8 transition hover:bg-white/10"
           >
-            <div className="relative h-48 w-full overflow-hidden rounded-2xl">
-              <Image
-                src="/blog/sleep-mask.jpg"
-                alt="Najlepsze dźwięki do snu"
-                fill
-                sizes="(max-width: 768px) 100vw, (max-width: 1152px) 33vw, 320px"
-                className="object-cover transition duration-300 group-hover:scale-110"
-              />
+            <div className="grid size-14 place-items-center rounded-2xl text-indigo-300 bg-indigo-400/10">
+              <FaMoon aria-hidden="true" className="size-6" />
             </div>
             <h3 className="mt-6 text-2xl font-semibold">Ranking dźwięków do snu</h3>
             <p className="mt-4 flex-grow leading-7 text-white/60">
